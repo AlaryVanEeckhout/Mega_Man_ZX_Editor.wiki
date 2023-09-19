@@ -1,6 +1,7 @@
 | Description | Address |
 | --- | --- |
 | English Font(NDS 1bpp, 1x2) | 863E00 ~ 864D48 |
+| | |
 | Start of obj.fnt | F09004 |
 | Model Z(boss) sabers | F13444 |
 | Floating A1eye enemy | F151E8 |
