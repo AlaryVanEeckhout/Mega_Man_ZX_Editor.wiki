@@ -1,4 +1,3 @@
-**WIP**
 | Description | Address |
 | --- | --- |
 | English Font(NDS 1bpp, 1x2) | 863E00 ~ 864D48 |
