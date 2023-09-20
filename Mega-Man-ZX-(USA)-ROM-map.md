@@ -1,3 +1,5 @@
+This is the list of(currently just graphics) addresses I found using Crystaltile2
+
 | Description | Address |
 | --- | --- |
 | English Font(NDS 1bpp, 1x2) | 863E00 ~ 864D48 |
