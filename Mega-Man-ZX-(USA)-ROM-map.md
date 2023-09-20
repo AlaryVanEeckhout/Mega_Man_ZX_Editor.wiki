@@ -1,4 +1,4 @@
-This is the list of(currently just graphics) addresses I found using Crystaltile2
+This is the list of(currently just graphics) addresses I found(and managed to identify at least a bit) using Crystaltile2
 
 | Description | Address |
 | --- | --- |
