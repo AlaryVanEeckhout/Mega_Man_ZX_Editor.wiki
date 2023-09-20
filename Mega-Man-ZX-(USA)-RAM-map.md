@@ -13,3 +13,7 @@ Here are values that I found myself while tweaking the MMZX script:
 | player gfx direction | 0x0214FB5A | 00 for left and 10 for right |
 | player gfx offset direction | 0x0214FB5C | 00 for left and 01 for right |
 | far from higher ceiling | 0x0214FBD2 | 00 when player touches ceiling, 01 else |
+| ceiling touched | 0x0214FD3E | 01 when touched, 0x81 when 'special' ceiling touched, 00 else |
+| | 0x0214FD46 | same behavior as adr_ceiling_touched but becomes 02 instead of 01 |
+| | 0x0214FBC6 | current horizontal room screen ? |
+| | 0x0214FC37 | dashslash speed / frames left until buster animation ends (starts when is-currently-fireing-projectile part of the animation ends)? |
