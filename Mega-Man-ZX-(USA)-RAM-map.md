@@ -1,4 +1,4 @@
-Many RAM addresses were found in this [model adjustment lua script](https://github.com/GameDJ/MMZX_Adjustments_Lua).
+Many RAM addresses were found in this [model adjustment lua script](https://github.com/GameDJ/MMZX_Adjustments_Lua/blob/main/MMZX%20Adjustments%20by%20Meta_X.lua).
 
 Here are values that I found myself while tweaking the MMZX script:
 | Address | Description | Additional notes |
@@ -16,4 +16,4 @@ Here are values that I found myself while tweaking the MMZX script:
 | 0x0214FD3C | jump state2 | 01 is on ground |
 | 0x0214FD3E | ceiling touched | 01 when touched, 0x81 when 'special' ceiling touched, 00 else |
 | 0x0214FD44 | jump state3 | same behavior as above but becomes 0B instead of 01 |
-| 0x0214FD46 | ceiling touched | same behavior as ceiling touched but becomes 02 instead of 01 |
+| 0x0214FD46 | ceiling touched1 | same behavior as ceiling touched but becomes 02 instead of 01 |
