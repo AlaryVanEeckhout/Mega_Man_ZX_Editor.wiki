@@ -1,4 +1,4 @@
-Many RAM addresses were found in this [model adjustment lua script](https://github.com/GameDJ/MMZX_Adjustments_Lua/blob/main/MMZX%20Adjustments%20by%20Meta_X.lua).
+Many RAM addresses were found in this [model adjustment lua script](https://github.com/GameDJ/MMZX_Adjustments_Lua/blob/main/MMZX%20Adjustments%20by%20Meta_X.lua)(not made by me).
 
 Here are values that I found myself while tweaking the MMZX script:
 | Address | Description | Additional notes |
