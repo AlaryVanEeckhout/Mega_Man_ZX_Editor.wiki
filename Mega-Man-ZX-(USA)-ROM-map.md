@@ -1,126 +1,126 @@
 This is the list of(currently just graphics) addresses I found(and managed to identify at least a bit) using Crystaltile2
 
-| Description | Address |
+| Address | Description |
 | --- | --- |
-| English Font(NDS 1bpp, 1x2) | 863E00 ~ 864D48 |
+| 863E00 ~ 864D48 | English Font(NDS 1bpp, 1x2) |
 | | |
-| Start of obj.fnt | F09004 |
-| Model Z(boss) sabers | F13444 |
-| Floating A1eye enemy | F151E8 |
-| Little hopper enemy | F1815C |
-| Maverick goon(default) | F18FB0 |
-| Turret enemy | F1D1F8 |
-| Spinning shield enemy | F200EC |
-| Missile enemy? | F22140 |
-| ?smoke? | F22E74 |
-| Fly enemy | F272F0 |
-| Electric barrier wheel | F2E6B0 |
-| Background ship parts? | F310EC |
-| B1 boss containers | F34028 |
-| Firethrower projectiles | F370F0 |
-| Exploding hive enemy | F3A4B8 |
-| Area-G Fire | F40814 |
-| Bee mboss flying minions | F40814 |
-| Model F first boss hands | F46958 |
-| Area-L miniboss enemies | F4D254 |
+| F09004 | Start of obj.fnt |
+| F13444 | Model Z(boss) sabers |
+| F151E8 | Floating A1eye enemy |
+| F1815C | Little hopper enemy |
+| F18FB0 | Maverick goon(default) |
+| F1D1F8 | Turret enemy |
+| F200EC | Spinning shield enemy |
+| F22140 | Missile enemy? |
+| F22E74 | ?smoke? |
+| F272F0 | Fly enemy |
+| F2E6B0 | Electric barrier wheel |
+| F310EC | Background ship parts? |
+| F34028 | B1 boss containers |
+| F370F0 | Firethrower projectiles |
+| F3A4B8 | Exploding hive enemy |
+| F40814 | Area-G Fire |
+| F40814 | Bee mboss flying minions |
+| F46958 | Model F first boss hands |
+| F4D254 | Area-L miniboss enemies |
 | | |
-| MISSION/GAMEOVER text | F55728 |
-| AREA text | F584DC |
-| Disk numbers/letters | F5B55C |
+| F55728 | MISSION/GAMEOVER text |
+| F584DC | AREA text |
+| F5B55C | Disk numbers/letters |
 | | |
-| Ox projectiles? | F5BA90 |
-| Basic item set | F5E98C |
-| teleporting diamond | F704D4 |
+| F5BA90 | Ox projectiles? |
+| F5E98C | Basic item set |
+| F704D4 | teleporting diamond |
 | | |
-| Pause menu graphics | F73E38 |
+| F73E38 | Pause menu graphics |
 | | |
-| Revolver lobster enemy | F807BC |
-| Exploding hopper enemy | F84C58 |
-| Model P first boss bomb | F94C0C |
-| Area-H train | F98050 |
-| Popcornthrower enemy | F9AD58 |
-| Model L first boss part | F9C9E0 |
-| Bursting lava | FA1D9C |
-| Big sphere | FAFD54 |
-| Turret platform | FC76A8 |
-| Underwater turret mgoon | FC877C |
-| Model P second boss bomb | FCAD70 |
-| Maverick goon(rlauncher) | FCCAE4 |
-| Electric capsule enemy | FCEE8C |
-| Turtle enemy | FCFF60 |
-| Mouse enemy | FD2D28 |
-| Bat enemy | FD50DC |
-| Title screen menus | FD944C |
-| Crab enemy | FE16E8 |
-| Model L first boss miss. | FE4610 |
-| Chips | 101DD1C |
-| Wheel enemy | 1014E04 |
-| Circus lamp | 102A400 |
-| Circus toy grabber | 102E604 |
-| Minigame diamond | 1031604 |
-| Guardian soldier | 103E484 |
-|Serpent | 1043150 |
+| F807BC | Revolver lobster enemy |
+| F84C58 | Exploding hopper enemy |
+| F94C0C | Model P first boss bomb |
+| F98050 | Area-H train |
+| F9AD58 | Popcornthrower enemy |
+| F9C9E0 | Model L first boss part |
+| FA1D9C | Bursting lava |
+| FAFD54 | Big sphere |
+| FC76A8 | Turret platform |
+| FC877C | Underwater turret mgoon |
+| FCAD70 | Model P second boss bomb |
+| FCCAE4 | Maverick goon(rlauncher) |
+| FCEE8C | Electric capsule enemy |
+| FCFF60 | Turtle enemy |
+| FD2D28 | Mouse enemy |
+| FD50DC | Bat enemy |
+| FD944C | Title screen menus |
+| FE16E8 | Crab enemy |
+| FE4610 | Model L first boss miss. |
+| 101DD1C | Chips |
+| 1014E04 | Wheel enemy |
+| 102A400 | Circus lamp |
+| 102E604 | Circus toy grabber |
+| 1031604 | Minigame diamond |
+| 103E484 | Guardian soldier |
+| 1043150 | Serpent |
 | | |
-| Model Fx bulletedit | 10770D0 |
-| save data text | 107AE04 |
+| 10770D0 | Model Fx bulletedit |
+| 107AE04 | save data text |
 | | |
-| Model Zx(tripleslash) | 107E418 |
+| 107E418 | Model Zx(tripleslash) |
 | | |
-| Model Hx enemy radar gfx | 1088F20 |
-| Biometel Model W | 1089194 |
+| 1088F20 | Model Hx enemy radar gfx |
+| 1089194 | Biometel Model W |
 | | |
-| Model Fx bullet edittext | 10A68F0 |
-| Biometal text | 10A7204 |
-| X/Zx projectiles | 10A99C8 |
-| Zx sabers | 10ABB08 |
-| Hx sabers | 10C51B8 |
-| Lx sabers | 10D88B0 |
-| Ox sabers | 10F2578 |
-|Model select Blogo | 110FD04 |
-|Biometal | 11104D4 |
+| 10A68F0 | Model Fx bullet edittext |
+| 10A7204 | Biometal text |
+| 10A99C8 | X/Zx projectiles |
+| 10ABB08 | Zx sabers |
+| 10C51B8 | Hx sabers |
+| 10D88B0 | Lx sabers |
+| 10F2578 | Ox sabers |
+| 110FD04 | Model select Blogo |
+| 11104D4 | Biometal |
 | | |
-|Vent | 1112FF8 |
-|Aile | 112EA04 |
-|Model X | 1149B44 |
-|Model Zx | 116C204 |
-|Model Hx | 11A3624 |
-|Model Lx | 11C0A04 |
-|Model Hx | 11D3C04 |
-|Model Lx(Part2) | 1219C04 |
-|Model Px | 12471EC |
-|Px attack animations | 1267370 |
-|Model Ox | 1279C04 |
+| 1112FF8 | Vent |
+| 112EA04 | Aile |
+| 1149B44 | Model X |
+| 116C204 | Model Zx |
+| 11A3624 | Model Hx |
+| 11C0A04 | Model Lx |
+| 11D3C04 | Model Hx |
+| 1219C04 | Model Lx(Part2) |
+| 12471EC | Model Px |
+| 1267370 | Px attack animations |
+| 1279C04 | Model Ox |
 | | |
-|Charge particles | 12BD604 |
+| 12BD604 | Charge particles |
 | | |
-|Model Z | 12D9348 |
-|Model Z sabers | 12F2398 |
+| 12D9348 | Model Z |
+| 12F2398 | Model Z sabers |
 | | |
-|Lava goon | 1326138 |
-|Maverick goon | 135FA04 |
-|Bee miniboss | 1369804 |
+| 1326138 | Lava goon |
+| 135FA04 | Maverick goon |
+| 1369804 | Bee miniboss |
 | | |
-|Omega | 1394458 |
+| 1394458 | Omega |
 | | |
-|Health bars | 13B41F8 |
-|Model P second Boss | 13C5404 |
-|Traserver stuff | 13EC204 |
-|Model F first Boss | 1413804 |
-|Model H second Boss | 1445E04 |
+| 13B41F8 | Health bars |
+| 13C5404 | Model P second Boss |
+| 13EC204 | Traserver stuff |
+| 1413804 | Model F first Boss |
+| 1445E04 | Model H second Boss |
 | | |
-|Giro | 149C004 |
-|Prairie | 14A3A04 |
-|Biometal Model X | 14AAE04 |
-| ???(has legs like Aile) | 14AE604 |
+| 149C004 | Giro |
+| 14A3A04 | Prairie |
+| 14AAE04 | Biometal Model X |
+| 14AE604 | ???(has legs like Aile) |
 | | |
-| Prometheus(Boss) | 14E2204 |
-| Pandora | 150F004 |
-| Biometal Model Z+H | 1514C04 |
-| Biometal Model P+H | 1518604 |
+| 14E2204 | Prometheus(Boss) |
+| 150F004 | Pandora |
+| 1514C04 | Biometal Model Z+H |
+| 1518604 | Biometal Model P+H |
 | | |
-| Pandora(Boss) | 1574404 |
+| 1574404 | Pandora(Boss) |
 | | |
-| Model Fx(ladder+shootup) | 15B6004 |
+| 15B6004 | Model Fx(ladder+shootup) |
 | | |
-| Pandora projectiles | 15C3404 |
-| End of obj.fnt | 15C73C4 |
+| 15C3404 | Pandora projectiles |
+| 15C73C4 | End of obj.fnt |
