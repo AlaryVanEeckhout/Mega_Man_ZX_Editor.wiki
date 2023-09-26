@@ -1,6 +1,6 @@
 I found this [model adjustment lua script](https://github.com/GameDJ/MMZX_Adjustments_Lua/blob/main/MMZX%20Adjustments%20by%20Meta_X.lua)(not made by me) that contains many RAM addresses.
 
-Here is the map of any useful RAM addresses I(or other people) found(WIP, currently at: x vel):
+Here is the map of any useful RAM addresses I(or other people) found(WIP, currently at: main charge):
 | Address | Description | Additional notes |
 | --- | --- | --- |
 | 0x020F73AC | definite model | model equipped; values are same as model |
