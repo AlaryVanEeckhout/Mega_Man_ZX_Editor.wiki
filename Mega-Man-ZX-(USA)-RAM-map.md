@@ -1,6 +1,6 @@
 I found this [model adjustment lua script](https://github.com/GameDJ/MMZX_Adjustments_Lua/blob/main/MMZX%20Adjustments%20by%20Meta_X.lua)(not made by me) that contains many RAM addresses.
 
-Here is the map of any useful RAM addresses I(or other people) found(WIP, currently at: main charge):
+Here is the map of any useful RAM addresses I(or other people) found(WIP, currently at: adr_px_kunai_angles):
 | Address | Description | Additional notes |
 | --- | --- | --- |
 | 0x020F73AC | definite model | model equipped; values are same as model |
@@ -24,6 +24,8 @@ Here is the map of any useful RAM addresses I(or other people) found(WIP, curren
 | 0x0214FC2D | overdrive | 0x40 for inactive(is also set to value when attacking and inactive); 0x41 for active and hasn't attacked yet; 0x43 for has attaked once or more and active; 0x42 for stopped attacking and inactive |
 | 0x0214FC36 | last ability id | Refers to the current attack id. refreshes each time you use an "ability". Changes to FF if tranforms to Hu |
 | 0x0214FC37 | | dashslash speed / frames left until buster animation ends (starts when is-currently-fireing-projectile part of the animation ends)? |
+| 0x0214FC38 | main charge | charge time indicator (stops at max charge level, 0x60) |
+| 0x0214FC39 | sub charge | charge time indicator (stops at max charge level, 0x60) |
 | 0x0214FC48 | action id | |
 | 0x0214FC74 | model | model selected; 0=hu, 1=x, 2=zx, 3=hx, 4=fx, 5=lx, 6=px, 7=ox |
 | 0x0214FC95 | HX WE | |
@@ -38,5 +40,8 @@ Here is the map of any useful RAM addresses I(or other people) found(WIP, curren
 | 0x02150270 | player hp? |
 | 0x02150271 | current model WE | |
 | 0x02150275 | current model WE cap | |
+| 0x021506F4 | LX sled 3 vel |
+| 0x021507C4 | LX sled 2 vel |
+| 0x02150894 | LX sled 1 vel |
 | 0x021602B7 | is model X available(changes on death only;00 = no 80 = yes) |
 | 0x02160494 | Model when entering room |
