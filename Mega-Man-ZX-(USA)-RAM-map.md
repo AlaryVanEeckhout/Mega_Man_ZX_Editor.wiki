@@ -55,11 +55,16 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x021507C4 | LX sled 2 vel | |
 | 0x02150894 | LX sled 1 vel | |
 | 0x0215109E | attack priority | |
+| 0x0215921D | final attack slot primary | was "active" but realized it only applies to 1 at a time |
+| 0x02159226 | final attack slot active | if val modulus 0x10 == 0xF then active (unless 8F?), otherwise 0xA |
 | 0x02159231 | final attack slot attack id | |
 | 0x02159248 | final attack slot angle | |
 | 0x02159278 | final attack slot x | 4 bytes |
 | 0x0215927C | final attack slot y | |
 | 0x02159282 | final attack slot direction | 06 left and 07 right or 4 and 5 ??? |
+| 0x02159295 | final attack slot anim frame | |
+| 0x021592CE | final attack slot overdrive | |
+| 0x021592D0 | final attack slot element | |
 | 0x021592D1 | final attack correct slot x | is 0xFF when correct slot x pos and 0x50 when it's player x pos instead |
 | 0x021592D2 | | is 0x08 when correct slot x pos and 0x5C when it's player x pos instead |
 | 0x0215F01D | pause menu page | 0 thru 4 starting at main |
