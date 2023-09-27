@@ -1,6 +1,5 @@
-Most of the RAM addresses here were found in this [model adjustment lua script](https://github.com/GameDJ/MMZX_Adjustments_Lua/blob/main/MMZX%20Adjustments%20by%20Meta_X.lua)(not made by me).
-
-Here is the map of any useful RAM addresses I(or other people) found(WIP, currently at: adr_final_attack_slot_overdrive):
+Here is the map of any useful RAM addresses I(or other people) found.(WIP, currently at: adr_final_attack_slot_overdrive)<br>
+A lot of the RAM addresses were found in this [model adjustment lua script](https://github.com/GameDJ/MMZX_Adjustments_Lua/blob/main/MMZX%20Adjustments%20by%20Meta_X.lua)(not made by me).
 | Address | Description | Additional notes |
 | --- | --- | --- |
 | 0x020DE7C6 | Model X color palette | |
