@@ -1,4 +1,4 @@
-Here is the map of any useful RAM addresses I(or other people) found.(WIP, currently at: adr_final_attack_slot_overdrive)<br>
+Here is the map of any useful RAM addresses I(or other people) found.(WIP)<br>
 A lot of the RAM addresses were found in this [model adjustment lua script](https://github.com/GameDJ/MMZX_Adjustments_Lua/blob/main/MMZX%20Adjustments%20by%20Meta_X.lua)(not made by me).
 | Address | Description | Additional notes |
 | --- | --- | --- |
