@@ -1,44 +1,45 @@
-F3 = Character mugshot
-(
-00 = None
-01 = Sound only(bad connection)
-02 = Sound only(Giro Express)
-03 = Sound only(Slither Inc.)
-04 = Sound only
-05 = Player
-06 = Player(Happy)
-07 = Player(Angry)
-08 = Player(Sad)
-09 = Prairie
-0A = Prairie(Happy)
-0B = Prairie(Angry)
-0C = Prairie(Sad)
-0D = Giro
-0E = Giro(Happy)
-0F = Giro(Angry)
-10 = Giro(Sigh)
-11 = Giro(Model Z)
-12 = Giro(Model Z, Wounded)
-13 = Giro(Model Z, Possesed)
-14 = Serpent
-15 = Serpent(Model W)
-16 = Serpent(Model W Phase 2)
-17 = Serpent(Model W Phase 2, wounded)
-18 = Prometheus
-19 = Pandora
-1A = Lurerre
-1B = Hivolt
-1C = Hurricaune
-1D = Purprill
-1E = Leganchor
-1F = Flammole
-20 = Protectos
-21 = Fistleo
-22 = Fleuve
-23 = Guardian
-24 = Guardian(Female)
-25 = Carrelet
-26 = Hareng
+Character mugshot
+| Value | Description |
+| - | - |
+| 00 | None
+| 01 | Sound only(bad connection)
+| 02 | Sound only(Giro Express)
+| 03 | Sound only(Slither Inc.)
+| 04 | Sound only
+| 05 | Player
+| 06 | Player(Happy)
+| 07 | Player(Angry)
+| 08 | Player(Sad)
+| 09 | Prairie
+| 0A | Prairie(Happy)
+| 0B | Prairie(Angry)
+| 0C | Prairie(Sad)
+| 0D = Giro
+| 0E = Giro(Happy)
+| 0F = Giro(Angry)
+| 10 = Giro(Sigh)
+| 11 = Giro(Model Z)
+| 12 = Giro(Model Z, Wounded)
+| 13 = Giro(Model Z, Possesed)
+| 14 = Serpent
+| 15 = Serpent(Model W)
+| 16 = Serpent(Model W Phase 2)
+| 17 = Serpent(Model W Phase 2, wounded)
+| 18 = Prometheus
+| 19 = Pandora
+| 1A = Lurerre
+| 1B = Hivolt
+| 1C = Hurricaune
+| 1D = Purprill
+| 1E = Leganchor
+| 1F = Flammole
+| 20 = Protectos
+| 21 = Fistleo
+| 22 = Fleuve
+| 23 = Guardian
+| 24 = Guardian(Female)
+| 25 = Carrelet
+| 26 = Hareng
 27 = Cédre
 28 = Sardine
 29 = Scombrésoce
