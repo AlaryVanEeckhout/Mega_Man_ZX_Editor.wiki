@@ -1,10 +1,11 @@
-This is the list of(currently just graphics) addresses I found(and managed to identify at least a bit) using Crystaltile2
+This is the list of(currently just graphics) addresses I found(and managed to identify at least a bit) using Crystaltile2<br>
+All graphics in obj_fnt seem to be in GBA 4bpp
 
 | Address | Description |
 | - | - |
 | 863E00 ~ 864D48 | English Font(NDS 1bpp, 1x2) |
 | | |
-| F09004 | Start of obj.fnt |
+| F09004 | Start of obj_fnt.bin |
 | F13444 | Model Z(boss) sabers |
 | F151E8 | Floating A1eye enemy |
 | F1815C | Little hopper enemy |
@@ -123,4 +124,4 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 15B6004 | Model Fx(ladder+shootup) |
 | | |
 | 15C3404 | Pandora projectiles |
-| 15C73C4 | End of obj.fnt |
+| 15C73C4 | End of obj_fnt.bin |
