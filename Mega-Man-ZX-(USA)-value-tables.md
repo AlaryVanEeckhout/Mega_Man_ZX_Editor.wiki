@@ -1,4 +1,4 @@
-Character mugshot:
+# Character mugshot:
 | Value | Description |
 | - | - |
 | 00 | None |
@@ -156,7 +156,7 @@ Character mugshot:
 | 98 | Aile(Model Ox, Sad) |
 | 99+ | Inexistant(Will act as an empty, black mugshot) | 
 
-Character name (messagebox transition will happen only if you change name):
+# Character name (messagebox transition will happen only if you change name):
 
 | Value | Description |
 | - | - |
