@@ -1,7 +1,7 @@
 This is the list of(currently just graphics) addresses I found(and managed to identify at least a bit) using Crystaltile2
 
 | Address | Description |
-| --- | --- |
+| - | - |
 | 863E00 ~ 864D48 | English Font(NDS 1bpp, 1x2) |
 | | |
 | F09004 | Start of obj.fnt |
