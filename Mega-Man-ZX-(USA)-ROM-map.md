@@ -6,17 +6,17 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 00864E00 | Start of g01.bin(Graphics, GBA 8bpp) |
 | 0086E720 | Area G tileset? |
 | 00889458 | Area G tileset2? |
-| 0088BBD8 | Flames bg animation frame1 |
-| 0088FC18 | Flames bg animation frame2 |
-| 00893C58 | Flames bg animation frame3 |
-| 00897C98 | Flames bg animation frame4 |
-| 0089BCD8 | Flames bg animation frame5 |
+| 0088BBD8 | Flames bg animation frame0 |
+| 0088FC18 | Flames bg animation frame1 |
+| 00893C58 | Flames bg animation frame2 |
+| 00897C98 | Flames bg animation frame3 |
+| 0089BCD8 | Flames bg animation frame4 |
 | 008C2400 | Start of g03.bin(Graphics, GBA 8bpp) |
-| 008D4F20 | Flames bg animation frame1 |
-| 008D8F60 | Flames bg animation frame2 |
-| 008DCFA0 | Flames bg animation frame3 |
-| 008E0FE0 | Flames bg animation frame4 |
-| 008E5020 | Flames bg animation frame5 |
+| 008D4F20 | Flames bg animation frame0 |
+| 008D8F60 | Flames bg animation frame1 |
+| 008DCFA0 | Flames bg animation frame2 |
+| 008E0FE0 | Flames bg animation frame3 |
+| 008E5020 | Flames bg animation frame4 |
 | 00863E00 ~ 864D48 | Start of font_pal.bin(English Font, NDS 1bpp, 1x2 tiles) |
 | | |
 | 00F09004 | Start of obj_fnt.bin(Sprites&Background, GBA 4bpp) |
