@@ -13,6 +13,10 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 0089BCD8 | Flames bg animation frame5 |
 | 008C2400 | Start of g03.bin(Graphics, GBA 8bpp) |
 | 008D4F20 | Flames bg animation frame1 |
+| 008D8F60 | Flames bg animation frame2 |
+| 008DCFA0 | Flames bg animation frame3 |
+| 008E0FE0 | Flames bg animation frame4 |
+| 008E5020 | Flames bg animation frame5 |
 | 00863E00 ~ 864D48 | Start of font_pal.bin(English Font, NDS 1bpp, 1x2 tiles) |
 | | |
 | 00F09004 | Start of obj_fnt.bin(Sprites&Background, GBA 4bpp) |
