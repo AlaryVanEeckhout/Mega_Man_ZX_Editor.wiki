@@ -18,6 +18,10 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 008E0FE0 | Flames bg animation frame3 |
 | 008E5020 | Flames bg animation frame4 |
 | 00936C00 | Start of g_back_usa.bin(Save menu, GBA 8bpp) |
+| 0094CA00 | Start of g_over_usa.bin(Game over, GBA 8bpp) |
+| 0094CA84 | "Retry Mission"(unselected) |
+| 0094D504 | "GAME OVER" |
+| 0094DEC4 | "Retry Mission"(selected) |
 | 00863E00 ~ 864D48 | Start of font_pal.bin(English Font, NDS 1bpp, 1x2 tiles) |
 | | |
 | 00F09004 | Start of obj_fnt.bin(Sprites&Background, GBA 4bpp) |
