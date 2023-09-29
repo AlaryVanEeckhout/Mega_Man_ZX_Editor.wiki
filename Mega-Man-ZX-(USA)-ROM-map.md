@@ -1,7 +1,8 @@
 This is the list of(currently just graphics) addresses I found(and managed to identify at least a bit) using Crystaltile2<br>
 | Address | Description |
 | - | - |
-| 007F9E00 | Start of face.bin(Mugshots, GBA 8bpp, 6x7 tiles)
+| 007F9E00 | Start of face.bin(Mugshots, GBA 8bpp, 6x7 tiles) |
+| 007FA9E0 | First mugshot |
 | 00863E00 ~ 864D48 | Start of font_pal.bin(English Font, NDS 1bpp, 1x2 tiles) |
 | | |
 | 00F09004 | Start of obj_fnt.bin(Sprites&Background, GBA 4bpp) |
