@@ -5,7 +5,12 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 007FA9E0 | First mugshot |
 | 00864E00 | Start of g01.bin(Graphics, GBA 8bpp)
 | 0086E720 | Area G tileset? |
-| 0088C418 | Start of flames bg animation(16x14 tiles?)
+| 00889458 | Area G tileset2? |
+| 0088BBD8 | Flames bg animation frame1 |
+| 0088FC18 | Flames bg animation frame2 |
+| 00893C58 | Flames bg animation frame3 |
+| 00897C98 | Flames bg animation frame4 |
+| 0089BCD8 | Flames bg animation frame5 |
 | 00863E00 ~ 864D48 | Start of font_pal.bin(English Font, NDS 1bpp, 1x2 tiles) |
 | | |
 | 00F09004 | Start of obj_fnt.bin(Sprites&Background, GBA 4bpp) |
