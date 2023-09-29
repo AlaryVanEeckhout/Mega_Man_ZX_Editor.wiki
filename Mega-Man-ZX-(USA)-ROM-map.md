@@ -28,6 +28,11 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 0094F944 | "Abort Quest"(unselected) |
 | 00950084 | "Continue From Save Point"(selected) |
 | 00950C84 | "Continue From Save Point"(unselected) |
+| 00951904 | "Exit Game" (selected) |
+| 00952084 | "Retry Quest" (selected) |
+| 00952744 | "Exit Game" (unselected) |
+| 00952DC4 | "Retry Quest" (unselected) |
+| 00953644 | Game over background |
 | 00863E00 ~ 864D48 | Start of font_pal.bin(English Font, NDS 1bpp, 1x2 tiles) |
 | | |
 | 00F09004 | Start of obj_fnt.bin(Sprites&Background, GBA 4bpp) |
