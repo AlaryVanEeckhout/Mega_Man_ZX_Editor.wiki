@@ -22,6 +22,12 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 0094CA84 | "Retry Mission"(unselected) |
 | 0094D504 | "GAME OVER" |
 | 0094DEC4 | "Retry Mission"(selected) |
+| 0094E704 | "Abort M"(selected) |
+| 0094EC44 | "Abort M"(unselected) |
+| 0094F184 | "Abort Quest"(selected) |
+| 0094F944 | "Abort Quest"(unselected) |
+| 00950084 | "Continue From Save Point"(selected) |
+| 00950C84 | "Continue From Save Point"(unselected) |
 | 00863E00 ~ 864D48 | Start of font_pal.bin(English Font, NDS 1bpp, 1x2 tiles) |
 | | |
 | 00F09004 | Start of obj_fnt.bin(Sprites&Background, GBA 4bpp) |
