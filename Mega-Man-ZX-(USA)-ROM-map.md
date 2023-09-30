@@ -55,8 +55,9 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 00F22140 | Area K missile? |
 | 00F22E74 | Area H smoke? |
 | 00F272F0 | [Mechadragon](https://megaman.fandom.com/wiki/Mechadragon) |
-| 00F2E6B0 | Electric barrier wheel |
+| 00F2E6B0 | Area E electric barrier wheel |
 | 00F310EC | Background ship parts? |
+| 00F323A0 | [Chain Anchor](https://megaman.fandom.com/wiki/Chain_Anchor)
 | 00F34028 | B1 boss containers |
 | 00F370F0 | Firethrower projectiles |
 | 00F3A4B8 | Exploding hive enemy |
