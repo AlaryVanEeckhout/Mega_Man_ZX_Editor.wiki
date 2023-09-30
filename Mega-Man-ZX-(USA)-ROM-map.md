@@ -38,11 +38,13 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 00952DC4 | "Retry Quest" (unselected) |
 | 00953644 | Game over background |
 | | |
-| 00B8E000 | Start of j04.bin(Graphics, GBA 8bpp)
+| 00B8E000 | Start of j04.bin(Graphics, GBA 8bpp) |
 | 00BA2230 | Meteor with tentacles??? |
 | | |
-| 00C1DC00 | Start of k03.bin(Graphics, GBA 8bpp)
+| 00C1DC00 | Start of k03.bin(Graphics, GBA 8bpp) |
 | | |
+| 00C9F600 | Start of l01.bin(Graphics, GBA 8bpp) |
+| 00CC00EC | Slither Inc. Crocodile spawner |
 | 00F09004 | Start of obj_fnt.bin(Sprites&Background, GBA 4bpp) |
 | 00F13444 | Model Z(boss) sabers |
 | 00F151E8 | Floating A1eye enemy |
