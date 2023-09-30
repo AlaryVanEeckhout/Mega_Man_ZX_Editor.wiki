@@ -58,8 +58,8 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 00F2E6B0 | Area E electric barrier wheel |
 | 00F310EC | Background ship parts? |
 | 00F323A0 | [Chain Anchor](https://megaman.fandom.com/wiki/Chain_Anchor)
-| 00F34028 | B1 boss containers |
-| 00F370F0 | Firethrower projectiles |
+| 00F34028 | [Rayfly](https://megaman.fandom.com/wiki/Rayfly)'s containers |
+| 00F368F0 | [Galleon Sledder](https://megaman.fandom.com/wiki/Galleon_Sledder) thrusters and projectiles|
 | 00F3A4B8 | Exploding hive enemy |
 | 00F40814 | Area-G Fire |
 | 00F40814 | Bee mboss flying minions |
