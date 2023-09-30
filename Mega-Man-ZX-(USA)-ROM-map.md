@@ -44,17 +44,17 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 00C1DC00 | Start of k03.bin(Graphics, GBA 8bpp) |
 | | |
 | 00C9F600 | Start of l01.bin(Graphics, GBA 8bpp) |
-| 00CC00EC | Slither Inc. Crocodile spawner |
+| 00CC00EC | Slither Inc. Sphenalauncher spawner |
 | 00F09004 | Start of obj_fnt.bin(Sprites&Background, GBA 4bpp) |
 | 00F13444 | Model Z(boss) sabers |
-| 00F151E8 | Floating A1eye enemy |
-| 00F1815C | Little hopper enemy |
-| 00F18FB0 | Maverick goon(default) |
-| 00F1D1F8 | Turret enemy |
-| 00F200EC | Spinning shield enemy |
-| 00F22140 | Missile enemy? |
-| 00F22E74 | ?smoke? |
-| 00F272F0 | Fly enemy |
+| 00F151E8 | [Eyeballoon](https://megaman.fandom.com/wiki/Eyeballoon) |
+| 00F1815C | [Crickaleap](https://megaman.fandom.com/wiki/Crickaleap) |
+| 00F18FB0 | [Galleon Hunter](https://megaman.fandom.com/wiki/Galleon#Galleon_Hunter) |
+| 00F1D1F8 | [Presto Cannon](https://megaman.fandom.com/wiki/Presto_Cannon) |
+| 00F200EC | [Tornado Fencer](https://megaman.fandom.com/wiki/Tornado_Fencer) |
+| 00F22140 | Area K missile? |
+| 00F22E74 | Area H smoke? |
+| 00F272F0 | [Mechadragon](https://megaman.fandom.com/wiki/Mechadragon) |
 | 00F2E6B0 | Electric barrier wheel |
 | 00F310EC | Background ship parts? |
 | 00F34028 | B1 boss containers |
