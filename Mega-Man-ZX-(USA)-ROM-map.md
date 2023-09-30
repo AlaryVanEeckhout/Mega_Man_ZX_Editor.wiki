@@ -3,6 +3,7 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | - | - |
 | 007F9E00 | Start of face.bin(Mugshots, GBA 8bpp, 6x7 tiles) |
 | 007FA9E0 | First mugshot |
+| 00863E00 ~ 864D48 | Start of font_pal.bin(English Font, NDS 1bpp, 1x2 tiles) |
 | 00864E00 | Start of g01.bin(Graphics, GBA 8bpp) |
 | 0086E720 | Area G tileset? |
 | 00889458 | Area G tileset2? |
@@ -35,7 +36,7 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 00953644 | Game over background |
 | 00B8E000 | Start of j04.bin(Graphics, GBA 8bpp)
 | 00BA2230 | Meteor with tentacles??? |
-| 00863E00 ~ 864D48 | Start of font_pal.bin(English Font, NDS 1bpp, 1x2 tiles) |
+| 00C1DC00 | Start of k03.bin(Graphics, GBA 8bpp)
 | | |
 | 00F09004 | Start of obj_fnt.bin(Sprites&Background, GBA 4bpp) |
 | 00F13444 | Model Z(boss) sabers |
