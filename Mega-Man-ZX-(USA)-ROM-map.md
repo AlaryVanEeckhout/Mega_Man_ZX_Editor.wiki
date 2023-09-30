@@ -34,7 +34,7 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 00952DC4 | "Retry Quest" (unselected) |
 | 00953644 | Game over background |
 | 00B8E000 | Start of j04.bin(Graphics, GBA 8bpp)
-| 00BA2230 | Area J miniboss? |
+| 00BA2230 | Meteor with tentacles??? |
 | 00863E00 ~ 864D48 | Start of font_pal.bin(English Font, NDS 1bpp, 1x2 tiles) |
 | | |
 | 00F09004 | Start of obj_fnt.bin(Sprites&Background, GBA 4bpp) |
