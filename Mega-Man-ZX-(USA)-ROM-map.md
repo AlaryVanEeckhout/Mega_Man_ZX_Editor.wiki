@@ -3,6 +3,7 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | - | - |
 | 007F9E00 | Start of face.bin(Mugshots, GBA 8bpp, 6x7 tiles) |
 | 007FA9E0 | First mugshot |
+| | |
 | 00863E00 ~ 864D48 | Start of font_pal.bin(English Font, NDS 1bpp, 1x2 tiles) |
 | 00864E00 | Start of g01.bin(Graphics, GBA 8bpp) |
 | 0086E720 | Area G tileset? |
@@ -12,12 +13,14 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 00893C58 | Flames bg animation frame2 |
 | 00897C98 | Flames bg animation frame3 |
 | 0089BCD8 | Flames bg animation frame4 |
+| | |
 | 008C2400 | Start of g03.bin(Graphics, GBA 8bpp) |
 | 008D4F20 | Flames bg animation frame0 |
 | 008D8F60 | Flames bg animation frame1 |
 | 008DCFA0 | Flames bg animation frame2 |
 | 008E0FE0 | Flames bg animation frame3 |
 | 008E5020 | Flames bg animation frame4 |
+| | |
 | 00936C00 | Start of g_back_usa.bin(Save menu, GBA 8bpp) |
 | 0094CA00 | Start of g_over_usa.bin(Game over, GBA 8bpp) |
 | 0094CA84 | "Retry Mission"(unselected) |
@@ -34,8 +37,10 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 00952744 | "Exit Game" (unselected) |
 | 00952DC4 | "Retry Quest" (unselected) |
 | 00953644 | Game over background |
+| | |
 | 00B8E000 | Start of j04.bin(Graphics, GBA 8bpp)
 | 00BA2230 | Meteor with tentacles??? |
+| | |
 | 00C1DC00 | Start of k03.bin(Graphics, GBA 8bpp)
 | | |
 | 00F09004 | Start of obj_fnt.bin(Sprites&Background, GBA 4bpp) |
