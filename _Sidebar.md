@@ -22,7 +22,7 @@
 </td><td>Value Tables
       <table>
         <tr>
-          <td>(Empty)</td>
+          <td>(Possibly same values, but unconfirmed)</td>
         </tr>
       </table>
 </tr>
