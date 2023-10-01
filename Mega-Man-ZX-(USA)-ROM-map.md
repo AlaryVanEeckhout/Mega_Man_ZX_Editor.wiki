@@ -80,6 +80,8 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 00F5E98C | Basic item set |
 | 00F5FD60 | [Protectos](https://megaman.fandom.com/wiki/Protectos_the_Goreroid) missile |
 | 00F60F34 | [Protectos](https://megaman.fandom.com/wiki/Protectos_the_Goreroid) explosions/bombs |
+| 00F67D88 | [Hover Cannon](https://megaman.fandom.com/wiki/Hover_Cannon) + projectiles |
+| 00F6A75C | [GBA 8bpp] Rocks(?)
 | 00F704D4 | [Warp Prism](https://megaman.fandom.com/wiki/Warp_Prism) |
 | | |
 | 00F73E38 | Pause menu graphics |
