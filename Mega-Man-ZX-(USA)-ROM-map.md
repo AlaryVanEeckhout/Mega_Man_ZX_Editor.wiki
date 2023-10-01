@@ -72,7 +72,7 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 00F510DC | [Tentalamia](https://megaman.fandom.com/wiki/Tentalamia) projectiles |
 | 00F52E10 | Container(???) |
 | 00F53344 | Elevator |
-| | |
+| 00F54798 | Launch pod? |
 | 00F55728 | MISSION/GAMEOVER text |
 | 00F584DC | AREA text |
 | 00F5B55C | Disk numbers/letters |
