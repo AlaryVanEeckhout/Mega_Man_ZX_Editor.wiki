@@ -1,4 +1,4 @@
-| Value | Description |
+| Value(Hex) | Description |
 | - | - |
 | 00 | None |
 | 01 | Sound only(bad connection) |
