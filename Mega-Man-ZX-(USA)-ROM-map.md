@@ -86,7 +86,7 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | | |
 | 00F6DB6C | Mini Mettaur and [Remettaur](https://megaman.fandom.com/wiki/Remettaur) |
 | 00F6EB60 | [Pattrolaur](https://megaman.fandom.com/wiki/Pattrolaur)
-| 00F704D4 | [Warp Prism](https://megaman.fandom.com/wiki/Warp_Prism) |
+| 00F704B4 | [Warp Prism](https://megaman.fandom.com/wiki/Warp_Prism) |
 | | |
 | 00F73E38 | Pause menu graphics |
 | | |
