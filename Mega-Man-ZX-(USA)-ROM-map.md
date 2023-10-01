@@ -63,7 +63,8 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 00F3A4B8 | [Bee Rockets](https://megaman.fandom.com/wiki/Bee_Rockets) |
 | 00F40814 | Area-G Fire |
 | 00F448B0 | [Fly Chopper](https://megaman.fandom.com/wiki/Fly_Chopper) |
-| 00F46958 | Model F first boss hands |
+| 00F45804 | Smoke ball? |
+| 00F46958 | [Hivolt](https://megaman.fandom.com/wiki/Hivolt_the_Raptoroid) hands |
 | 00F4D254 | Area-L miniboss enemies |
 | | |
 | 00F55728 | MISSION/GAMEOVER text |
