@@ -1,5 +1,5 @@
 Note: messagebox transition will happen only if you change name
-| Value | Description |
+| Value(Hex) | Description |
 | - | - |
 | 00 | ???? |
 | 01 | Vent |
