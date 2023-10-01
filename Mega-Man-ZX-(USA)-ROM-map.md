@@ -69,6 +69,9 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 00F4C300 | Circles(???)
 | 00F4D254 | [Tentalamia](https://megaman.fandom.com/wiki/Tentalamia) attacks(yellow tentacle and red tentacle) |
 | 00F4FD08 | [Tentalamia](https://megaman.fandom.com/wiki/Tentalamia) attacks(blue tentacle and [Bora Bora](https://megaman.fandom.com/wiki/Bora_Bora)) |
+| 00F510DC | [Tentalamia](https://megaman.fandom.com/wiki/Tentalamia) projectiles |
+| 00F52E10 | Container(???) |
+| 00F53344 | Elevator |
 | | |
 | 00F55728 | MISSION/GAMEOVER text |
 | 00F584DC | AREA text |
