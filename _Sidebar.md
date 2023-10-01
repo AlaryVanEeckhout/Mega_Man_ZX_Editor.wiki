@@ -18,26 +18,11 @@
         <tr>
           <td>[Dialogue Names](https://github.com/AlaryVanEeckhout/Mega_Man_ZX_Editor/wiki/Mega-Man-ZX-(USA)-Dialogue-name-table)</td>
         </tr>
-        <tr>
-          <td>Cell 3</td>
-        </tr>
-        <tr>
-          <td>Cell 4</td>
-        </tr>
       </table>
 </td><td>Value Tables
       <table>
         <tr>
-          <td>Cell 1</td>
-        </tr>
-        <tr>
-          <td>Cell 2</td>
-        </tr>
-        <tr>
-          <td>Cell 3</td>
-        </tr>
-        <tr>
-          <td>Cell 4</td>
+          <td>(Empty)</td>
         </tr>
       </table>
 </tr>
