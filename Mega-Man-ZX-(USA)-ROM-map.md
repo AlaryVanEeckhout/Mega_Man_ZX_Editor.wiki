@@ -67,7 +67,8 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 00F46958 | [Hivolt](https://megaman.fandom.com/wiki/Hivolt_the_Raptoroid) hands |
 | 00F4832C | [Hivolt](https://megaman.fandom.com/wiki/Hivolt_the_Raptoroid) attacks |
 | 00F4C300 | Circles(???)
-| 00F4D254 | [Tentalamia](https://megaman.fandom.com/wiki/Tentalamia) enemies |
+| 00F4D254 | [Tentalamia](https://megaman.fandom.com/wiki/Tentalamia) attacks(yellow tentacle and red tentacle) |
+| 00F4FD08 | [Tentalamia](https://megaman.fandom.com/wiki/Tentalamia) attacks(blue tentacle and [Bora Bora](https://megaman.fandom.com/wiki/Bora_Bora)) |
 | | |
 | 00F55728 | MISSION/GAMEOVER text |
 | 00F584DC | AREA text |
