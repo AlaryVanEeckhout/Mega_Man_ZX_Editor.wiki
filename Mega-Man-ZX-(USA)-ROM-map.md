@@ -78,7 +78,7 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 00F5B55C | Disk numbers/letters |
 | 00F5BA90 | [Omega](https://megaman.fandom.com/wiki/Omega) projectiles? |
 | 00F5E98C | Basic item set |
-| 00F704D4 | teleporting diamond |
+| 00F704D4 | [Warp Prism](https://megaman.fandom.com/wiki/Warp_Prism) |
 | | |
 | 00F73E38 | Pause menu graphics |
 | | |
