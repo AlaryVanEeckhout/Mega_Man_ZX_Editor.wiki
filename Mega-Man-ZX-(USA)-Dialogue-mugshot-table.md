@@ -1,4 +1,3 @@
-# Character mugshot:
 | Value | Description |
 | - | - |
 | 00 | None |
