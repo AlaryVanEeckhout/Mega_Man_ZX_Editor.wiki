@@ -88,7 +88,10 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 00F6EB60 | [Pattrolaur](https://megaman.fandom.com/wiki/Pattrolaur)
 | 00F704B4 | [Warp Prism](https://megaman.fandom.com/wiki/Warp_Prism) |
 | | |
+| 00F73A30 | Rock tile? |
+| 00F73BE4 | witch doll |
 | 00F73E38 | Pause menu graphics |
+| 00F75C54 | Pause menu elements and weapons |
 | | |
 | 00F807BC | Revolver lobster enemy |
 | 00F84C58 | Exploding hopper enemy |
