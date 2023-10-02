@@ -97,6 +97,7 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | | |
 | 00F807BC | Revolver lobster enemy |
 | 00F84C58 | Exploding hopper enemy |
+| 00F86D80 | [Valkyraffe](https://megaman.fandom.com/wiki/Valkyraffe)
 | 00F94C0C | Model P first boss bomb |
 | 00F98050 | Area-H train |
 | 00F9AD58 | Popcornthrower enemy |
