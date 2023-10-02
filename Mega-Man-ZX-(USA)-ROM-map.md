@@ -3,6 +3,7 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | - | - |
 | 007F9E00 | Start of face.bin(Mugshots, GBA 8bpp, 6x7 tiles) |
 | 007FA9E0 | First mugshot |
+| 00F77BB0 | [Marine General](https://megaman.fandom.com/wiki/Marine_General)
 | | |
 | 00863E00 ~ 864D48 | Start of font_pal.bin(English Font, NDS 1bpp, 1x2 tiles) |
 | 00864E00 | Start of g01.bin(Graphics, GBA 8bpp) |
@@ -92,6 +93,7 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 00F73BE4 | witch doll |
 | 00F73E38 | Pause menu graphics |
 | 00F75C54 | Pause menu elements and weapons |
+| 00F77BB0 | [Marine General](https://megaman.fandom.com/wiki/Marine_General)
 | | |
 | 00F807BC | Revolver lobster enemy |
 | 00F84C58 | Exploding hopper enemy |
