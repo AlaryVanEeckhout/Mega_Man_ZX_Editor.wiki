@@ -121,6 +121,11 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 00FE4610 | [Lurerre](https://megaman.fandom.com/wiki/Lurerre_the_Abysroid) missile |
 | 00FE4F64 | Ladder |
 | 00FE5B38 | [Prometheus](https://megaman.fandom.com/wiki/Prometheus) aura |
+| 00FE6878 | Missile? |
+| 00FE7A98 | Bomb? |
+| 00FE80F8 | [Prometheus](https://megaman.fandom.com/wiki/Prometheus) rays |
+| 00FE8D38 | [Prometheus](https://megaman.fandom.com/wiki/Prometheus) spikes(vertical) |
+| 00FE9AD8 | [Prometheus](https://megaman.fandom.com/wiki/Prometheus) spikes(horizontal) |
 | | |
 | 0101DD1C | Chips |
 | 01014E04 | Wheel enemy |
