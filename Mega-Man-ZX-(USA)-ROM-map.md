@@ -112,7 +112,8 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 00FD2D28 | Mouse enemy |
 | 00FD50DC | Bat enemy |
 | 00FD72E4 | [GBA 8bpp] "MEGA MAN"(title screen) |
-| 00FD944C | Title screen menus |
+| 00FD944C | Possibly title screen related |
+| 00FDBE0C | Title screen menus |
 | 00FE16E8 | Crab enemy |
 | 00FE4610 | Model L first boss miss. |
 | 0101DD1C | Chips |
