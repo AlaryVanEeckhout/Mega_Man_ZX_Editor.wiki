@@ -118,7 +118,7 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 00FDEA14 | [Electric Dart](https://megaman.fandom.com/wiki/Electric_Dart) carapace |
 | 00FE16E8 | [Electric Dart](https://megaman.fandom.com/wiki/Electric_Dart) |
 | 00FE373C | [Galleon Wing](https://megaman.fandom.com/wiki/Galleon_Wing) |
-| 00FE4610 | Model L first boss miss. |
+| 00FE4610 | [Lurerre](https://megaman.fandom.com/wiki/Lurerre_the_Abysroid) missile |
 | 0101DD1C | Chips |
 | 01014E04 | Wheel enemy |
 | 0102A400 | Circus lamp |
