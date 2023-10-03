@@ -1,4 +1,5 @@
 This is the list of(currently just graphics) addresses I found(and managed to identify at least a bit) using Crystaltile2<br>
+reference for enemy and character names: https://megaman.fandom.com/wiki/Mega_Man_ZX_database
 | Address | Description |
 | - | - |
 | 007F9E00 | Start of face.bin(Mugshots, GBA 8bpp, 6x7 tiles) |
