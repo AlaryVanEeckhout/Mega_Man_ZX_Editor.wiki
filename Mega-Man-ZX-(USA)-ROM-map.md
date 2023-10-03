@@ -46,7 +46,7 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 00C9F600 | Start of l01.bin(Graphics, GBA 8bpp) |
 | 00CC00EC | Slither Inc. Sphenalauncher spawner |
 | 00F09004 | Start of obj_fnt.bin(Sprites&Background, GBA 4bpp) |
-| 00F13444 | Model Z(boss) sabers |
+| 00F13444 | Model Z(boss) slashes |
 | 00F151E8 | [Eyeballoon](https://megaman.fandom.com/wiki/Eyeballoon) |
 | 00F1815C | [Crickaleap](https://megaman.fandom.com/wiki/Crickaleap) |
 | 00F18FB0 | [Galleon Hunter](https://megaman.fandom.com/wiki/Galleon#Galleon_Hunter) |
@@ -123,9 +123,14 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 00FE5B38 | [Prometheus](https://megaman.fandom.com/wiki/Prometheus) aura |
 | 00FE6878 | Missile? |
 | 00FE7A98 | Bomb? |
-| 00FE80F8 | [Prometheus](https://megaman.fandom.com/wiki/Prometheus) rays |
+| 00FE80F8 | [Prometheus](https://megaman.fandom.com/wiki/Prometheus) spike rays |
 | 00FE8D38 | [Prometheus](https://megaman.fandom.com/wiki/Prometheus) spikes(vertical) |
 | 00FE9AD8 | [Prometheus](https://megaman.fandom.com/wiki/Prometheus) spikes(horizontal) |
+| 00FEA998 | [Prometheus](https://megaman.fandom.com/wiki/Prometheus) spikes2(vertical) |
+| 00FEB458 | [Prometheus](https://megaman.fandom.com/wiki/Prometheus) spikes2(horizontal) |
+| 00FEC318 | [Prometheus](https://megaman.fandom.com/wiki/Prometheus) fire |
+| 00FEDBB0 | [Prometheus](https://megaman.fandom.com/wiki/Prometheus) slashes |
+| 00FF0124 | [Orehawk](https://megaman.fandom.com/wiki/Orehawk) |
 | | |
 | 0101DD1C | Chips |
 | 01014E04 | Wheel enemy |
@@ -146,10 +151,10 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 010A68F0 | Model Fx bullet edittext |
 | 010A7204 | Biometal text |
 | 010A99C8 | X/Zx projectiles |
-| 010ABB08 | Zx sabers |
-| 010C51B8 | Hx sabers |
-| 010D88B0 | Lx sabers |
-| 010F2578 | Ox sabers |
+| 010ABB08 | Zx slashes |
+| 010C51B8 | Hx slashes |
+| 010D88B0 | Lx slashes |
+| 010F2578 | Ox slashes |
 | 0110FD04 | Model select Blogo |
 | 011104D4 | Biometal |
 | | |
@@ -168,7 +173,7 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 012BD604 | Charge particles |
 | | |
 | 012D9348 | Model Z |
-| 012F2398 | Model Z sabers |
+| 012F2398 | Model Z slashes |
 | | |
 | 01326138 | Lava goon |
 | 0135FA04 | Maverick goon |
