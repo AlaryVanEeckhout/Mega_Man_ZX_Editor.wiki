@@ -115,7 +115,8 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 00FD944C | Possibly title screen related |
 | 00FDBE0C | Title screen menus |
 | 00FDE460 | Title screen cursor |
-| 00FE16E8 | Crab enemy |
+| 00FDEA14 | [Electric Dart](https://megaman.fandom.com/wiki/Electric_Dart) carapace |
+| 00FE16E8 | [Electric Dart](https://megaman.fandom.com/wiki/Electric_Dart) |
 | 00FE4610 | Model L first boss miss. |
 | 0101DD1C | Chips |
 | 01014E04 | Wheel enemy |
