@@ -133,7 +133,10 @@ Reference for enemy and character names: https://megaman.fandom.com/wiki/Mega_Ma
 | 00FEDBB0 | [Prometheus](https://megaman.fandom.com/wiki/Prometheus) slashes |
 | 00FF0124 | [Orehawk](https://megaman.fandom.com/wiki/Orehawk) |
 | | |
-| 00FF46F8 | Crescent-shaped projectile |
+| 00FF46F8 | [Orehawk](https://megaman.fandom.com/wiki/Orehawk) projectile? |
+| 00FF4C6C | [Steephinx](https://megaman.fandom.com/wiki/Steephinx) |
+| 00FFA934 | [Diadrake](https://megaman.fandom.com/wiki/Diadrake) |
+| 00FFDF88 | [Diadrake](https://megaman.fandom.com/wiki/Diadrake) projectiles? |
 | 0101DD1C | Chips |
 | 01014E04 | Wheel enemy |
 | 0102A400 | Circus lamp |
