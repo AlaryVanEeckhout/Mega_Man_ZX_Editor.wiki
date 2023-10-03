@@ -3,7 +3,6 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | - | - |
 | 007F9E00 | Start of face.bin(Mugshots, GBA 8bpp, 6x7 tiles) |
 | 007FA9E0 | First mugshot |
-| 00F77BB0 | [Marine General](https://megaman.fandom.com/wiki/Marine_General)
 | | |
 | 00863E00 ~ 864D48 | Start of font_pal.bin(English Font, NDS 1bpp, 1x2 tiles) |
 | 00864E00 | Start of g01.bin(Graphics, GBA 8bpp) |
@@ -112,6 +111,7 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 | 00FCFF60 | Turtle enemy |
 | 00FD2D28 | Mouse enemy |
 | 00FD50DC | Bat enemy |
+| 00FD72E4 | "MEGA MAN" |
 | 00FD944C | Title screen menus |
 | 00FE16E8 | Crab enemy |
 | 00FE4610 | Model L first boss miss. |
