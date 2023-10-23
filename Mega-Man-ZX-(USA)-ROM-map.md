@@ -137,7 +137,8 @@ Reference for enemy and character names: https://megaman.fandom.com/wiki/Mega_Ma
 | 00FF4C6C | [Steephinx](https://megaman.fandom.com/wiki/Steephinx) |
 | 00FFA934 | [Diadrake](https://megaman.fandom.com/wiki/Diadrake) |
 | 00FFDF88 | [Diadrake](https://megaman.fandom.com/wiki/Diadrake) projectiles? |
-| 01009CD0 | [Serpent (2nd form)](https://megaman.fandom.com/wiki/Serpent#Second_form)
+| 01009CD0 | [Serpent (2nd form)](https://megaman.fandom.com/wiki/Serpent#Second_form) |
+| 0100B304 | [Model W Core](https://megaman.fandom.com/wiki/Model_W?file=Serpent_-_modelWcore.jpg#Model_W) |
 | 0101DD1C | Chips |
 | 01014E04 | Wheel enemy |
 | 0102A400 | Circus lamp |
