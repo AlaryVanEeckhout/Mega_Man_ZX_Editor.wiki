@@ -151,7 +151,7 @@ This table shows all chars that differ from the [ASCII table](https://www.rapidt
 | 0xed | BUTTON R RIGHT | |
 | 0xee | 🡅 | |
 | 0xef | 🡇 | |
-| 0xF0 | Last chars of font | Sets next char to the char at the index of 0xF0 + value(arrowleft, arrowright, arrowchoice) |
+| 0xF0 | Last chars of font | Sets next char to the char at the index of 0xF0 + value(0x00 => 🡄, 0x01 => 🡆, and 0x02 => ⯈) |
 | 0xF1 | Set color | Interprets the next half-word as a color index(white, red, blue, green, gray). values greater than 4 have weird effects. |
 | 0xF2 | Set placement | Interprets the next half-word as an indicator for the "placement"(top, bottom, left, right) of the current dialogue box. |
 | 0xF3 | Set mugshot | Interprets the next half-word as a mugshot index to set that mugshot for the current dialogue box |
