@@ -1,4 +1,4 @@
-In this game the dialogue scripts are stored in files named with the prefix "talk_"
+In this game the dialogue scripts are stored in files named with the prefix "talk_".<br>
 Each byte(or pair of hexadecimal digits) corresponds to a char in the game's encoding(has similarities with [ASCII](https://en.wikipedia.org/wiki/American_Standard_Code_for_Information_Interchange)).<br>
 Some of them(>0xEF) have special behaviors and are not interpreted as chars to draw on screen.<br>
 
