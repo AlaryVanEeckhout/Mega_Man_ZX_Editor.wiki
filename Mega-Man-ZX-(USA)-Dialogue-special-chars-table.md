@@ -1,5 +1,5 @@
 In this game the dialogue scripts are stored in files named with the prefix "talk_"
-Each half-word(two bytes, or hexadecimal digits) corresponds to a char in the game's encoding(has similarities with [ASCII](https://en.wikipedia.org/wiki/American_Standard_Code_for_Information_Interchange)).<br>
+Each byte(or pair of hexadecimal digits) corresponds to a char in the game's encoding(has similarities with [ASCII](https://en.wikipedia.org/wiki/American_Standard_Code_for_Information_Interchange)).<br>
 Some of them(>0xEF) have special behaviors and are not interpreted as chars to draw on screen.<br>
 
 This table shows all chars that differ from the [ASCII table](https://www.rapidtables.com/code/text/ascii-table.html)(chars 0x00 to 0x1F from the normal ASCII table are excluded, which means char 0x00-0x5E/0x80-0xDF for this table += 0x20 for the normal/extended ASCII table)
