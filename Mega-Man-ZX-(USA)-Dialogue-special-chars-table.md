@@ -161,7 +161,7 @@ This table shows all chars that differ from the [ASCII table](https://www.rapidt
 | 0xF7 | ??? | |
 | 0xF8 | Set name | Interprets the next half-word as a name index to set the name associated with the current dialogue box |
 | 0xF9 | ??? | Seems to interpret the next two half-words as arguments |
-| 0xFA | Player name | writes the player's name. Useful to reduce the amount of space used in a dialogue. Note that this character doesn't seem to be used in the original game. |
+| 0xFA | Player name | writes the player's name. Useful to reduce the amount of space used in a dialogue. Note that this character doesn't seem to be used in the intro of the game, but it appears to be otherwise always used in dialogues. |
 | 0xFB | 3 choices* | sets this page's three lines as choices that can be selected. |
 | 0xFC | Newline | if this value isn't used at the end of each line, the next characters will overlap those from the previous line |
 | 0xFD | New page | |
