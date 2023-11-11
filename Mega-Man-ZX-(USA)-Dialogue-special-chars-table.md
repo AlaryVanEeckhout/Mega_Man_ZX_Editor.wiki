@@ -135,20 +135,20 @@ This table shows all chars that differ from the [ASCII table](https://www.rapidt
 | 0xdd | ỳ | |
 | 0xde | þ | |
 | 0xdf | ÿ | |
-| 0xe0 | DPAD LEFT | |
-| 0xe1 | DPAD RIGHT | |
-| 0xe2 | BUTTON A LEFT | |
-| 0xe3 | BUTTON A RIGHT | |
-| 0xe4 | BUTTON B LEFT |
-| 0xe5 | BUTTON B RIGHT | |
-| 0xe6 | BUTTON X LEFT |
-| 0xe7 | BUTTON X RIGHT | |
-| 0xe8 | BUTTON Y LEFT |
-| 0xe9 | BUTTON Y RIGHT | |
-| 0xea | BUTTON L LEFT |
-| 0xeb | BUTTON L RIGHT | |
-| 0xec | BUTTON R LEFT |
-| 0xed | BUTTON R RIGHT | |
+| 0xe0 | DPAD<br> (LEFT HALF) | |
+| 0xe1 | DPAD<br> (RIGHT HALF) | |
+| 0xe2 | BUTTON A<br> (LEFT HALF) | |
+| 0xe3 | BUTTON A<br> (RIGHT HALF) | |
+| 0xe4 | BUTTON B<br> (LEFT HALF) |
+| 0xe5 | BUTTON B<br> (RIGHT HALF) | |
+| 0xe6 | BUTTON X<br> (LEFT HALF) |
+| 0xe7 | BUTTON X<br> (RIGHT HALF) | |
+| 0xe8 | BUTTON Y<br> (LEFT HALF) |
+| 0xe9 | BUTTON Y<br> (RIGHT HALF) | |
+| 0xea | BUTTON L<br> (LEFT HALF) |
+| 0xeb | BUTTON L<br> (RIGHT HALF) | |
+| 0xec | BUTTON R<br> (LEFT HALF) |
+| 0xed | BUTTON R<br> (RIGHT HALF) | |
 | 0xee | 🡅 | |
 | 0xef | 🡇 | |
 | 0xF0 | Last chars of font | Sets next char to the char at the index of 0xF0 + value(0x00 => 🡄, 0x01 => 🡆, and 0x02 => ⯈) |
