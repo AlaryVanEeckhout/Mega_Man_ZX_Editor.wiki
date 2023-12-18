@@ -39,7 +39,7 @@ This table shows all chars that differ from the [ASCII table](https://www.rapidt
 | 0x7d | | unknown char, empty in font |
 | 0x7e | ž | |
 | 0x7f | Ÿ | |
-| 0x80 |   | empty in font |
+| 0x80 |   | space(again) |
 | 0x81 | ¡ | |
 | 0x82 | ¢ | |
 | 0x83 | £ | |
@@ -52,7 +52,7 @@ This table shows all chars that differ from the [ASCII table](https://www.rapidt
 | 0x8a | ª | |
 | 0x8b | « | |
 | 0x8c | ¬ | empty in font |
-| 0x8d |  | empty in font |
+| 0x8d |  | empty |
 | 0x8e | ® | |
 | 0x8f | ¯ | empty in font |
 | 0x90 | ° | |
