@@ -19,7 +19,7 @@
           <td>[Dialogue Names](https://github.com/AlaryVanEeckhout/Mega_Man_ZX_Editor/wiki/Mega-Man-ZX-(USA)-Dialogue-name-table)</td>
         </tr>
         <tr>
-          <td>[Font Chars](https://github.com/AlaryVanEeckhout/Mega_Man_ZX_Editor/wiki/Mega-Man-ZX-(USA)-Dialogue-special-chars-table)
+          <td>[Font Chars](https://github.com/AlaryVanEeckhout/Mega_Man_ZX_Editor/wiki/Mega-Man-ZX-(USA)-Dialogue-chars-table)
         </tr>
       </table>
 </td><td>Value Tables
