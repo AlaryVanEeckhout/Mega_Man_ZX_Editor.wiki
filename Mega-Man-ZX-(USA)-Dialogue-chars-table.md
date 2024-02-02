@@ -263,4 +263,4 @@ This table shows all chars from the game's English font (chars 0x00 to 0x1F from
 | 0xFE | End dialogue | |
 | 0xFF | ??? | Behaves like 0xFE, but is used for other purposes. |
 
-*Note: due to choices having an arrow in front of them, you should leave two spaces at the start of each line that corresponds to a choice, so that the arrow doesn't overwrite any text in that zone.
+*Note: due to choices having an arrow in front of them, you should leave two spaces at the start of each line that corresponds to a choice, so that the arrow doesn't overlap any text in that zone.
