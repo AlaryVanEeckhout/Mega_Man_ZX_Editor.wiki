@@ -98,7 +98,7 @@ This table shows all chars from the game's English font (chars 0x00 to 0x1F from
 | 0x59 | y | ASCII |
 | 0x5A | z | ASCII |
 | 0x5B | { | ASCII |
-| 0x5C | | | ASCII |
+| 0x5C | \| | ASCII |
 | 0x5D | } | ASCII |
 | 0x5E | ~ | ASCII |
 | 0x5F | ⠂ | |
