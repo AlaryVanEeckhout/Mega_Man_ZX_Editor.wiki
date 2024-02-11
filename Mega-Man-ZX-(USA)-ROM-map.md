@@ -2,12 +2,6 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 Reference for enemy and character names: https://megaman.fandom.com/wiki/Mega_Man_ZX_database
 | Address | Description |
 | - | - |
-| 00303A90 | boss explosion effects?(GBA 8bpp) |
-| 003D91B4 | area D switch and light beams in background(GBA 8bpp) |
-| 00420819 | area D light beams in background(again, GBA 8bpp) |
-| 00479660 | area M agitated pipes background(GBA 8bpp) |
-| 00496220 | cyber elves(boss rush?, GBA 8bpp) |
-| 0059A5FC | "package unit"(GBA 4bpp) |
 | 007F9E00 | Start of face.bin(Mugshots, GBA 8bpp, 6x7 tiles) |
 | 007FA9E0 | First mugshot |
 | | |
