@@ -7,7 +7,13 @@ Reference for enemy and character names: https://megaman.fandom.com/wiki/Mega_Ma
 | 00420819 | area D light beams in background(again, GBA 8bpp) |
 | 00479660 | area M agitated pipes background(GBA 8bpp) |
 | 00496220 | cyber elves(boss rush?, GBA 8bpp) |
-| 00589284 | Start of dm23 "unit" text(GBA 4bpp) |
-| 00589724 | "game unit"(GBA 4bpp) |
-| 0058C924 | "animation unit"(GBA 4bpp) |
-| 0059A5FC | "package unit"(GBA 4bpp) |
+| 00589284 | Start of dm23 credits text(GBA 4bpp) |
+| 00589724 | "game unit" |
+| 0058C924 | "animation unit" |
+| 0059A5FC | "package unit" |
+| 00592F64 | "sound unit" |
+| 00594224 | "voice cast" |
+| 0059AD04 | "publicity unit" |
+| 0059B7C4 | "promotion unit" |
+| 0059BDC4 | "quality management unit" |
+| 0059D204 | "special thanks" |
