@@ -10,7 +10,7 @@
 
 [ROM map](https://github.com/AlaryVanEeckhout/Mega_Man_ZX_Editor/wiki/Mega-Man-ZX-(USA)-ROM-map)</td><td>
 
-[ROM map]</td></tr><tr><td>Value Tables
+[ROM map](https://github.com/AlaryVanEeckhout/Mega_Man_ZX_Editor/wiki/Rockman-ZX-(JP)-ROM-map)</td></tr><tr><td>Value Tables
       <table>
         <tr>
           <td>[Dialogue Mugshots](https://github.com/AlaryVanEeckhout/Mega_Man_ZX_Editor/wiki/Mega-Man-ZX-(USA)-Dialogue-mugshot-table)</td>
