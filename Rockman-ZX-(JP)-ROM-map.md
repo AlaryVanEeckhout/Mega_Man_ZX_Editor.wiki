@@ -1,5 +1,5 @@
 This is the list of(currently just graphics) addresses I found(and managed to identify at least a bit) using Crystaltile2<br>
-Reference for enemy and character names: https://megaman.fandom.com/wiki/Mega_Man_ZX_database
+Reference for enemy and character names: https://megaman.fandom.com/wiki/Mega_Man_ZX_database<br>
 Addresses are 0x2CC00 before USA addresses(?)
 | Address | Description |
 | - | - |
