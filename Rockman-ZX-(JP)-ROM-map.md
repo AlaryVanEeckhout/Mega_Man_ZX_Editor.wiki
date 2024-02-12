@@ -17,3 +17,5 @@ Reference for enemy and character names: https://megaman.fandom.com/wiki/Mega_Ma
 | 0059B7C4 | "promotion unit" |
 | 0059BDC4 | "quality management unit" |
 | 0059D204 | "special thanks" |
+| 005F5BA8 | area E tileset(GBA 8bpp) |
+| 006F5A48 | pause menu(GBA 4bpp) |
