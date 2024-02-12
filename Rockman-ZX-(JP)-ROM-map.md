@@ -1,6 +1,6 @@
 This is the list of(currently just graphics) addresses I found(and managed to identify at least a bit) using Crystaltile2<br>
 Reference for enemy and character names: https://megaman.fandom.com/wiki/Mega_Man_ZX_database<br>
-Addresses are 0x2CC00 before USA addresses(?)
+Addresses are 0x2CC00 before USA addresses
 | Address | Description |
 | - | - |
 | 00303A90 | boss explosion effects?(GBA 8bpp) |
@@ -23,3 +23,6 @@ Addresses are 0x2CC00 before USA addresses(?)
 | 006F83A8 | "R.O.C.K. SYSTEM" secondary screen(GBA 4bpp) |
 | 00841B20 | Area G tileset? |
 | 0085C860 | Area G tileset2? |
+| 0085EFD8 | Flames bg animation frame0 |
+| 00904280 | Start of g_back.bin (Save/Database menu, GBA 4bpp) |
+| 0094D3A0 | Door Animals |
