@@ -20,7 +20,7 @@ Addresses are 0x2CC00 before USA addresses
 | 0059D204 | "special thanks" |
 | 005F5BA8 | area E tileset(GBA 8bpp) |
 | 006F5A48 | subscreen UI(GBA 4bpp) |
-| 006F83A8 | "R.O.C.K. SYSTEM" secondary screen(GBA 4bpp) |
+| 006F83A8 | subscreen "R.O.C.K. SYSTEM"(GBA 4bpp) |
 | 00841B20 | Area G tileset? |
 | 0085C860 | Area G tileset2? |
 | 0085EFD8 | Flames bg animation frame0 |
