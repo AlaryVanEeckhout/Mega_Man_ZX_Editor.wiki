@@ -148,7 +148,7 @@ Addresses are 0x2CC00 after JP addresses
 | 0102E604 | Circus toy grabber |
 | 01031604 | Minigame diamond |
 | 0103E484 | Guardian soldier |
-| 01043150 | Serpent |
+| 01043150 | [Serpent](https://megaman.fandom.com/wiki/Serpent) |
 | | |
 | 010770D0 | Model Fx bulletedit |
 | 0107AE04 | save data text |
@@ -200,7 +200,10 @@ Addresses are 0x2CC00 after JP addresses
 | 0149C004 | Giro |
 | 014A3A04 | Prairie |
 | 014AAE04 | Biometal Model X |
-| 014AE604 | ???(has legs like Aile) |
+| 014AE6F4 | Guardians |
+| 014AE954 | Thon |
+| 014B13F0 | Fleuve |
+| 014B32B0 | [Serpent(1st form)](https://megaman.fandom.com/wiki/Serpent#First_form) |
 | | |
 | 014E2204 | Prometheus(Boss) |
 | 0150F004 | Pandora |
