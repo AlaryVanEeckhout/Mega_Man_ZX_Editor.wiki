@@ -1,9 +1,9 @@
 This is the list of(currently just graphics) addresses I found(and managed to identify at least a bit) using Crystaltile2<br>
-Reference for enemy and character names: https://megaman.fandom.com/wiki/Mega_Man_ZX_database
+Reference for enemy and character names: https://megaman.fandom.com/wiki/Mega_Man_ZX_database<br>
 Addresses are 0x2CC00 after JP addresses
 | Address | Description |
 | - | - |
-| 00722A48 | pause menu(GBA 4bpp) |
+| 00722A48 | model FX bullet edit menu(GBA 4bpp) |
 | 007F9E00 | Start of face.bin(Mugshots, GBA 8bpp, 6x7 tiles) |
 | 007FA9E0 | First mugshot |
 | | |
