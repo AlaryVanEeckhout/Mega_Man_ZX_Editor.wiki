@@ -2,6 +2,7 @@ This is the list of(currently just graphics) addresses I found(and managed to id
 Reference for enemy and character names: https://megaman.fandom.com/wiki/Mega_Man_ZX_database
 | Address | Description |
 | - | - |
+| 00722A48 | pause menu(GBA 4bpp) |
 | 007F9E00 | Start of face.bin(Mugshots, GBA 8bpp, 6x7 tiles) |
 | 007FA9E0 | First mugshot |
 | | |
