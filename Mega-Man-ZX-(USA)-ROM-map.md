@@ -3,7 +3,7 @@ Reference for enemy and character names: https://megaman.fandom.com/wiki/Mega_Ma
 Addresses are 0x2CC00 after JP addresses
 | Address | Description |
 | - | - |
-| 00722A48 | model Fx bullet edit menu(GBA 4bpp) |
+| 00722A48 | subscreen UI(GBA 4bpp) |
 | 007F9E00 | Start of face.bin(Mugshots, GBA 8bpp, 6x7 tiles) |
 | 007FA9E0 | First mugshot |
 | | |
