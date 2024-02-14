@@ -210,7 +210,7 @@ Addresses are 0x2CC00 after JP addresses
 | 014B13F0 | [Fleuve](https://megaman.fandom.com/wiki/Guardians#Fleuve) |
 | 014B32B0 | [Serpent(1st form)](https://megaman.fandom.com/wiki/Serpent#First_form)(8x8 tiles) |
 | 014DB54C | [Leganchor](https://megaman.fandom.com/wiki/Leganchor_the_Gelroid)'s face |
-| 014E2204 | Prometheus(Boss) |
+| 014E237C | Prometheus(Boss) |
 | 0150F004 | Pandora |
 | 01514C04 | Biometal Model Z+H |
 | 01518604 | Biometal Model P+H |
