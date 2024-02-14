@@ -200,9 +200,14 @@ Addresses are 0x2CC00 after JP addresses
 | 0149C004 | Giro |
 | 014A3A04 | Prairie |
 | 014AAE04 | Biometal Model X |
-| 014AE6F4 | Guardians |
-| 014AE954 | Thon |
-| 014B13F0 | Fleuve |
+| 014AE6F4 | [Carrelet](https://megaman.fandom.com/wiki/Guardians#Carrelet)|
+| 014AE954 | [Thon](https://megaman.fandom.com/wiki/Guardians#Thon) |
+| 014AEDF4 | [Congre](https://megaman.fandom.com/wiki/Guardians#Congre) |
+| 014AF574 | [Hareng](https://megaman.fandom.com/wiki/Guardians#Hareng) |
+| 014AF814 | [Scombrésoce](https://megaman.fandom.com/wiki/Guardians#Scombr%C3%A9soce) |
+| 014AFAB4 | [Truite](https://megaman.fandom.com/wiki/Guardians#Truite) |
+| 014B13F0 | [Fleuve](https://megaman.fandom.com/wiki/Guardians#Fleuve) |
+| 014B0414 | [Sardine](https://megaman.fandom.com/wiki/Guardians#Sardine) |
 | 014B32B0 | [Serpent(1st form)](https://megaman.fandom.com/wiki/Serpent#First_form) |
 | | |
 | 014E2204 | Prometheus(Boss) |
