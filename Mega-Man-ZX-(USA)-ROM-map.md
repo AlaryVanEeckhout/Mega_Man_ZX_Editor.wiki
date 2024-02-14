@@ -212,6 +212,7 @@ Addresses are 0x2CC00 after JP addresses
 | 014DB54C | [Leganchor](https://megaman.fandom.com/wiki/Leganchor_the_Gelroid)'s face |
 | 014E237C | [Prometheus](https://megaman.fandom.com/wiki/Prometheus)(Boss) |
 | 014FB6F4 | [Heat Face](https://megaman.fandom.com/wiki/Face#Heat_Face) |
+| 01502210 | [Lurrere](https://megaman.fandom.com/wiki/Lurerre_the_Abysroid)'s fish part |
 | 0150F004 | Pandora |
 | 01514C04 | Biometal Model Z+H |
 | 01518604 | Biometal Model P+H |
