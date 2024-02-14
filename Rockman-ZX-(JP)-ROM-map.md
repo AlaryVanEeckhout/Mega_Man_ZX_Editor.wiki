@@ -19,7 +19,7 @@ Addresses are 0x2CC00 before USA addresses
 | 0059BDC4 | "quality management unit" |
 | 0059D204 | "special thanks" |
 | 005F5BA8 | area E tileset(GBA 8bpp) |
-| 006F5A48 | pause menu(GBA 4bpp) |
+| 006F5A48 | model Fx bullet edit menu(GBA 4bpp) |
 | 006F83A8 | "R.O.C.K. SYSTEM" secondary screen(GBA 4bpp) |
 | 00841B20 | Area G tileset? |
 | 0085C860 | Area G tileset2? |
