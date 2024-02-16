@@ -112,7 +112,7 @@ This table shows all chars from the game's English font (chars 0x00 to 0x1F from
 | 0x67 | | unknown char, empty in font |
 | 0x68 | ˆ | |
 | 0x69 | | unknown char, empty in font |
-| 0x6A | š | |
+| 0x6A | Š | |
 | 0x6B | ⟨ | |
 | 0x6C | Œ | |
 | 0x6D | | unknown char, empty in font |
