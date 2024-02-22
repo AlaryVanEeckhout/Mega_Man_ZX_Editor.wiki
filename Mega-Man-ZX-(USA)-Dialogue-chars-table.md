@@ -261,6 +261,6 @@ This table shows all chars from the game's English font (chars 0x00 to 0x1F from
 | 0xFC | Newline | if this value isn't used at the end of each line, the next characters will overlap those from the previous line |
 | 0xFD | New page | |
 | 0xFE | End dialogue | |
-| 0xFF | ??? | Behaves like 0xFE, but is used for other purposes. |
+| 0xFF | End of file | Behaves like 0xFE, but is used to mark the end of used content in file. What comes after is duplicate text filling |
 
 *Note: due to choices having an arrow in front of them, you should leave two spaces at the start of each line that corresponds to a choice, so that the arrow doesn't overlap any text in that zone.
