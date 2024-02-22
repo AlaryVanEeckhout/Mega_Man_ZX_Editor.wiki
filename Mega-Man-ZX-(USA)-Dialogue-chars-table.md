@@ -227,7 +227,7 @@ This table shows all chars from the game's English font (chars 0x00 to 0x1F from
 | 0xDA | ú | Extended ASCII |
 | 0xDB | û | Extended ASCII |
 | 0xDC | ü | Extended ASCII |
-| 0xDD | ỳ | Extended ASCII |
+| 0xDD | ý | Extended ASCII |
 | 0xDE | þ | Extended ASCII |
 | 0xDF | ÿ | Extended ASCII |
 | 0xE0 | DPAD<br> (LEFT HALF) | |
