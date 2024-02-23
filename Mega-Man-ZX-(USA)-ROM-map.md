@@ -3,6 +3,7 @@ Reference for enemy and character names: https://megaman.fandom.com/wiki/Mega_Ma
 Addresses are roughly 0x2CC00 after JP addresses
 | Address | Description |
 | - | - |
+| 00014EA4 | size of title screen 3d model |
 | 00722A48 | subscreen UI(GBA 4bpp) |
 | 00728688 | subscreen "M.E.G.A. SYSTEM" |
 | 007F9E00 | Start of face.bin(Mugshots, GBA 8bpp, 6x7 tiles) |
