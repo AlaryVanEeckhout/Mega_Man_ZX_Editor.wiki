@@ -17,7 +17,7 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x0214FB5C | player gfx offset direction | 00 for left and 01 for right |
 | 0x0214FB64 | sub x position/wall indicator | 1 byte |
 | 0x0214FB65 | x pos | 3 bytes |
-| 0x0214FB68 | sub y position/ceiling indicator | 1 byte |
+| 0x0214FB68 | sub y position/floor & ceiling indicator | 1 byte |
 | 0x0214FB69 | y pos | 3 bytes |
 | 0x0214FB6D | x vel | |
 | 0x0214FB71 | y vel | |
