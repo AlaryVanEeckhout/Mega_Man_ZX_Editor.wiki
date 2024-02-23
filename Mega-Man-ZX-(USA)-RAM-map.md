@@ -15,8 +15,10 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x0214FB1B | jump state1 | 00=jumping/sliding, 01=falling/walljumping, 02=walk, 03=landing, 0A=idle |
 | 0x0214FB5A | player gfx direction | 00 for left and 10 for right |
 | 0x0214FB5C | player gfx offset direction | 00 for left and 01 for right |
-| 0x0214FB64 | x pos | 4 bytes |
-| 0x0214FB68 | y pos | 4 bytes |
+| 0x0214FB64 | sub x position/wall indicator | 1 byte |
+| 0x0214FB65 | x pos | 3 bytes |
+| 0x0214FB68 | sub y position/ceiling indicator | 1 byte |
+| 0x0214FB69 | y pos | 3 bytes |
 | 0x0214FB6D | x vel | |
 | 0x0214FB71 | y vel | |
 | 0x0214FB72 | y vel is going up 1 | |
