@@ -4,6 +4,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | Address | Description |
 | - | - |
 | 00014EA4 | size of title screen 3d model(00 is bigger and ff is smaller) |
+| 0000C8A9 | something to do with drawing scaled and rotated sprites |
 | | |
 | 00722A48 | subscreen UI(GBA 4bpp) |
 | 00728688 | subscreen "M.E.G.A. SYSTEM" |
