@@ -3,7 +3,7 @@ Reference for enemy and character names: https://megaman.fandom.com/wiki/Mega_Ma
 Addresses are roughly 0x2CC00 after JP addresses
 | Address | Description |
 | - | - |
-| 0000C8A9 | something to do with drawing scaled and rotated sprites |
+| 0000C8A9 | alignment when drawing scaled and rotated sprites |
 | 00014EA4 | size of title screen 3d model(00 is bigger and ff is smaller) |
 | 00301450 | boss explosions |
 | | |
