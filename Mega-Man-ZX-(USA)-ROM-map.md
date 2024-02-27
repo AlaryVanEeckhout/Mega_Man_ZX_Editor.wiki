@@ -4,7 +4,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | Address | Description |
 | - | - |
 | 0000C8A9 | alignment when drawing scaled and rotated sprites |
-| 00014EA4 | size of title screen 3d model(00 is bigger and ff is smaller) |
+| 00014EA4 | universal scale divider of 3d models(00 makes 3d models not display) |
 | 00301450 | boss explosions |
 | | |
 | 00722A48 | subscreen UI(GBA 4bpp) |
