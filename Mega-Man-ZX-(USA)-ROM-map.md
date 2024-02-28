@@ -1,9 +1,9 @@
 This is the list of(currently just graphics) addresses I found(and managed to identify at least a bit) using Crystaltile2<br>
 Reference for enemy and character names: https://megaman.fandom.com/wiki/Mega_Man_ZX_database<br>
 Addresses are roughly 0x2CC00 after JP addresses
-| Address | Description |
-| - | - |
-| 0000C8A9 | alignment when drawing scaled and rotated sprites |
+| Address | Description | Additional Notes |
+| - | - | - |
+| 0000C8A9 | alignment when drawing scaled and rotated sprites | 00=don't draw; 01=left align; 02=center align; 03=additive left align; 04=additive semi-center align|
 | 00014EA4 | universal scale divider of 3d models(00 makes 3d models not display) |
 | 00301450 | boss explosions |
 | | |
