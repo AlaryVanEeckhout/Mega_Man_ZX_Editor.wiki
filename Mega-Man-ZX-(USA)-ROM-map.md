@@ -62,7 +62,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | | |
 | 00C9F600 | Start of l01.bin(Graphics, GBA 8bpp) |
 | 00CC00EC | Slither Inc. Sphenalauncher spawner |
-| 00F09004 | Start of obj_fnt.bin(Sprites&Background, GBA 4bpp) |
+| 00F09004 | Start of obj_fnt.bin(Sprites&Background, mostly GBA 4bpp) |
 | 00F09818 | Common Sprites(8bpp) |
 | 00F1246C | Common sprites 2?(4bpp) |
 | 00F13440 | Model Z(boss) slashes |
