@@ -7,9 +7,9 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 0000C8A9 | alignment when drawing scaled and rotated sprites | 00=don't draw; 01=left align; 02=center align; 03=additive left align; 04=additive center align; |
 | 0000F0F8 | what should happen if player is paralyzed twice in a row | 00=die; 5B=normal; 80=crash?; FF=receive knock back; |
 | 00014EA4 | universal scale divider of 3d models(00 makes 3d models not display) |
-| 0014E000 | Start of arm7.bin |
 | 00093400 | Start of arm9 overlay table |
 | 00094400 | Start of arm9 overlays |
+| 0014E000 | Start of arm7.bin |
 | 00301450 | boss explosions |
 | | |
 | 00722A48 | subscreen UI(GBA 4bpp) |
