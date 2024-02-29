@@ -9,7 +9,11 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00014EA4 | universal scale divider of 3d models(00 makes 3d models not display) |
 | 00093400 | Start of arm9 overlay table |
 | 00094400 | Start of arm9 overlays |
+| 0014DE4B | End of arm9 overlays |
 | 0014E000 | Start of arm7.bin |
+| 00176800 | Start of fnt.bin |
+| 00177A00 | Start of fat.bin |
+| 00178A00 | Start of banner.bin |
 | 00301450 | boss explosions |
 | | |
 | 00722A48 | subscreen UI(GBA 4bpp) |
