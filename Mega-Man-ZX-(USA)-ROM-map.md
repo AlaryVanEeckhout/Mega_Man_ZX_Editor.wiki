@@ -63,7 +63,11 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00C9F600 | Start of l01.bin(Graphics, GBA 8bpp) |
 | 00CC00EC | Slither Inc. Sphenalauncher spawner |
 | 00F09004 | Start of obj_fnt.bin(Sprites&Background, mostly GBA 4bpp) |
-| 00F09818 | [GBA 8bpp]Common Sprites |
+| 00F09818 | [GBA 8bpp] Common Sprites, generic explosion |
+| 00F0C818 | [GBA 8bpp] Dash effect |
+| 00F0DA18 | [GBA 8bpp] entering water effect? |
+| 00F0E218 | [GBA 8bpp] small dust effect? |
+| 00F0F318 | [GBA 8bpp] emotion bubbles |
 | 00F1246C | Common sprites 2? |
 | 00F13440 | Model Z(boss) slashes |
 | 00F14394 | Model Z(boss) projectiles |
