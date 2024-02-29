@@ -4,7 +4,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | Address | Description | Additional Notes |
 | - | - | - |
 | 0000C8A9 | alignment when drawing scaled and rotated sprites | 00=don't draw; 01=left align; 02=center align; 03=additive left align; 04=additive center align; |
-| 0000F0F0 | something to do with death logic |
+| 0000F0F8 | something to do with death logic | 00=[Frozen Face](https://megaman.fandom.com/wiki/Face#Frozen_Face)'s ice projectile may instakill you |
 | 00014EA4 | universal scale divider of 3d models(00 makes 3d models not display) |
 | 00301450 | boss explosions |
 | | |
