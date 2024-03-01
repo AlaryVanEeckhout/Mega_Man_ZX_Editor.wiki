@@ -181,7 +181,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 01089194 | Biometel Model W |
 | | |
 | 010A68F0 | Model Fx bullet edittext |
-| 010A7204 | Biometal text |
+| 010A79E4 | Pause menu selectable UI and health |
 | 010A99C8 | X/Zx projectiles |
 | 010ABB08 | Zx slashes |
 | 010C51B8 | Hx slashes |
