@@ -68,6 +68,8 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00F0DA18 | [GBA 8bpp] entering water effect? |
 | 00F0E218 | [GBA 8bpp] small dust effect? |
 | 00F0F318 | [GBA 8bpp] emotion bubbles |
+| 00F0FB18 | [GBA 8bpp] Mission icon(Giro Express logo) |
+| 00F11D18 | [GBA 8bpp] Generic enemy/player projectile |
 | 00F1246C | Common sprites 2? |
 | 00F13440 | Model Z(boss) slashes |
 | 00F14394 | Model Z(boss) projectiles |
