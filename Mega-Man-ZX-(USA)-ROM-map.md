@@ -5,7 +5,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | - | - | - |
 | 00004000 | Start of arm9.bin |
 | 0000C8A9 | alignment when drawing scaled and rotated sprites | 00=don't draw; 01=left align; 02=center align(normal); 03=additive left align; 04=additive center align; |
-| 0000EF89 | npc ai related stuff | 00=freak out when enemy killed; 20=enemies don't respawn(+some other side effects); 2c=normal; 80=crash when enemy in sight; ff=crash after showing banners; |
+| 0000EF89 | npc ai related stuff | 00=freak out when enemy killed; 20=enemies don't respawn(+some other side effects); 2c=normal; 80=crash when enemy in sight; ff=crash at intro cutscene; |
 | 0000F0F8 | what should happen if player is paralyzed twice in a row | 00=die; 5B=normal; 80=crash?; FF=receive knock back; |
 | 00014EA4 | universal scale divider of 3d models(00 makes 3d models not display) |
 | 00016118 | something to do with "Continue" option in title screen |
