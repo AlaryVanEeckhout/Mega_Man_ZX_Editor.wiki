@@ -1,4 +1,4 @@
-This is the list of(currently just graphics) addresses I found(and managed to identify at least a bit) using Crystaltile2<br>
+This is the list of(mostly just graphics) addresses I found(and managed to identify at least a bit) using Crystaltile2<br>
 Reference for enemy and character names: https://megaman.fandom.com/wiki/Mega_Man_ZX_database<br>
 Addresses are roughly 0x2CC00 after JP addresses
 | Address | Description | Additional Notes |
