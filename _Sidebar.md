@@ -1,4 +1,5 @@
 [Home](https://github.com/AlaryVanEeckhout/Mega_Man_ZX_Editor/wiki)
+[ROM Hacking Notes](https://github.com/AlaryVanEeckhout/Mega_Man_ZX_Editor/wiki/ROMhacking-Notes)
 <br>
 <table>
     <tr><th>USA</th><th>JP</th></tr>
