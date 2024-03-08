@@ -10,6 +10,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00014EA4 | universal scale divider of 3d models(00 makes 3d models not display) |
 | 00016118 | something to do with "Continue" option in title screen |
 | 0001F785 | something to do with item count in pause menu's items screen |
+| 000466A8 | 00=If you go somewhere in area-H, you disappear???; A0=normal |
 | 00093400 | Start of arm9 overlay table |
 | 00094400 | Start of arm9 overlays |
 | 0014DE4B | End of arm9 overlays |
