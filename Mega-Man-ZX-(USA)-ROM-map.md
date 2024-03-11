@@ -17,17 +17,17 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 0014E000 | Start of arm7.bin |
 | 00176800 | Start of fnt.bin |
 | 00177A00 | Start of fat.bin |
-| 00178A00 | Start of banner.bin(offset 0x20, GBA 4bpp, 32x32 pixels, image pattern=ObjH-1234) |
+| 00178A00 | Start of banner.bin | offset 0x20, GBA 4bpp, 32x32 pixels, image pattern=ObjH-1234 |
 | 00301450 | boss explosions |
-| 00584A84 | credits gfx(GBA 4bpp) |
+| 00584A84 | credits gfx | GBA 4bpp |
 | | |
-| 00722A48 | subscreen UI(GBA 4bpp) |
+| 00722A48 | subscreen UI | GBA 4bpp |
 | 00728688 | subscreen "M.E.G.A. SYSTEM" |
-| 007F9E00 | Start of face.bin(Mugshots, GBA 8bpp, 6x7 tiles) |
+| 007F9E00 | Start of face.bin | Mugshots, GBA 8bpp, 6x7 tiles |
 | 007FA9E0 | First mugshot |
 | | |
-| 00863E00 ~ 864D48 | Start of font_pal.bin(English Font, NDS 1bpp, 1x2 tiles) |
-| 00864E00 | Start of g01.bin(Graphics, GBA 8bpp) |
+| 00863E00 ~ 864D48 | Start of font_pal.bin | English Font, NDS 1bpp, 8x16 pixels per tile |
+| 00864E00 | Start of g01.bin | Graphics, GBA 8bpp |
 | 0086E720 | Area G tileset? |
 | 00889458 | Area G tileset2? |
 | 0088BBD8 | Flames bg animation frame0 |
@@ -36,15 +36,15 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00897C98 | Flames bg animation frame3 |
 | 0089BCD8 | Flames bg animation frame4 |
 | | |
-| 008C2400 | Start of g03.bin(Graphics, GBA 8bpp) |
+| 008C2400 | Start of g03.bin | Graphics, GBA 8bpp |
 | 008D4F20 | Flames bg animation frame0 |
 | 008D8F60 | Flames bg animation frame1 |
 | 008DCFA0 | Flames bg animation frame2 |
 | 008E0FE0 | Flames bg animation frame3 |
 | 008E5020 | Flames bg animation frame4 |
 | | |
-| 00936C00 | Start of g_back_usa.bin(Save menu, GBA 8bpp) |
-| 0094CA00 | Start of g_over_usa.bin(Game over, GBA 8bpp) |
+| 00936C00 | Start of g_back_usa.bin | Save menu, GBA 8bpp |
+| 0094CA00 | Start of g_over_usa.bin | Game over, GBA 8bpp |
 | 0094CA84 | "Retry Mission"(unselected) |
 | 0094D504 | "GAME OVER" |
 | 0094DEC4 | "Retry Mission"(selected) |
@@ -60,21 +60,21 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00952DC4 | "Retry Quest" (unselected) |
 | 00953644 | Game over background |
 | | |
-| 00B8E000 | Start of j04.bin(Graphics, GBA 8bpp) |
+| 00B8E000 | Start of j04.bin | Graphics, GBA 8bpp |
 | 00BA2230 | Meteor with tentacles??? |
 | | |
-| 00C1DC00 | Start of k03.bin(Graphics, GBA 8bpp) |
+| 00C1DC00 | Start of k03.bin | Graphics, GBA 8bpp |
 | | |
-| 00C9F600 | Start of l01.bin(Graphics, GBA 8bpp) |
+| 00C9F600 | Start of l01.bin | Graphics, GBA 8bpp |
 | 00CC00EC | Slither Inc. Sphenalauncher spawner |
-| 00F09004 | Start of obj_fnt.bin(Sprites&Background, mostly GBA 4bpp) |
-| 00F09818 | [GBA 8bpp] Common Sprites, generic explosion |
-| 00F0C818 | [GBA 8bpp] Dash effect |
-| 00F0DA18 | [GBA 8bpp] entering water effect? |
-| 00F0E218 | [GBA 8bpp] small dust effect? |
-| 00F0F318 | [GBA 8bpp] emotion bubbles |
-| 00F0FB18 | [GBA 8bpp] Mission icon(Giro Express logo) |
-| 00F11D18 | [GBA 8bpp] Generic enemy/player projectile |
+| 00F09004 | Start of obj_fnt.bin | Sprites&Background, mostly GBA 4bpp |
+| 00F09818 | Common Sprites, generic explosion | GBA 8bpp |
+| 00F0C818 | Dash effect | GBA 8bpp |
+| 00F0DA18 | entering water effect? | GBA 8bpp |
+| 00F0E218 | small dust effect? | GBA 8bpp |
+| 00F0F318 | emotion bubbles | GBA 8bpp |
+| 00F0FB18 | Mission icon(Giro Express logo) | GBA 8bpp |
+| 00F11D18 | Generic enemy/player projectile | GBA 8bpp |
 | 00F1246C | Common sprites 2? |
 | 00F13440 | Model Z(boss) slashes |
 | 00F14394 | Model Z(boss) projectiles |
@@ -86,6 +86,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00F22140 | Area K missile? |
 | 00F22E74 | Area H smoke? |
 | 00F272F0 | [Mechadragon](https://megaman.fandom.com/wiki/Mechadragon) |
+| 00F2B480 | [Giga Aspis]'s tail spike | GBA 8bpp |
 | 00F2E6B0 | Area E electric barrier wheel |
 | 00F310EC | Background ship parts? |
 | 00F323A0 | [Chain Anchor](https://megaman.fandom.com/wiki/Chain_Anchor)
@@ -112,8 +113,8 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00F5FD60 | [Protectos](https://megaman.fandom.com/wiki/Protectos_the_Goreroid) missile |
 | 00F60F34 | [Protectos](https://megaman.fandom.com/wiki/Protectos_the_Goreroid) explosions/bombs |
 | 00F67D88 | [Hover Cannon](https://megaman.fandom.com/wiki/Hover_Cannon) + projectiles |
-| 00F6A75C | [GBA 8bpp] Rocks(?) |
-| 00F6B010 | [GBA 8bpp] Rocks(?)2 |
+| 00F6A75C | Rocks(?) | GBA 8bpp |
+| 00F6B010 | Rocks(?)2 | GBA 8bpp |
 | | |
 | 00F6DB6C | Mini Mettaur and [Remettaur](https://megaman.fandom.com/wiki/Remettaur) |
 | 00F6EB60 | [Pattrolaur](https://megaman.fandom.com/wiki/Pattrolaur)
@@ -142,7 +143,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00FCFF60 | Turtle enemy |
 | 00FD2D28 | Mouse enemy |
 | 00FD50DC | Bat enemy |
-| 00FD72E4 | [GBA 8bpp] "MEGA MAN"(title screen) |
+| 00FD72E4 | "MEGA MAN"(title screen) | GBA 8bpp |
 | 00FD944C | Possibly title screen related |
 | 00FDBE0C | Title screen menus |
 | 00FDE460 | Title screen cursor |
