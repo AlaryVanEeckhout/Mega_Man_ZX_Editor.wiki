@@ -98,10 +98,14 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00F310EC | Background ship parts? |
 | 00F323A0 | [Chain Anchor](https://megaman.fandom.com/wiki/Chain_Anchor) |
 | 00F331F4 | Mechanism of some sort. might be related to [Rayfly](https://megaman.fandom.com/wiki/Rayfly) |
-| 00F3609C | pillar(?) with an eye |
 | 00F34028 | [Rayfly](https://megaman.fandom.com/wiki/Rayfly)'s containers |
+| 00F3609C | [Rayfly](https://megaman.fandom.com/wiki/Rayfly)'s destructible containers |
 | 00F368F0 | [Galleon Sledder](https://megaman.fandom.com/wiki/Galleon_Sledder) thrusters and projectiles|
+| 00F391E4 | Big rock and weird shapes and particles |
 | 00F3A4B8 | [Bee Rockets](https://megaman.fandom.com/wiki/Bee_Rockets) |
+| 00F3D0E0 | Burnable spiky plant obstacle | GBA 8bpp |
+| 00F3D914 | Cat | GBA 8bpp |
+| 00F3E6D8 | Broken pipes(?) |
 | 00F40814 | Area-G Fire |
 | 00F448B0 | [Fly Chopper](https://megaman.fandom.com/wiki/Fly_Chopper) |
 | 00F45804 | Smoke ball? |
