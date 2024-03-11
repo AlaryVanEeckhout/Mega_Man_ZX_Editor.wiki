@@ -294,8 +294,14 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 01495EB0 | [Purprill](https://megaman.fandom.com/wiki/Purprill_the_Mandroid)'s bomb |
 | 01496250 | explosion of [Purprill](https://megaman.fandom.com/wiki/Purprill_the_Mandroid)'s bomb | 8x8 image |
 | 0149C198 | [Giro](https://megaman.fandom.com/wiki/Girouette) |
-| 014A0538 | [Cyber-elf](https://megaman.fandom.com/wiki/Cyber-elf) |
-| 014A3A04 | Prairie |
+| 014A0538 | [Giro](https://megaman.fandom.com/wiki/Girouette)'s [Cyber-elf](https://megaman.fandom.com/wiki/Cyber-elf)? |
+| 014A0758 | [Giro](https://megaman.fandom.com/wiki/Girouette)'s Cyber-elf-to-humanoid transformation |
+| 014A1CF8 | [Giro](https://megaman.fandom.com/wiki/Girouette)'s [Cyber-elf](https://megaman.fandom.com/wiki/Cyber-elf) trail |
+| 014A2018 | [Giro](https://megaman.fandom.com/wiki/Girouette) ducking under his bike and watching Vent/Aile fall |
+| 014A2C1C | Intro cutscene birds |
+| 014A39DC | [Prairie](https://megaman.fandom.com/wiki/Prairie) |
+| 014A91FC | [Prairie](https://megaman.fandom.com/wiki/Prairie)'s Stuffed animal |
+| 014AA090 | [Giro](https://megaman.fandom.com/wiki/Girouette) and [Vent](https://megaman.fandom.com/wiki/Vent)/[Aile](https://megaman.fandom.com/wiki/Aile)'s bike, respectively | Giro's bike is in one piece, while the player's bike is in multiple chunks. This is probably due to the player's bike having an explosion animation, contrarily to Giro's bike. |
 | 014AAE04 | Biometal Model X |
 | 014AE6F4 | [Carrelet](https://megaman.fandom.com/wiki/Guardians#Carrelet)|
 | 014AE954 | [Thon](https://megaman.fandom.com/wiki/Guardians#Thon) |
