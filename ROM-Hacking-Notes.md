@@ -4,7 +4,7 @@
 ### Emulating
 - [DeSmuME](https://desmume.org/)
 ### Modifying
-- [Crystaltile2](https://www.romhacking.net/utilities/818/)(Translation incomplete, can be unstable and crash at times, but still very much usable)
+- [Crystaltile2](https://www.romhacking.net/utilities/818/)(Translation incomplete, can be unstable and crash at times, but still very much usable and extremely useful)
 ### Reverse-Engineering
 - [Ghidra](https://github.com/NationalSecurityAgency/ghidra)
 - [NTRGhidra Extension](https://github.com/pedro-javierf/NTRGhidra)
