@@ -17,7 +17,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 0014E000 | Start of arm7.bin |
 | 00176800 | Start of fnt.bin |
 | 00177A00 | Start of fat.bin |
-| 00178A00 | Start of banner.bin |
+| 00178A00 | Start of banner.bin(offset 0x20, GBA 4bpp, 32x32 pixels, image pattern=ObjH-1234) |
 | 00301450 | boss explosions |
 | | |
 | 00722A48 | subscreen UI(GBA 4bpp) |
