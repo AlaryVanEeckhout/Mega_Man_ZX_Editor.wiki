@@ -23,7 +23,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | | |
 | 00722A48 | subscreen UI | GBA 4bpp |
 | 00728688 | subscreen "M.E.G.A. SYSTEM" |
-| 007F9E00 | Start of face.bin | Mugshots, GBA 8bpp, 6x7 tiles |
+| 007F9E00 | Start of face.bin | Mugshots, GBA 8bpp, 6x7 images |
 | 007FA9E0 | First mugshot |
 | | |
 | 00863E00 ~ 864D48 | Start of font_pal.bin | English Font, NDS 1bpp, 8x16 pixels per tile |
