@@ -97,6 +97,8 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00F2E6B0 | Area E electric barrier wheel |
 | 00F310EC | Background ship parts? |
 | 00F323A0 | [Chain Anchor](https://megaman.fandom.com/wiki/Chain_Anchor) |
+| 00F331F4 | Mechanism of some sort. might be related to [Rayfly](https://megaman.fandom.com/wiki/Rayfly) |
+| 00F3609C | pillar(?) with an eye |
 | 00F34028 | [Rayfly](https://megaman.fandom.com/wiki/Rayfly)'s containers |
 | 00F368F0 | [Galleon Sledder](https://megaman.fandom.com/wiki/Galleon_Sledder) thrusters and projectiles|
 | 00F3A4B8 | [Bee Rockets](https://megaman.fandom.com/wiki/Bee_Rockets) |
