@@ -106,22 +106,31 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00F3D0E0 | Burnable spiky plant obstacle | GBA 8bpp |
 | 00F3D914 | Cat | GBA 8bpp |
 | 00F3E6D8 | Broken pipes(?) |
+| 00F3FD6C | Small rock? |
+| 00F40040 | Common destructible block(4x4 images) |
 | 00F40814 | Area-G Fire |
+| 00F41768 | [King Flyer](https://megaman.fandom.com/wiki/King_Flyer#Mega_Man_ZX)'s right(front) propeller |
+| 00F4305C | [King Flyer](https://megaman.fandom.com/wiki/King_Flyer#Mega_Man_ZX)'s left(back) propeller |
 | 00F448B0 | [Fly Chopper](https://megaman.fandom.com/wiki/Fly_Chopper) |
 | 00F45804 | Smoke ball? |
 | 00F46958 | [Hivolt](https://megaman.fandom.com/wiki/Hivolt_the_Raptoroid) hands |
 | 00F4832C | [Hivolt](https://megaman.fandom.com/wiki/Hivolt_the_Raptoroid) attacks |
-| 00F4C300 | Circles(???)
+| 00F4C300 | Circles(???) |
 | 00F4D254 | [Tentalamia](https://megaman.fandom.com/wiki/Tentalamia) attacks(yellow tentacle and red tentacle) |
 | 00F4FD08 | [Tentalamia](https://megaman.fandom.com/wiki/Tentalamia) attacks(blue tentacle and [Bora Bora](https://megaman.fandom.com/wiki/Bora_Bora)) |
 | 00F510DC | [Tentalamia](https://megaman.fandom.com/wiki/Tentalamia) projectiles |
-| 00F52E10 | Container(???) |
+| 00F52E10 | [Tentalamia](https://megaman.fandom.com/wiki/Tentalamia)'s tentacle body fragments |
 | 00F53344 | Elevator |
 | 00F54798 | Launch pod? |
-| 00F55728 | MISSION/GAMEOVER text |
+| 00F55728 | "MISSION FAILED" | Each letter is only present once |
+| 00F56248 | "MISSION START" | Each letter is only present once |
+| 00F56B68 | "GAME OVER" | Each letter is only present once |
+| 00F57688 | "MISSION COMPLETE" | Each letter is only present once |
 | 00F584DC | AREA text |
 | 00F5B55C | Disk numbers/letters |
 | 00F5BA90 | [Omega](https://megaman.fandom.com/wiki/Omega) projectiles? |
+| 00F5DD64 | Rocks |
+| 00F5E0B8 | [Omega](https://megaman.fandom.com/wiki/Omega)'s charge particles? |
 | 00F5E98C | Basic item set |
 | 00F5FD60 | [Protectos](https://megaman.fandom.com/wiki/Protectos_the_Goreroid) missile |
 | 00F60F34 | [Protectos](https://megaman.fandom.com/wiki/Protectos_the_Goreroid) explosions/bombs |
@@ -219,12 +228,33 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 01219C04 | Model Lx(Part2) |
 | 012471EC | Model Px |
 | 01267370 | Px attack animations |
-| 01279C04 | Model Ox |
-| | |
-| 012BD604 | Charge particles |
-| | |
+| 01279D2C | Model Ox |
+| 0129A20C | Model Ox attack animations |
+| 012BD754 | Weapon charge particles |
+| 012BEB5C | Weapon charge particles(secondary)|
+| 012BF390 | Dash "sonic" effect |
+| 012BF864 | cyber-elf trail |
+| 012C0098 | cyber-elf |
+| 012C06BC | transform aura(Vent) |
+| 012C1B40 | transform aura(Aile) |
+| 012C2FB8 | transform aura(Model X) |
+| 012C6164 | transform aura(Model Zx) |
+| 012C941C | transform aura(Model Hx) |
+| 012CC5C8 | transform aura(Model Fx) |
+| 012CF894 | transform aura(Model Lx) |
+| 012D2CC0 | transform aura(Model Px) |
+| 012D5FCC | transform aura(Model Ox) |
 | 012D9348 | Model Z |
-| 012F2398 | Model Z slashes |
+| 012F238C | Model Z slashes |
+| 012FC1AC | [Sphenalauncher](https://megaman.fandom.com/wiki/Sphenalauncher) |
+| 013014E0 | [Crushpactor](https://megaman.fandom.com/wiki/Crushpactor)'s upper body |
+| 0130313C | [Crushpactor](https://megaman.fandom.com/wiki/Crushpactor)'s lower body + wheels |
+| 013073E4 | [Crushpactor](https://megaman.fandom.com/wiki/Crushpactor)'s spiked roller + mechanical arm |
+| 0131193C | [Crushpactor](https://megaman.fandom.com/wiki/Crushpactor)'s mechanical arm(part2) |
+| 013128F8 | [Crushpactor](https://megaman.fandom.com/wiki/Crushpactor)'s lower body + wheels(part2) |
+| 01313594 | [Crushpactor](https://megaman.fandom.com/wiki/Crushpactor)'s laser cannon |
+| 01314628 | [Crushpactor](https://megaman.fandom.com/wiki/Crushpactor)'s laser cannon(destroyed) |
+| 013148AC | [Crushpactor](https://megaman.fandom.com/wiki/Crushpactor)'s laser | 8x8 images |
 | | |
 | 01326138 | Lava goon |
 | 0135FA04 | Maverick goon |
