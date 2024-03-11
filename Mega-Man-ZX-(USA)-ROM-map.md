@@ -83,7 +83,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00F18FB0 | [Galleon Hunter](https://megaman.fandom.com/wiki/Galleon#Galleon_Hunter) |
 | 00F1D1F8 | [Presto Cannon](https://megaman.fandom.com/wiki/Presto_Cannon) |
 | 00F200EC | [Tornado Fencer](https://megaman.fandom.com/wiki/Tornado_Fencer) |
-| 00F22140 | Area K missile? |
+| 00F22140 | [Sphenalauncher](https://megaman.fandom.com/wiki/Sphenalauncher)'s missiles |
 | 00F22E74 | Area H smoke? |
 | 00F23DC8 | [Cutting Gyro](https://megaman.fandom.com/wiki/Cutting_Gyro) |
 | 00F2541C | [Auto Counter ECO](https://megaman.fandom.com/wiki/Auto_Counter#Auto_Counter_ECO) |
@@ -175,8 +175,8 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00FE4610 | [Lurerre](https://megaman.fandom.com/wiki/Lurerre_the_Abysroid) missile |
 | 00FE4F64 | Ladder |
 | 00FE5B38 | [Prometheus](https://megaman.fandom.com/wiki/Prometheus) aura |
-| 00FE6878 | Missile? |
-| 00FE7A98 | Bomb? |
+| 00FE6878 | [Prometheus](https://megaman.fandom.com/wiki/Prometheus)'s skulls |
+| 00FE7A98 | [Prometheus](https://megaman.fandom.com/wiki/Prometheus)'s orbs |
 | 00FE80F8 | [Prometheus](https://megaman.fandom.com/wiki/Prometheus) spike rays |
 | 00FE8D38 | [Prometheus](https://megaman.fandom.com/wiki/Prometheus) spikes(vertical) |
 | 00FE9AD8 | [Prometheus](https://megaman.fandom.com/wiki/Prometheus) spikes(horizontal) |
@@ -244,8 +244,8 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 012CF894 | transform aura(Model Lx) |
 | 012D2CC0 | transform aura(Model Px) |
 | 012D5FCC | transform aura(Model Ox) |
-| 012D9348 | Model Z |
-| 012F238C | Model Z slashes |
+| 012D9348 | [Model Z](https://megaman.fandom.com/wiki/Girouette#Giro_(Model_Z)) |
+| 012F238C | [Model Z](https://megaman.fandom.com/wiki/Girouette#Giro_(Model_Z))'s slashes |
 | 012FC1AC | [Sphenalauncher](https://megaman.fandom.com/wiki/Sphenalauncher) |
 | 013014E0 | [Crushpactor](https://megaman.fandom.com/wiki/Crushpactor)'s upper body |
 | 0130313C | [Crushpactor](https://megaman.fandom.com/wiki/Crushpactor)'s lower body + wheels |
@@ -255,18 +255,39 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 01313594 | [Crushpactor](https://megaman.fandom.com/wiki/Crushpactor)'s laser cannon |
 | 01314628 | [Crushpactor](https://megaman.fandom.com/wiki/Crushpactor)'s laser cannon(destroyed) |
 | 013148AC | [Crushpactor](https://megaman.fandom.com/wiki/Crushpactor)'s laser | 8x8 images |
-| | |
-| 01326138 | Lava goon |
-| 0135FA04 | Maverick goon |
-| 01369804 | Bee miniboss |
-| | |
-| 01394458 | Omega |
-| | |
-| 013B41F8 | Health bars |
-| 013C5404 | Model P second Boss |
-| 013EC204 | Traserver stuff |
-| 01413804 | Model F first Boss |
-| 01445E04 | Model H second Boss |
+| 0131F0FC | Model Fx gate |
+| 01323124 | City truck |
+| 01323E6C | [Giga Aspis](https://megaman.fandom.com/wiki/Giga_Aspis)'s head part |
+| 01326138 | [Lava Demon](https://megaman.fandom.com/wiki/Lava_Demon)'s upper body | 8x8 images |
+| 01336378 | [Lava Demon](https://megaman.fandom.com/wiki/Lava_Demon)'s spawning laser |
+| 01338FB8 | [Lava Demon](https://megaman.fandom.com/wiki/Lava_Demon)'s lava animations |
+| 013501A8 | [Lava Demon](https://megaman.fandom.com/wiki/Lava_Demon)'s lower body |
+| 0135F9F8 | [Galleon Hunter](https://megaman.fandom.com/wiki/Galleon#Galleon_Hunter)'s body |
+| 0135FFD8 | [Galleon Hunter](https://megaman.fandom.com/wiki/Galleon#Galleon_Hunter)'s head |
+| 013607BC | [Lava Demon](https://megaman.fandom.com/wiki/Lava_Demon)'s lava animations(part2) |
+| 01369984 | [King Flyer](https://megaman.fandom.com/wiki/King_Flyer#Mega_Man_ZX)'s body and head |
+| 0136E0F8 | [Hivolt](https://megaman.fandom.com/wiki/Hivolt_the_Raptoroid)'s body animations |
+| 013736B8 | [Hivolt](https://megaman.fandom.com/wiki/Hivolt_the_Raptoroid)'s dash animation |
+| 01379338 | [Hivolt](https://megaman.fandom.com/wiki/Hivolt_the_Raptoroid)'s slashes |
+| 013887B8 | [Hivolt](https://megaman.fandom.com/wiki/Hivolt_the_Raptoroid)'s lasers from above body animation |
+| 01392778 | [Hivolt](https://megaman.fandom.com/wiki/Hivolt_the_Raptoroid)'s silhouette |
+| 01394458 | [Omega](https://megaman.fandom.com/wiki/Omega) |
+| 013A92D4 | [Omega](https://megaman.fandom.com/wiki/Omega)'s slashes |
+| 013B41F8 | Health bars + icons |
+| 013B6608 | pipes tileset? | GBA 8bpp |
+| 013BA0D0 | wall tileset? | GBA 8bpp |
+| 013BEF18 | Area-G and Area-I doors | GBA 8bpp |
+| 013C53C0 | [Protectos](https://megaman.fandom.com/wiki/Protectos_the_Goreroid) |
+| 013E819F | default type door(background) | GBA 8bpp |
+| 013EB3B4 | drill + big propulsion effect |
+| 013EC198 | [Transerver](https://megaman.fandom.com/wiki/Teleportation?so=search#Transerver) computer |
+| 013F41DC | [Transerver](https://megaman.fandom.com/wiki/Teleportation?so=search#Transerver) teleporter |
+| 01408218 | [Transerver](https://megaman.fandom.com/wiki/Teleportation?so=search#Transerver) computer teleport animation??? |
+| 01413964 | [Fistleo](https://megaman.fandom.com/wiki/Fistleo_the_Predatoroid) |
+| 014363CC | [Frostybear](https://megaman.fandom.com/wiki/Frostybear) |
+| 01442BD4 | [Powmettaur](https://megaman.fandom.com/wiki/Met#Powmettaur) |
+| 01445834 | [Powmettaur](https://megaman.fandom.com/wiki/Met#Powmettaur)'s intro animation |
+| 01445F44 | [Hurricaune](https://megaman.fandom.com/wiki/Hurricaune_the_Wolveroid) |
 | | |
 | 0149C004 | Giro |
 | 014A3A04 | Prairie |
