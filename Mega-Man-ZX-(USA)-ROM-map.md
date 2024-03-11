@@ -233,8 +233,8 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 012BD754 | Weapon charge particles |
 | 012BEB5C | Weapon charge particles(secondary)|
 | 012BF390 | Dash "sonic" effect |
-| 012BF864 | cyber-elf trail |
-| 012C0098 | cyber-elf |
+| 012BF864 | [cyber-elf](https://megaman.fandom.com/wiki/Cyber-elf) trail |
+| 012C0098 | [cyber-elf](https://megaman.fandom.com/wiki/Cyber-elf) |
 | 012C06BC | transform aura(Vent) |
 | 012C1B40 | transform aura(Aile) |
 | 012C2FB8 | transform aura(Model X) |
@@ -288,8 +288,13 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 01442BD4 | [Powmettaur](https://megaman.fandom.com/wiki/Met#Powmettaur) |
 | 01445834 | [Powmettaur](https://megaman.fandom.com/wiki/Met#Powmettaur)'s intro animation |
 | 01445F44 | [Hurricaune](https://megaman.fandom.com/wiki/Hurricaune_the_Wolveroid) |
-| | |
-| 0149C004 | Giro |
+| 01469F00 | [Hurricaune](https://megaman.fandom.com/wiki/Hurricaune_the_Wolveroid)'s projectiles |
+| 0146F50C | [Purprill](https://megaman.fandom.com/wiki/Purprill_the_Mandroid) |
+| 0148FDCC | [Purprill](https://megaman.fandom.com/wiki/Purprill_the_Mandroid)'s spinning animation |
+| 01495EB0 | [Purprill](https://megaman.fandom.com/wiki/Purprill_the_Mandroid)'s bomb |
+| 01496250 | explosion of [Purprill](https://megaman.fandom.com/wiki/Purprill_the_Mandroid)'s bomb | 8x8 image |
+| 0149C198 | [Giro](https://megaman.fandom.com/wiki/Girouette) |
+| 014A0538 | [Cyber-elf](https://megaman.fandom.com/wiki/Cyber-elf) |
 | 014A3A04 | Prairie |
 | 014AAE04 | Biometal Model X |
 | 014AE6F4 | [Carrelet](https://megaman.fandom.com/wiki/Guardians#Carrelet)|
