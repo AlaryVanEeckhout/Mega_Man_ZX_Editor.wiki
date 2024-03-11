@@ -85,11 +85,18 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00F200EC | [Tornado Fencer](https://megaman.fandom.com/wiki/Tornado_Fencer) |
 | 00F22140 | Area K missile? |
 | 00F22E74 | Area H smoke? |
+| 00F23DC8 | [Cutting Gyro](https://megaman.fandom.com/wiki/Cutting_Gyro) |
+| 00F2541C | [Auto Counter ECO](https://megaman.fandom.com/wiki/Auto_Counter#Auto_Counter_ECO) |
 | 00F272F0 | [Mechadragon](https://megaman.fandom.com/wiki/Mechadragon) |
-| 00F2B480 | [Giga Aspis]'s tail spike | GBA 8bpp |
+| 00F27AC4 | box getting destroyed |
+| 00F28418 | Model Fx one-use gate buttons |
+| 00F28A0C | [Giga Aspis](https://megaman.fandom.com/wiki/Giga_Aspis)'s body fragments |
+| 00F2B480 | [Giga Aspis](https://megaman.fandom.com/wiki/Giga_Aspis)'s tail spike | GBA 8bpp |
+| 00F2C4B4 | Rocks and bubbles |
+| 00F2D17C | Platform |
 | 00F2E6B0 | Area E electric barrier wheel |
 | 00F310EC | Background ship parts? |
-| 00F323A0 | [Chain Anchor](https://megaman.fandom.com/wiki/Chain_Anchor)
+| 00F323A0 | [Chain Anchor](https://megaman.fandom.com/wiki/Chain_Anchor) |
 | 00F34028 | [Rayfly](https://megaman.fandom.com/wiki/Rayfly)'s containers |
 | 00F368F0 | [Galleon Sledder](https://megaman.fandom.com/wiki/Galleon_Sledder) thrusters and projectiles|
 | 00F3A4B8 | [Bee Rockets](https://megaman.fandom.com/wiki/Bee_Rockets) |
