@@ -327,13 +327,15 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 015C3404 | Pandora projectiles |
 | 015C73C4 | End of obj_fnt.bin |
 | 02162400 | Start of sub_usa.bin | GBA 8bpp |
+| 0216269C | Pause menu  graphics |
+
 | 0217C4BC | Vent pause menu mugshots |
 | 02230800 | Start of title.bin | GBA 8bpp |
 | 022410E4 | Vent/aile Model Zx (title screen cutscene) |
 | 02248EE4 | Title screen cutscene Vent & aile Model X |
 | 02251024 | Title screen Vent/aile Model Zx |
 | 0225CD64 | Character select Vent and Aile |
-| | Start of title_usa.bin | GBA 8bpp |
+| 02279600 | Start of title_usa.bin | GBA 8bpp |
 | 02287ED4 | Vent/aile Model Zx (title screen cutscene) |
 | 0228FCD4 | Title screen cutscene Vent & aile Model X |
 | 02297E14 | Title screen Vent/aile Model Zx | image 32x24 tiles of 8 pixels |
