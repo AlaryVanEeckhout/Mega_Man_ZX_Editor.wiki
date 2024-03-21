@@ -35,14 +35,15 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00893C58 | Flames bg animation frame2 |
 | 00897C98 | Flames bg animation frame3 |
 | 0089BCD8 | Flames bg animation frame4 |
-| | |
+| 008A3000 | Start of g02.bin |
 | 008C2400 | Start of g03.bin | Graphics, GBA 8bpp |
 | 008D4F20 | Flames bg animation frame0 |
 | 008D8F60 | Flames bg animation frame1 |
 | 008DCFA0 | Flames bg animation frame2 |
 | 008E0FE0 | Flames bg animation frame3 |
 | 008E5020 | Flames bg animation frame4 |
-| | |
+| 008EB400 | Start of g04.bin |
+| 008F7E00 | Start of g05.bin |
 | 00936C00 | Start of g_back_usa.bin | Save menu, GBA 8bpp |
 | 0094CA00 | Start of g_over_usa.bin | Game over, GBA 8bpp |
 | 0094CA84 | "Retry Mission"(unselected) |
@@ -60,11 +61,14 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00952DC4 | "Retry Quest" (unselected) |
 | 00953644 | Game over background |
 | 0095E62C | Unknown bold text with bars over and under(?) | GBA 8bpp |
-| | |
+| 0098FFA0 | Security door animals |
 | 00B8E000 | Start of j04.bin | Graphics, GBA 8bpp |
 | 00BA2230 | Meteor with tentacles??? |
-| | |
+| 00C13600 | Start of k02.bin | Graphics, GBA 8bpp |
+| 00C18BB4 | Lava? |
 | 00C1DC00 | Start of k03.bin | Graphics, GBA 8bpp |
+| 00C39978 | Lava animations part2? |
+| 00C3EB78 | Lava with walls? + containers |
 | | |
 | 00C9F600 | Start of l01.bin | Graphics, GBA 8bpp |
 | 00CC00EC | Slither Inc. Sphenalauncher spawner |
