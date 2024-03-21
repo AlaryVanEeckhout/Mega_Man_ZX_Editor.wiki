@@ -20,12 +20,12 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00178A00 | Start of banner.bin | offset 0x20, GBA 4bpp, 32x32 pixels, image pattern=ObjH-1234 |
 | 00301450 | boss explosions |
 | 00584A84 | credits gfx | GBA 4bpp |
-| | |
+| 00618398 | Area-E tileset | GBA 8bpp |
+| 00718248 | subscreen UI(JP) | GBA 4bpp |
 | 00722A48 | subscreen UI | GBA 4bpp |
 | 00728688 | subscreen "M.E.G.A. SYSTEM" |
 | 007F9E00 | Start of face.bin | Mugshots, GBA 8bpp, 6x7 images |
-| 007FA9E0 | First mugshot |
-| | |
+| 007FA9E0 | Dialogue mugshots | GBA 8bpp |
 | 00863E00 ~ 864D48 | Start of font_pal.bin | English Font, NDS 1bpp, 8x16 pixels per tile |
 | 00864E00 | Start of g01.bin | Graphics, GBA 8bpp |
 | 0086E720 | Area G tileset? |
@@ -59,6 +59,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00952744 | "Exit Game" (unselected) |
 | 00952DC4 | "Retry Quest" (unselected) |
 | 00953644 | Game over background |
+| 0095E62C | Unknown bold text with bars over and under(?) | GBA 8bpp |
 | | |
 | 00B8E000 | Start of j04.bin | Graphics, GBA 8bpp |
 | 00BA2230 | Meteor with tentacles??? |
@@ -67,6 +68,15 @@ Addresses are roughly 0x2CC00 after JP addresses
 | | |
 | 00C9F600 | Start of l01.bin | Graphics, GBA 8bpp |
 | 00CC00EC | Slither Inc. Sphenalauncher spawner |
+| 00D6B400 | Start of lmlevel.bin |
+| 00D6B424 | "Lv 1 2 3 4 VICTORY!" | GBA 8bpp, tile width 4 |
+| 00D6F000 | Start of lmlevel_usa.bin |
+| 00D6F024 | "Lv 1 2 3 4 VICTORY!" | GBA 8bpp, tile width 4 |
+| 00E03600 | Start of miss.bin |
+| 00E03630 | Area/Mission select menu | GBA 8bpp |
+| 00E08800 | Start of miss_usa.bin |
+| 00E08830 | Area/Mission select menu | GBA 8bpp |
+| 00E5F1D0 | Area-D background effects(?) and explosions/smoke |
 | 00F09004 | Start of obj_fnt.bin | Sprites&Background, mostly GBA 4bpp |
 | 00F09818 | Common Sprites, generic explosion | GBA 8bpp |
 | 00F0C818 | Dash effect | GBA 8bpp |
