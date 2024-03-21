@@ -338,7 +338,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 015C73C4 | End of obj_fnt.bin |
 | 02162400 | Start of sub_usa.bin | GBA 8bpp |
 | 0216269C | Pause menu  graphics |
-
+| | |
 | 0217C4BC | Vent pause menu mugshots |
 | 02230800 | Start of title.bin | GBA 8bpp |
 | 022410E4 | Vent/aile Model Zx (title screen cutscene) |
