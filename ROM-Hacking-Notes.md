@@ -11,13 +11,14 @@
 - [No$GBA](https://problemkaputt.de/gba.htm)(Interface is not the best, but it somewhat works)
 - [Nitro Debugger](https://github.com/pleonex/NitroDebugger)(it's old and lacks clarity in how you're supposed to make it work)
 # Info on file types
-- Bin: most common file type. Used to store any kind of data(from code to graphics to dialogue text).
-- [SDAT](https://ndspy.readthedocs.io/en/latest/appendices/sdat-structure.html): sound data file; can be opened with Crystaltile2 (or [VGMTrans](https://github.com/vgmtrans/vgmtrans), apparently)
-- VX: movie files; has not been decoded yet([this discussion](https://gbatemp.net/threads/vx-2-avi-approach.116828/) and [this discussion](https://gbatemp.net/threads/player-of-vx-file.125374/) seem to be about as much as it is known on how the files work)
+- BIN: **Bin**ary file. Default file type. Used to store any kind of data(from code to graphics to dialogue text).
+- [SDAT](https://ndspy.readthedocs.io/en/latest/appendices/sdat-structure.html): **S**ound **Dat**a file. Can be opened with Crystaltile2 (or [VGMTrans](https://github.com/vgmtrans/vgmtrans), apparently)
+- VX: movie file. Has not been decoded yet([this discussion](https://gbatemp.net/threads/vx-2-avi-approach.116828/) and [this discussion](https://gbatemp.net/threads/player-of-vx-file.125374/) seem to be about as much as it is known on how the files work)
 ### Mega Man ZX Advent only
-- NBFC: Nitro Basic File Character
-- NBFP: Nitro File Palette
+- NBFC: **N**itro **B**asic **F**ile **C**haracter
+- NBFP: **N**itro **B**asic **F**ile **P**alette
 - SRL: self-contained ROM. Contains ndsheader, arm9, arm7, bit-filled fnt, and banner.
-- [AHX](https://gbatemp.net/threads/the-various-audio-formats-of-the-ds.305167/#post-3834714): audiovisual effect files.
+- [AHX](https://gbatemp.net/threads/the-various-audio-formats-of-the-ds.305167/#post-3834714): audiovisual effect file.
 # Other
+https://gbatemp.net/threads/gbatemp-rom-hacking-documentation-project-new-2016-edition-out.73394/
 https://gbatemp.net/threads/how-can-i-see-the-code-in-a-nds-file.629210/#post-10110225
