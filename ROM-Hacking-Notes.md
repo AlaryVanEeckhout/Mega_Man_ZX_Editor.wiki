@@ -18,6 +18,6 @@
 - NBFC: Nitro Basic File Character
 - NBFP: Nitro File Palette
 - SRL: self-contained ROM. Contains ndsheader, arm9, arm7, bit-filled fnt, and banner.
-- AHX: movie files.
+- [AHX](https://gbatemp.net/threads/the-various-audio-formats-of-the-ds.305167/#post-3834714): audiovisual effect files.
 # Other
 https://gbatemp.net/threads/how-can-i-see-the-code-in-a-nds-file.629210/#post-10110225
