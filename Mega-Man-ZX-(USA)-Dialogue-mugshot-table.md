@@ -1,6 +1,6 @@
 | Value(Hex) | Description |
 | - | - |
-| 00 | None |
+| 00 | None(Will reduce amount of lines per page from three to one) |
 | 01 | Sound only(bad connection) |
 | 02 | Sound only(Giro Express) |
 | 03 | Sound only(Slither Inc.) |
