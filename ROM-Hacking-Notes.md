@@ -20,6 +20,6 @@
 - SRL: self-contained ROM. Contains ndsheader, arm9, arm7, bit-filled fnt, and banner.
 - [AHX](https://gbatemp.net/threads/the-various-audio-formats-of-the-ds.305167/#post-3834714): audiovisual effect file.
 # Other
-https://gbatemp.net/threads/gbatemp-rom-hacking-documentation-project-new-2016-edition-out.73394/
-https://gbatemp.net/threads/how-can-i-see-the-code-in-a-nds-file.629210/#post-10110225
+https://gbatemp.net/threads/gbatemp-rom-hacking-documentation-project-new-2016-edition-out.73394/<br>
+https://gbatemp.net/threads/how-can-i-see-the-code-in-a-nds-file.629210/#post-10110225<br>
 https://wiki.vg-resource.com/Nintendo_DS
