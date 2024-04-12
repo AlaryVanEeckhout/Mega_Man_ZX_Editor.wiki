@@ -80,6 +80,10 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00E03630 | Area/Mission select menu | GBA 8bpp |
 | 00E08800 | Start of miss_usa.bin |
 | 00E08830 | Area/Mission select menu | GBA 8bpp |
+| 00E0DA00 | model.bin | The game's 3d models |
+| 00E0DA18 | z_ring00_01_bmerge6 |
+| 00E114B8 | z_ring00_01_bmerge7 |
+| 00E15334 | z_ring00_01_yajirusi00 | arrows in the title screen cutscene(yajirusi means arrow) |
 | 00E5F1D0 | Area-D background effects(?) and explosions/smoke |
 | 00F09004 | Start of obj_fnt.bin | Sprites&Background, mostly GBA 4bpp |
 | 00F09818 | Common Sprites, generic explosion | GBA 8bpp |
