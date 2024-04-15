@@ -47,7 +47,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00661600 | e05.bin | data for area E-5 |
 | 006A6800 | e06.bin | data for area E-6 |
 | 006BB000 | e07.bin | data for area E-7 |
-| 006FBC00 | e08.bin | there is no area E-8 |
+| 006FBC00 | e08.bin | data for area E-8 |
 | | |
 | 00718248 | subscreen UI(JP) | GBA 4bpp |
 | 00722A48 | subscreen UI | GBA 4bpp |
