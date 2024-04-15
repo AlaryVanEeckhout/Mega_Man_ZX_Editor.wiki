@@ -431,3 +431,6 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 02348000 | z01.bin | data for boss rush "area"? |
 | 0235B000 | z02.bin | data for boss rush "area"2? |
 | 0236C804 | cyber-elf graphics |
+| 0237CC00 | Start of VX files |
+| 02BAD2B4 | End of VX files |
+| 04000000 | End of ROM | This address is outside of ROM |
