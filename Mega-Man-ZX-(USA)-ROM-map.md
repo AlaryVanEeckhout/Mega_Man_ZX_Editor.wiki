@@ -14,20 +14,55 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00093400 | Start of arm9 overlay table |
 | 00094400 | Start of arm9 overlays |
 | 0014DE4B | End of arm9 overlays |
-| 0014E000 | Start of arm7.bin |
-| 00176800 | Start of fnt.bin |
-| 00177A00 | Start of fat.bin |
-| 00178A00 | Start of banner.bin | offset 0x20, GBA 4bpp, 32x32 pixels, image pattern=ObjH-1234 |
+| 0014E000 | arm7.bin |
+| 00176800 | fnt.bin |
+| 00177A00 | fat.bin |
+| 00178A00 | banner.bin | offset 0x20, GBA 4bpp, 32x32 pixels, image pattern=ObjH-1234 |
+| 00179400 | a01.bin | data for area A-1 |
+| 001BAA00 | a02.bin | data for area A-2 |
+| 001F9A00 | a03.bin | data for area A-3 |
+| 00218800 | a04.bin | data for area A-4 |
+| 0022BC00 | b01.bin | data for area B-1 |
+| 00268800 | b02.bin | data for area B-2 |
+| 0029FA00 | b03.bin | data for area B-3 |
+| 002D8A00 | b04.bin | data for area B-4 |
+| 002FF000 | bbom.bin |
 | 00301450 | boss explosions |
+| 0032A000 | boot.bin |
+| 0032C600 | c01.bin | data for area C-1 |
+| 0035E800 | c02.bin | data for area C-2 |
+| 00395600 | c03.bin | data for area C-3 |
+| 003BEE00 | d01.bin | data for area D-1 |
+| 003D9000 | d02.bin | data for area D-2 |
+| 00408000 | d03.bin | data for area D-3 |
+| 00420000 | d04.bin | data for area D-4 |
+| 00447A00 | d05.bin | data for area D-5 |
 | 00584A84 | credits gfx | GBA 4bpp |
-| 00618398 | Area-E tileset | GBA 8bpp |
+| 005C9E00 | e01.bin | data for area E-1 |
+| 005EB000 | e02.bin | data for area E-2 |
+| 00600A00 | e03.bin | data for area E-3 |
+| 00618398 | Area E tileset | GBA 8bpp |
+| | |
+| 00638A00 | e04.bin | data for area E-4 |
+| 00661600 | e05.bin | data for area E-5 |
+| 006A6800 | e06.bin | data for area E-6 |
+| 006BB000 | e07.bin | data for area E-7 |
+| 006FBC00 | e08.bin | there is no area E-8 |
+| | |
 | 00718248 | subscreen UI(JP) | GBA 4bpp |
 | 00722A48 | subscreen UI | GBA 4bpp |
 | 00728688 | subscreen "M.E.G.A. SYSTEM" |
-| 007F9E00 | Start of face.bin | Mugshots, GBA 8bpp, 6x7 images |
+| | |
+| 0072BC00 | f01.bin | data for area F-1 |
+| 00758A00 | f02.bin | data for area F-2 |
+| 00786000 | f03.bin | data for area F-3 |
+| 007BDC00 | f04.bin | data for area F-4 |
+| 007E0C00 | f05.bin | data for area F-5 |
+| | |
+| 007F9E00 | face.bin | Mugshots, GBA 8bpp, 6x7 images |
 | 007FA9E0 | Dialogue mugshots | GBA 8bpp |
 | 00863E00 ~ 864D48 | Start of font_pal.bin | English Font, NDS 1bpp, 8x16 pixels per tile |
-| 00864E00 | Start of g01.bin | Graphics, GBA 8bpp |
+| 00864E00 | g01.bin | data for area G-1, contains GBA 8bpp Graphics |
 | 0086E720 | Area G tileset? |
 | 00889458 | Area G tileset2? |
 | 0088BBD8 | Flames bg animation frame0 |
@@ -35,17 +70,17 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00893C58 | Flames bg animation frame2 |
 | 00897C98 | Flames bg animation frame3 |
 | 0089BCD8 | Flames bg animation frame4 |
-| 008A3000 | Start of g02.bin |
-| 008C2400 | Start of g03.bin | Graphics, GBA 8bpp |
+| 008A3000 | g02.bin | data for area G-2 |
+| 008C2400 | g03.bin | data for area G-3, contains GBA 8bpp Graphics |
 | 008D4F20 | Flames bg animation frame0 |
 | 008D8F60 | Flames bg animation frame1 |
 | 008DCFA0 | Flames bg animation frame2 |
 | 008E0FE0 | Flames bg animation frame3 |
 | 008E5020 | Flames bg animation frame4 |
-| 008EB400 | Start of g04.bin |
-| 008F7E00 | Start of g05.bin |
-| 00936C00 | Start of g_back_usa.bin | Save menu, GBA 8bpp |
-| 0094CA00 | Start of g_over_usa.bin | Game over, GBA 8bpp |
+| 008EB400 | g04.bin | data for area G-4 |
+| 008F7E00 | g05.bin | data for area G-5 |
+| 00936C00 | g_back_usa.bin | Save menu, GBA 8bpp |
+| 0094CA00 | g_over_usa.bin | Game over, GBA 8bpp |
 | 0094CA84 | "Retry Mission"(unselected) |
 | 0094D504 | "GAME OVER" |
 | 0094DEC4 | "Retry Mission"(selected) |
@@ -61,21 +96,46 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00952DC4 | "Retry Quest" (unselected) |
 | 00953644 | Game over background |
 | 0095E62C | Unknown bold text with bars over and under(?) | GBA 8bpp |
+| 00960A00 | h01.bin | data for area H-1 |
+| 00981A00 | h02.bin | data for area H-2 |
 | 0098FFA0 | Security door animals |
-| 00B8E000 | Start of j04.bin | Graphics, GBA 8bpp |
+| | |
+| 00992E00 | h03.bin | data for area H-3 |
+| 009AF800 | h04.bin | data for area H-4 |
+| 009C8000 | i01.bin | data for area I-1 |
+| 00A19400 | i02.bin | data for area I-2 |
+| 00A52000 | i03.bin | data for area I-3 |
+| 00A8D400 | i04.bin | data for area I-4 |
+| 00AB6600 | i05.bin | data for area I-5 |
+| 00AFB600 | j01.bin | data for area J-1 |
+| 00B14A00 | j02.bin | data for area J-2 |
+| 00B55400 | j03.bin | data for area J-3 |
+| | |
+| 00B8E000 | j04.bin | data for area J-4, contains GBA 8bpp Graphics |
 | 00BA2230 | Meteor with tentacles??? |
-| 00C13600 | Start of k02.bin | Graphics, GBA 8bpp |
+| 00BB8A00 | j05.bin | data for area J-5 |
+| 00BD7000 | k01.bin | data for area K-1 |
+| 00C13600 | k02.bin | data for area K-2, contains GBA 8bpp Graphics |
 | 00C18BB4 | Lava? |
-| 00C1DC00 | Start of k03.bin | Graphics, GBA 8bpp |
+| 00C1DC00 | k03.bin | data for area K-3, contains GBA 8bpp Graphics|
 | 00C39978 | Lava animations part2? |
 | 00C3EB78 | Lava with walls? + containers |
 | | |
-| 00C9F600 | Start of l01.bin | Graphics, GBA 8bpp |
+| 00C43600 | k04.bin | data for area K-4 |
+| 00C85800 | k05.bin | data for area K-5 |
+| | |
+| 00C9F600 | l01.bin | data for area L-1, contains GBA 8bpp Graphics |
 | 00CC00EC | Slither Inc. Sphenalauncher spawner |
+| 00CEFC00 | l02.bin | data for area L-2 |
+| 00D1D800 | l03.bin | data for area L-3 |
+| 00D39600 | l04.bin | data for area L-4 |
 | 00D6B400 | Start of lmlevel.bin |
 | 00D6B424 | "Lv 1 2 3 4 VICTORY!" | GBA 8bpp, tile width 4 |
 | 00D6F000 | Start of lmlevel_usa.bin |
 | 00D6F024 | "Lv 1 2 3 4 VICTORY!" | GBA 8bpp, tile width 4 |
+| 00D72C00 | m01.bin | data for area M-1 |
+| 00DA8800 | m02.bin | data for area M-2 |
+| 00DD4600 | m03.bin | data for area M-3 |
 | 00E03600 | Start of miss.bin |
 | 00E03630 | Area/Mission select menu | GBA 8bpp |
 | 00E08800 | Start of miss_usa.bin |
@@ -84,7 +144,10 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00E0DA18 | z_ring00_01_bmerge6 | possibly the ring with "X" on it in title screen |
 | 00E114B8 | z_ring00_01_bmerge7 | possibly the ring with "Z" on it in title screen |
 | 00E15334 | z_ring00_01_yajirusi00 | arrows in the title screen cutscene(yajirusi means arrow) |
-| 00E5F1D0 | Area-D background effects(?) and explosions/smoke |
+| 00E16200 | n01.bin | data for area N-1 |
+| 00E4DC00 | o01.bin | data for area O-1 |
+| 00E5F1D0 | background effects(?) and explosions/smoke |
+| 00E69400 | o02.bin | data for area O-2 |
 | 00F09004 | Start of obj_fnt.bin | Sprites&Background, mostly GBA 4bpp |
 | 00F09818 | Common Sprites, generic explosion | GBA 8bpp |
 | 00F0C818 | Dash effect | GBA 8bpp |
@@ -348,15 +411,23 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 0216269C | Pause menu  graphics |
 | | |
 | 0217C4BC | Vent pause menu mugshots |
-| 02230800 | Start of title.bin | GBA 8bpp |
+| 02195200 | t01.bin |
+| 02195C00 | Start of dialogue files |
+| 02230681 | End of dialogue files |
+| 02230800 | title.bin | GBA 8bpp |
 | 022410E4 | Vent/aile Model Zx (title screen cutscene) |
 | 02248EE4 | Title screen cutscene Vent & aile Model X |
 | 02251024 | Title screen Vent/aile Model Zx |
 | 0225CD64 | Character select Vent and Aile |
-| 02279600 | Start of title_usa.bin | GBA 8bpp |
+| 02279600 | title_usa.bin | GBA 8bpp |
 | 02287ED4 | Vent/aile Model Zx (title screen cutscene) |
 | 0228FCD4 | Title screen cutscene Vent & aile Model X |
 | 02297E14 | Title screen Vent/aile Model Zx | image 32x24 tiles of 8 pixels |
 | 022A3E14 | Character select Vent and Aile |
-| 0231C990 | Model W core dithering??? |
+| 022C0E00 | x01.bin | data for area X-1 |
+| 02300400 | x02.bin | data for area X-2 |
+| 0231C990 | Grand Nuage cockpit holographic computers |
+| 02321000 | x03.bin | data for area X-3 |
+| 02348000 | z01.bin | data for boss rush "area"? |
+| 0235B000 | z02.bin | data for boss rush "area"2? |
 | 0236C804 | cyber-elf graphics |
