@@ -428,9 +428,9 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 02300400 | x02.bin | data for area X-2 |
 | 0231C990 | Grand Nuage cockpit holographic computers |
 | 02321000 | x03.bin | data for area X-3 |
-| 02348000 | z01.bin | data for boss rush "area"? |
-| 0235B000 | z02.bin | data for boss rush "area"2? |
+| 02348000 | z01.bin | data for boss rush "area"(teleport zone)? |
+| 0235B000 | z02.bin | data for boss rush "area"2(fighting arena)? |
 | 0236C804 | cyber-elf graphics |
 | 0237CC00 | Start of VX files |
-| 02BAD2B4 | End of VX files |
+| 02BAD2B4 | End of VX files | End of used ROM. What comes after is free space. |
 | 04000000 | End of ROM | This address is outside of ROM |
