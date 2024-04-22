@@ -26,7 +26,11 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x0214FB80 | animation | animation id |
 | 0x0214FB81 | animation frame | current frame of animation |
 | 0x0214FB82 | animation frame timer | how many frames until next animation frame |
-| 0x0214FBB2 | player hp | |
+| 0x0214FBB2 | player hp(read?) | |
+| 0x0214FC79 | subtank 1 hp |
+| 0x0214FC7A | subtank 2 hp |
+| 0x0214FC7B | subtank 3 hp |
+| 0x0214FC7C | subtank 4 hp |
 | 0x0214FBC6 | | current horizontal room screen ? |
 | 0x0214FBD2 | far from higher ceiling | 00 when player touches ceiling, 01 else |
 | 0x0214FC2D | overdrive | 0x40 for inactive(is also set to value when attacking and inactive); 0x41 for active and hasn't attacked yet; 0x43 for has attaked once or more and active; 0x42 for stopped attacking and inactive |
@@ -50,7 +54,7 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x0214FD44 | jump state3 | same behavior as above but becomes 0B instead of 01 |
 | 0x0214FD46 | ceiling touched1 | same behavior as ceiling touched but becomes 02 instead of 01 |
 | 0x0214FE0A | PX num kunai in last | |
-| 0x02150270 | player hp? |
+| 0x02150270 | player hp when unpaused | does not change hp if overwritten |
 | 0x02150271 | current model WE | |
 | 0x02150275 | current model WE cap | |
 | 0x021506F4 | LX sled 3 vel | |
