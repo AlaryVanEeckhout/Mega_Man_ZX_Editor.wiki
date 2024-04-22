@@ -27,6 +27,8 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x0214FB81 | animation frame | current frame of animation |
 | 0x0214FB82 | animation frame timer | how many frames until next animation frame |
 | 0x0214FBB2 | player hp(read?) | changing this value will update your health accordingly |
+| 0x0214FC5E | room related |
+| 0x0214FC62 | room related |
 | 0x0214FC79 | subtank 1 hp |
 | 0x0214FC7A | subtank 2 hp |
 | 0x0214FC7B | subtank 3 hp |
@@ -75,6 +77,8 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x021592D2 | | is 0x08 when correct slot x pos and 0x5C when it's player x pos instead |
 | 0x0215F01D | pause menu page | 0 thru 4 starting at main |
 | 0x021602B7 | is model X available(changes on death only;00 = no 80 = yes) | |
+| 0x0216047E | room related |
+| 0x02160482 | room related |
 | 0x02160494 | Model when entering room | |
-| 0x0216055D | amount of room transitions? |
+| 0x0216055D | time between first and last room transitions? |
 | 0x0218BA1C | PX kunai angles | |
