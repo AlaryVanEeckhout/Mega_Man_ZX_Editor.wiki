@@ -76,4 +76,5 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x0215F01D | pause menu page | 0 thru 4 starting at main |
 | 0x021602B7 | is model X available(changes on death only;00 = no 80 = yes) | |
 | 0x02160494 | Model when entering room | |
+| 0x0216055D | amount of room transitions? |
 | 0x0218BA1C | PX kunai angles | |
