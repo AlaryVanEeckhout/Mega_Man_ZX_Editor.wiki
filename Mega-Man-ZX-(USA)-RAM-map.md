@@ -26,7 +26,7 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x0214FB80 | animation | animation id |
 | 0x0214FB81 | animation frame | current frame of animation |
 | 0x0214FB82 | animation frame timer | how many frames until next animation frame |
-| 0x0214FBB2 | player hp(read?) | |
+| 0x0214FBB2 | player hp(read?) | changing this value will update your health accordingly |
 | 0x0214FC79 | subtank 1 hp |
 | 0x0214FC7A | subtank 2 hp |
 | 0x0214FC7B | subtank 3 hp |
