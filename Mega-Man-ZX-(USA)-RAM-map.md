@@ -6,7 +6,7 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x020F5C4A | current model color palette | starts on first non-transparent color |
 | 0x020F73AC | definite model | model equipped; values are same as model |
 | 0x021045D2 | obtained models | 00 = hu + x; +00000001 = zx; +00000002 = hx; +00000008 = lx; +00000020 = fx; +00000080 = px; +00000200 = hx; <br>+00000800 = lx; +00002000 = fx; +00008000 = px; +00020000 = ox; +00080000 = hu; |
-| 0x02108228 | current room | |
+| 0x02108228 | current (sub)area id | |
 | 0x0214F62C | camera x | center of screen |
 | 0x0214F630 | camera y | center of screen |
 | 0x0214FB12 | player direction | 8F for left and 9F for right; like for the other two direction values, pressing directionnal button will reset direction while pressed. |
