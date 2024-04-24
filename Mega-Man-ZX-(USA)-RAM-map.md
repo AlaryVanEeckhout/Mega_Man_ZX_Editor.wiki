@@ -56,6 +56,7 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x0214FD44 | jump state3 | same behavior as above but becomes 0B instead of 01 |
 | 0x0214FD46 | ceiling touched1 | same behavior as ceiling touched but becomes 02 instead of 01 |
 | 0x0214FE0A | PX num kunai in last | |
+| 0x021501E4 | boss hp(write) | does not change hp if overwritten |
 | 0x02150270 | player hp when unpaused | does not change hp if overwritten |
 | 0x02150271 | current model WE | |
 | 0x02150275 | current model WE cap | |
@@ -63,6 +64,7 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x021507C4 | LX sled 2 vel | |
 | 0x02150894 | LX sled 1 vel | |
 | 0x0215109E | attack priority | |
+| 0x021510AA | boss hp(read) |
 | 0x0215921D | final attack slot primary | was "active" but realized it only applies to 1 at a time |
 | 0x02159226 | final attack slot active | if val modulus 0x10 == 0xF then active (unless 8F?), otherwise 0xA |
 | 0x02159231 | final attack slot attack id | |
