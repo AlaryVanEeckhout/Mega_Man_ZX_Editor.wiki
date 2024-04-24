@@ -29,7 +29,7 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x0214FBB2 | player hp(read?) | changing this value will update your health accordingly; max value is 1C |
 | 0x0214FC5E | room related |
 | 0x0214FC62 | room related |
-| 0x0214FC70 | amount of Energy-Crystals | 3 bytes; 9F 86 01 is 99999 EC(max displayable value) |
+| 0x0214FC70 | amount of Energy-Crystals | 3 bytes; 9F 86 01 is 99999 EC(max value) |
 | 0x0214FC79 | subtank 1 hp | max value is 1E |
 | 0x0214FC7A | subtank 2 hp |
 | 0x0214FC7B | subtank 3 hp |
