@@ -84,3 +84,4 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x02160494 | Model when entering room | |
 | 0x0216055D | time between first and last room transitions? |
 | 0x0218BA1C | PX kunai angles | |
+| 0x22160484 | current (sub)area id | updates first; 46=transerver room; 47=boss rush |
