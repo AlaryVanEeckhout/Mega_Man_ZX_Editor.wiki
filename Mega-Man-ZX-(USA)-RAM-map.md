@@ -37,8 +37,8 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x0214FBC6 | | current horizontal room screen ? |
 | 0x0214FBD2 | far from higher ceiling | 00 when player touches ceiling, 01 else |
 | 0x0214FC2D | overdrive | 0x40 for inactive(is also set to value when attacking and inactive); 0x41 for active and hasn't attacked yet; 0x43 for has attaked once or more and active; 0x42 for stopped attacking and inactive |
-| 0x0214FC30 | air dash state | +4=hx post-airdash; 08=horizontal; 10=vertical; 20=hover |
-| 0x0214FC30 | dash frames remaining |
+| 0x0214FC2F | air/water dash/ceiling grab state | +4=hx no airdash/px ceiling grab; 08=hx horizontal; 10=hx vertical/lx dash; 20=hx hover |
+| 0x0214FC30 | dash/wallkick frames remaining |
 | 0x0214FC36 | last ability id | Refers to the current attack id. refreshes each time you use an "ability". Changes to FF if tranforms to Hu |
 | 0x0214FC37 | attack endlag | Is used for dash-slash and shots |
 | 0x0214FC38 | main charge | charge time indicator (stops at max charge level, 0x60) |
