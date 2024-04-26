@@ -27,8 +27,8 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x0214FB81 | animation frame | current frame of animation |
 | 0x0214FB82 | animation frame timer | how many frames until next animation frame |
 | 0x0214FBB2 | player hp(read?) | changing this value will update your health accordingly; max value is 1C |
-| 0x0214FC5E | room related |
-| 0x0214FC62 | room related |
+| 0x0214FC5E | room transition related |
+| 0x0214FC62 | room transition related |
 | 0x0214FC70 | amount of Energy-Crystals | 3 bytes; 9F 86 01 is 99999 EC(max value) |
 | 0x0214FC79 | subtank 1 hp | max value is 1E |
 | 0x0214FC7A | subtank 2 hp |
@@ -37,9 +37,10 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x0214FBC6 | | current horizontal room screen ? |
 | 0x0214FBD2 | far from higher ceiling | 00 when player touches ceiling, 01 else |
 | 0x0214FC2D | overdrive | 0x40 for inactive(is also set to value when attacking and inactive); 0x41 for active and hasn't attacked yet; 0x43 for has attaked once or more and active; 0x42 for stopped attacking and inactive |
-| 0x0214FC30 | dash frames remaining | previous byte also controls dashing; 4 for hx post-airdash |
+| 0x0214FC30 | air dash state | +4=hx post-airdash; 08=horizontal; 10=vertical; 20=hover |
+| 0x0214FC30 | dash frames remaining |
 | 0x0214FC36 | last ability id | Refers to the current attack id. refreshes each time you use an "ability". Changes to FF if tranforms to Hu |
-| 0x0214FC37 | | dashslash speed / frames left until buster animation ends (starts when is-currently-fireing-projectile part of the animation ends)? |
+| 0x0214FC37 | attack endlag | Is used for dash-slash and shots |
 | 0x0214FC38 | main charge | charge time indicator (stops at max charge level, 0x60) |
 | 0x0214FC39 | sub charge | charge time indicator (stops at max charge level, 0x60) |
 | 0x0214FC48 | action id | |
@@ -80,8 +81,8 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x021592D2 | | is 0x08 when correct slot x pos and 0x5C when it's player x pos instead |
 | 0x0215F01D | pause menu page | 0 thru 4 starting at main |
 | 0x021602B7 | is model X available(changes on death only;00 = no 80 = yes) | |
-| 0x0216047E | room related |
-| 0x02160482 | room related |
+| 0x0216047E | room transition related |
+| 0x02160482 | room transition related |
 | 0x02160494 | Model when entering room | |
 | 0x0216055D | time between first and last room transitions? |
 | 0x0218BA1C | PX kunai angles | |
