@@ -35,6 +35,8 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x0214FC7B | subtank 3 hp |
 | 0x0214FC7C | subtank 4 hp |
 | 0x0214FCC8 | current in-game input(action) | excludes transform and overdrive; updates only if in control of character; +01=up; +02=down; +04=left; +08=right; +10=main weapon; +20=sub weapon; +40=jump; +80=dash |
+| 0x0214FCC9 | current in-game input(action) | only transform and overdrive; updates only if in control of character; +01=transform; +02=overdrive |
+| 0x0214FCD9 | current in-game input(action) | only transform, overdrive and attacks; updates only if in control of character; +01=transform; +02=overdrive; +04=main weapon; +08=sub weapon |
 | 0x0214FBC6 | | current horizontal room screen ? |
 | 0x0214FBD2 | far from higher ceiling | 00 when player touches ceiling, 01 else |
 | 0x0214FC2D | overdrive | 0x40 normal; +1=overdrive active; +2=last attack was during overdrive; +8=is falling since last transform; +20=dead; |
