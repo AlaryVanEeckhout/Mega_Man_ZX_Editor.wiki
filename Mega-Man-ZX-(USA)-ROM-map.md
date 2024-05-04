@@ -302,6 +302,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 01112FF8 | Vent |
 | 0112EA04 | Aile |
 | 01149B44 | Model X |
+| 0116BAA4 | table of some kind |
 | 0116C204 | Model Zx |
 | 011A3624 | Model Hx |
 | 011C0A04 | Model Lx |
