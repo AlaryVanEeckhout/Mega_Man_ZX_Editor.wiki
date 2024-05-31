@@ -25,4 +25,5 @@ Those files contain data that is directly related to the corresponding (sub) are
 # Other
 https://gbatemp.net/threads/gbatemp-rom-hacking-documentation-project-new-2016-edition-out.73394/<br>
 https://gbatemp.net/threads/how-can-i-see-the-code-in-a-nds-file.629210/#post-10110225<br>
+https://www.starcubelabs.com/reverse-engineering-ds/
 https://wiki.vg-resource.com/Nintendo_DS
