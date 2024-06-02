@@ -2,6 +2,7 @@ Here is the map of any useful RAM addresses I(or other people) found.(WIP)<br>
 A lot of the RAM addresses were found in this [model adjustment lua script](https://github.com/GameDJ/MMZX_Adjustments_Lua/blob/main/MMZX%20Adjustments%20by%20Meta_X.lua)(not made by me).
 | Address | Description | Additional notes |
 | - | - | - |
+| 0x0202261C | Start x pos |
 | 0x020DE7C6 | Model X color palette | |
 | 0x020F5C4A | current model color palette | starts on first non-transparent color |
 | 0x020F73AC | definite model | model equipped; values are same as model |
