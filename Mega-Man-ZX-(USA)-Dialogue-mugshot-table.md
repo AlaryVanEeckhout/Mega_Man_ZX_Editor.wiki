@@ -19,7 +19,7 @@
 | 10 | Giro(Sigh) |
 | 11 | Giro(Model Z) |
 | 12 | Giro(Model Z, Wounded) |
-| 13 | Giro(Model Z, Possesed) |
+| 13 | Giro(Model Z, Possessed) |
 | 14 | Serpent |
 | 15 | Serpent(Model W) |
 | 16 | Serpent(Model W Phase 2) |
