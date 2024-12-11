@@ -95,11 +95,10 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00952744 | "Exit Game" (unselected) |
 | 00952DC4 | "Retry Quest" (unselected) |
 | 00953644 | Game over background |
-| 0095E62C | Unknown bold text with bars over and under(?) | GBA 8bpp |
+| 0095E62C | "WARNING" text (unused?) | GBA 4bpp |
 | 00960A00 | h01.bin | data for area H-1 |
 | 00981A00 | h02.bin | data for area H-2 |
-| 0098FFA0 | Security door animals |
-| | |
+| 0098FFA0 | Security door animals | GBA 8bpp |
 | 00992E00 | h03.bin | data for area H-3 |
 | 009AF800 | h04.bin | data for area H-4 |
 | 009C8000 | i01.bin | data for area I-1 |
@@ -287,7 +286,17 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 0107E418 | Model Zx(tripleslash) |
 | | |
 | 01088F20 | Model Hx enemy radar gfx |
-| 01089194 | Biometel Model W |
+| 01089514 | Biometel Model W |
+| 01089948 | radar Leganchor |
+| 0108A6FC | radar Flammole |
+| 0108ABB0 | radar Protectos |
+| 0108BDD8 | radar Prometheus |
+| 0108C138 | radar Pandora |
+| 0108C42C | radar King Flyer |
+| 0108D680 | radar Serpent Phase 1 |
+| 0108EEDC | radar Serpent Phase 2 (closed shoulder pads) |
+| 0108DC7C | radar Serpent Phase 2 (open shoulder pads) |
+| 0109041C | radar Serpent Phase 2 (bottom eyes open) |
 | | |
 | 010A68F0 | Model Fx bullet edittext |
 | 010A79E4 | Pause menu selectable UI and health |
