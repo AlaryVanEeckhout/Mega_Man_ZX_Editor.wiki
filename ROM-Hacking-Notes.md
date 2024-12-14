@@ -13,7 +13,7 @@
 # Info on file types
 - BIN: **Bin**ary file. Default file type. Used to store any kind of data(from code to graphics to dialogue text).
 - [SDAT](https://ndspy.readthedocs.io/en/latest/appendices/sdat-structure.html): **S**ound **Dat**a file. Can be opened with Crystaltile2 (or [VGMTrans](https://github.com/vgmtrans/vgmtrans), apparently)
-- [VX](https://wiki.multimedia.cx/index.php/Actimagine_Video_Codec): movie file. Has not been entirely decoded yet(ther is also a bit of info in  [this discussion](https://gbatemp.net/threads/vx-2-avi-approach.116828/) and [this discussion](https://gbatemp.net/threads/player-of-vx-file.125374/))
+- [VX](https://wiki.multimedia.cx/index.php/Actimagine_Video_Codec): movie file. Has not been entirely decoded yet(there is also a bit of info in  [this discussion](https://gbatemp.net/threads/vx-2-avi-approach.116828/) and [this discussion](https://gbatemp.net/threads/player-of-vx-file.125374/))
 ### Mega Man ZX Advent only
 - NBFC: **N**itro **B**asic **F**ile **C**haracter
 - NBFP: **N**itro **B**asic **F**ile **P**alette
