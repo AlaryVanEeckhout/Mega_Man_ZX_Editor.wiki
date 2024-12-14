@@ -3,6 +3,7 @@ Reference for enemy and character names: https://megaman.fandom.com/wiki/Mega_Ma
 Addresses are roughly 0x2CC00 after JP addresses
 | Address | Description | Additional Notes |
 | - | - | - |
+| 00000000 | Start of ROM, ndsheader.bin |
 | 00004000 | Start of arm9.bin |
 | 0000C8A9 | alignment when drawing scaled and rotated sprites | 00=don't draw; 01=left align; 02=center align(normal); 03=additive left align; 04=additive center align; |
 | 0000EF89 | npc ai related stuff | 00=freak out when enemy killed; 20=enemies don't respawn(+some other side effects); 2c=normal; 80=crash when enemy in sight; ff=crash at intro cutscene; |
@@ -95,7 +96,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00952744 | "Exit Game" (unselected) |
 | 00952DC4 | "Retry Quest" (unselected) |
 | 00953644 | Game over background |
-| 0095E62C | "WARNING" text (unused?) | GBA 4bpp |
+| 0095E62C | pre-boss "WARNING" text | GBA 4bpp |
 | 00960A00 | h01.bin | data for area H-1 |
 | 00981A00 | h02.bin | data for area H-2 |
 | 0098FFA0 | Security door animals | GBA 8bpp |
@@ -441,6 +442,25 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 02348000 | z01.bin | data for transerver "area"? |
 | 0235B000 | z02.bin | data for boss rush "area"? |
 | 0236C804 | cyber-elf graphics |
-| 0237CC00 | Start of VX files |
+| 02382400| Start of VX files, be.vx | Boss Explosion sfx |
+| 0238B800 | mission.vx | Start Mission/Mission Complete/Victory Lvl sfx |
+| 0238DC00 | mov00.vx | Vent discovers Model X |
+| 02518600 | mov01.vx | Aile discovers Model X |
+| 026A4400 | mov02.vx | Vent double megamerges |
+| 0278DE00 | mov03.vx | Aile double megamerges |
+| 0287DE00 | mov04.vx | Prometheus and Pandora arrive |
+| 028CC600 | mov05.vx | Serpent transforms into Phase 2 |
+| 029FAA00 | mov06.vx | Serpent dies |
+| 02B94600 | s0.vx | Japanese voice(maybe something Serpent says?) |
+| 02B96800 | s1.vx | Japanese voice |
+| 0237CC00 | WARNING.vx | pre-boss warning sfx |
+| 02B99000 | zb0.vx | Japanese voice |
+| 02B9B800 | zb1.vx |
+| 02B9FC00 | zb2.vx |
+| 02BA1C00 | zb3.vx |
+| 02BA5200 | zb4.vx |
+| 02BA7600 | zb5.vx |
+| 02BA8C00 | zb6.vx |
+| 02BAAC00 | zb7.vx |
 | 02BAD2B4 | End of VX files | End of used ROM. What comes after is free space. |
 | 04000000 | End of ROM | This address is outside of ROM |
