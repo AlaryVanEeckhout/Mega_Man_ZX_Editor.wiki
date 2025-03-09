@@ -251,7 +251,7 @@ This table shows all chars from the game's English font (chars 0x00 to 0x1F from
 | 0xF2 | Set placement | Interprets the next byte as an indicator for the "placement"(top, bottom, left, right) of the current dialogue box. |
 | 0xF3 | Set mugshot | Interprets the next byte as a mugshot index to set that mugshot for the current dialogue box |
 | 0xF4 | Isolate chars? | Interprets the next byte as a char to hide and draws its arguments if any. |
-| 0xF5 | Skip event | Behaves like end dialogue, but waits for next page before doing so |
+| 0xF5 | Request Dialogue End | Behaves like end dialogue, but waits for next page before doing so |
 | 0xF6 | Set 2 choices* | Interprets the next byte as an indicator of something. Maybe the effect of the choice. |
 | 0xF7 | Isolate chars2? | Same as f4... Seems to be some kind of "default behavior" or something. |
 | 0xF8 | Set name | Interprets the next byte as a name index to set the name associated with the current dialogue box |
@@ -263,4 +263,4 @@ This table shows all chars from the game's English font (chars 0x00 to 0x1F from
 | 0xFE | End dialogue | Can trigger the next event in a cutscene. |
 | 0xFF | End of file | Behaves like 0xFE, but is used to mark the end of used content in file. What comes after is duplicate text filling |
 
-*Note: due to choices having an arrow in front of them, you should leave two spaces at the start of each line that corresponds to a choice, so that the arrow doesn't overlap any text in that zone.
+*Note: due to choices having an arrow in front of them, you should leave at least one space at the start of each line that corresponds to a choice, so that the arrow doesn't overlap any text in that zone. Officially, two spaces are used so that there is spacing between the arrow and the text.
