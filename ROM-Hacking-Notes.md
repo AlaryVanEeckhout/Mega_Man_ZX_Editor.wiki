@@ -12,7 +12,7 @@
 - [Nitro Debugger](https://github.com/pleonex/NitroDebugger)(it's old and lacks clarity in how you're supposed to make it work)
 # Info on file types
 - BIN: **Bin**ary file. Default file type. Used to store any kind of data(from code to graphics to dialogue text).
-- [SDAT](https://ndspy.readthedocs.io/en/latest/appendices/sdat-structure.html): **S**ound **Dat**a file. Can be opened with [VGMTrans](https://github.com/vgmtrans/vgmtrans) (CrystalTile2 and [MKDS Course Modifier](https://www.romhacking.net/utilities/1285/) can also open it, but have less features).
+- [SDAT](https://ndspy.readthedocs.io/en/latest/appendices/sdat-structure.html): **S**ound **Dat**a file. Can be opened with [VGMTrans](https://github.com/vgmtrans/vgmtrans) ([MKDS Course Modifier](https://www.romhacking.net/utilities/1285/) shows SSEQ instructions and can play individual SWAV files within SWAR files. CrystalTile2 can also open it, but has less features).
 - [VX](https://wiki.multimedia.cx/index.php/Actimagine_Video_Codec): movie file. Has not been entirely decoded yet(there is also a bit of info in  [this discussion](https://gbatemp.net/threads/vx-2-avi-approach.116828/) and [this discussion](https://gbatemp.net/threads/player-of-vx-file.125374/))
 ### Mega Man ZX Advent only
 - NBFC: **N**itro **B**asic **F**ile **C**haracter
