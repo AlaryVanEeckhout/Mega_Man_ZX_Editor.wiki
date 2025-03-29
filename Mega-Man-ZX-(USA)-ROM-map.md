@@ -436,9 +436,9 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 02297E14 | Title screen Vent/aile Model Zx | image 32x24 tiles of 8 pixels |
 | 022A3E14 | Character select Vent and Aile |
 | 022C0E00 | x01.bin | data for [area X-1](https://megaman.fandom.com/wiki/Grand_Nuage) |
-| 02300400 | x02.bin | data for area [X-2](https://megaman.fandom.com/wiki/Grand_Nuage) |
+| 02300400 | x02.bin | data for [area X-2](https://megaman.fandom.com/wiki/Grand_Nuage) |
 | 0231C990 | [Grand Nuage](https://megaman.fandom.com/wiki/Grand_Nuage) cockpit holographic computers |
-| 02321000 | x03.bin | data for area [X-3](https://megaman.fandom.com/wiki/Grand_Nuage) |
+| 02321000 | x03.bin | data for [area X-3](https://megaman.fandom.com/wiki/Grand_Nuage) |
 | 02348000 | z01.bin | data for transerver "area"? |
 | 0235B000 | z02.bin | data for transerver "area"? |
 | 0236C804 | cyber-elf graphics |
