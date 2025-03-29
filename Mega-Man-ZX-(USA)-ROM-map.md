@@ -36,8 +36,8 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 003BEE00 | d01.bin | data for area D-1 |
 | 003D9000 | d02.bin | data for area D-2 |
 | 00408000 | d03.bin | data for area D-3 |
-| 00420000 | d04.bin | data for area D-4 |
-| 00447A00 | d05.bin | data for area D-5 |
+| 00420000 | d04.bin | data for [area D-4](https://megaman.fandom.com/wiki/Slither_Inc.%27s_head_office) |
+| 00447A00 | d05.bin | data for [area D-5](https://megaman.fandom.com/wiki/Slither_Inc.%27s_head_office) |
 | 00584A84 | credits gfx | GBA 4bpp |
 | 005C9E00 | e01.bin | data for area E-1 |
 | 005EB000 | e02.bin | data for area E-2 |
@@ -157,8 +157,8 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00F0FB18 | Mission icon(Giro Express logo) | GBA 8bpp |
 | 00F11D18 | Generic enemy/player projectile | GBA 8bpp |
 | 00F1246C | Common sprites 2? |
-| 00F13440 | Model Z(boss) slashes |
-| 00F14394 | Model Z(boss) projectiles |
+| 00F13440 | Giro Model Z (boss) slashes |
+| 00F14394 | Giro Model Z (boss) projectiles |
 | 00F151E8 | [Eyeballoon](https://megaman.fandom.com/wiki/Eyeballoon) |
 | 00F1815C | [Crickaleap](https://megaman.fandom.com/wiki/Crickaleap) |
 | 00F18FB0 | [Galleon Hunter](https://megaman.fandom.com/wiki/Galleon#Galleon_Hunter) |
@@ -336,8 +336,8 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 012CF894 | transform aura(Model Lx) |
 | 012D2CC0 | transform aura(Model Px) |
 | 012D5FCC | transform aura(Model Ox) |
-| 012D9348 | [Model Z](https://megaman.fandom.com/wiki/Girouette#Giro_(Model_Z)) |
-| 012F238C | [Model Z](https://megaman.fandom.com/wiki/Girouette#Giro_(Model_Z))'s slashes |
+| 012D9348 | [Giro Model Z](https://megaman.fandom.com/wiki/Girouette#Giro_(Model_Z)) |
+| 012F238C | [Giro Model Z](https://megaman.fandom.com/wiki/Girouette#Giro_(Model_Z))'s slashes |
 | 012FC1AC | [Sphenalauncher](https://megaman.fandom.com/wiki/Sphenalauncher) |
 | 013014E0 | [Crushpactor](https://megaman.fandom.com/wiki/Crushpactor)'s upper body |
 | 0130313C | [Crushpactor](https://megaman.fandom.com/wiki/Crushpactor)'s lower body + wheels |
@@ -408,15 +408,15 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 014E237C | [Prometheus](https://megaman.fandom.com/wiki/Prometheus)(Boss) |
 | 014FB6F4 | [Heat Face](https://megaman.fandom.com/wiki/Face#Heat_Face) |
 | 01502210 | [Lurrere](https://megaman.fandom.com/wiki/Lurerre_the_Abysroid)'s fish part |
-| 0150F004 | Pandora |
+| 0150F004 | [Pandora](https://megaman.fandom.com/wiki/Pandora) |
 | 01514C04 | Biometal Model Z+H |
 | 01518604 | Biometal Model P+H |
 | | |
-| 01574404 | Pandora(Boss) |
+| 01574404 | [Pandora](https://megaman.fandom.com/wiki/Pandora)(Boss) |
 | | |
 | 015B6004 | Model Fx(ladder+shootup) |
 | | |
-| 015C3404 | Pandora projectiles |
+| 015C3404 | [Pandora](https://megaman.fandom.com/wiki/Pandora) projectiles |
 | 015C73C4 | End of obj_fnt.bin |
 | 02162400 | Start of sub_usa.bin | GBA 8bpp |
 | 0216269C | Pause menu  graphics |
@@ -435,12 +435,12 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 0228FCD4 | Title screen cutscene Vent & aile Model X |
 | 02297E14 | Title screen Vent/aile Model Zx | image 32x24 tiles of 8 pixels |
 | 022A3E14 | Character select Vent and Aile |
-| 022C0E00 | x01.bin | data for area X-1 |
-| 02300400 | x02.bin | data for area X-2 |
-| 0231C990 | Grand Nuage cockpit holographic computers |
-| 02321000 | x03.bin | data for area X-3 |
+| 022C0E00 | x01.bin | data for [area X-1](https://megaman.fandom.com/wiki/Grand_Nuage) |
+| 02300400 | x02.bin | data for area [X-2](https://megaman.fandom.com/wiki/Grand_Nuage) |
+| 0231C990 | [Grand Nuage](https://megaman.fandom.com/wiki/Grand_Nuage) cockpit holographic computers |
+| 02321000 | x03.bin | data for area [X-3](https://megaman.fandom.com/wiki/Grand_Nuage) |
 | 02348000 | z01.bin | data for transerver "area"? |
-| 0235B000 | z02.bin | data for boss rush "area"? |
+| 0235B000 | z02.bin | data for transerver "area"? |
 | 0236C804 | cyber-elf graphics |
 | 02382400| Start of VX files, be.vx | Boss Explosion sfx |
 | 0238B800 | mission.vx | Start Mission/Mission Complete/Victory Lvl sfx |
