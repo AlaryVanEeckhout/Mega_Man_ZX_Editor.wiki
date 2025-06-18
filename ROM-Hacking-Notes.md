@@ -3,7 +3,7 @@
 - [GBATEK NDS Reference](https://problemkaputt.de/gbatek-nds-reference.htm)
 ### Emulating
 - [DeSmuME](https://desmume.org/)
-- [No$GBA](https://problemkaputt.de/gba.htm) (see [Reverse-Engineering](https://github.com/AlaryVanEeckhout/Mega_Man_ZX_Editor/wiki/ROM-Hacking-Notes/_edit#reverse-engineering))
+- [No$GBA](https://problemkaputt.de/gba.htm) (see [Reverse-Engineering](https://github.com/AlaryVanEeckhout/Mega_Man_ZX_Editor/wiki/ROM-Hacking-Notes/#reverse-engineering))
 - [Other emulators](https://emulation.gametechwiki.com/index.php/Nintendo_DS_emulators#Emulators) (May not have as many debug features)
 ### Modifying
 - [Crystaltile2](https://www.romhacking.net/utilities/818/) (Translation incomplete, can be unstable and crash at times, but still very much usable and extremely useful)
