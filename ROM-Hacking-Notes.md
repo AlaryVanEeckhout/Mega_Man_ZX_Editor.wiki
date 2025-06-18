@@ -20,7 +20,7 @@
 - SRL: self-contained ROM. Contains ndsheader, arm9, arm7, bit-filled fnt, and banner.
 - [AHX](https://gbatemp.net/threads/the-various-audio-formats-of-the-ds.305167/#post-3834714): audiovisual effect file.
 ## Note
-The game contains files that are named after its areas(example: a01.bin for area A-1, l01.bin for area L-1, x02.bin for area X-2).<br>
+The game contains files that are named after its areas(example: a01.bin for area A-1, l01.bin for area L-1, x02.bin for area X-2. t01 is the "Test" area, aka the [debug room](https://tcrf.net/Mega_Man_ZX#Debug_Room)).<br>
 Those files contain data that is directly related to the corresponding (sub) area(l01.bin contains graphics for stuff in L-1 and x02.bin contains the graphics for stuff in X-2). It appears that those files contain the meta data for a tileset(?), potentially color palettes for animated tiles, and tile data that has been compressed with an unknown algorithm, as well as some graphics(generally 8bpp).
 # Other
 https://gbatemp.net/threads/gbatemp-rom-hacking-documentation-project-new-2016-edition-out.73394/<br>
