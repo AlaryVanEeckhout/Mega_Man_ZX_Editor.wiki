@@ -3,27 +3,30 @@
 - [GBATEK NDS Reference](https://problemkaputt.de/gbatek-nds-reference.htm)
 ### Emulating
 - [DeSmuME](https://desmume.org/)
+- [No$GBA](https://problemkaputt.de/gba.htm) (see [Reverse-Engineering](https://github.com/AlaryVanEeckhout/Mega_Man_ZX_Editor/wiki/ROM-Hacking-Notes/_edit#reverse-engineering))
+- [Other emulators](https://emulation.gametechwiki.com/index.php/Nintendo_DS_emulators#Emulators) (May not have as many debug features)
 ### Modifying
-- [Crystaltile2](https://www.romhacking.net/utilities/818/)(Translation incomplete, can be unstable and crash at times, but still very much usable and extremely useful)
-- [Tinke](https://github.com/pleonex/tinke)(old, no longer supported. more info on the linked page)
+- [Crystaltile2](https://www.romhacking.net/utilities/818/) (Translation incomplete, can be unstable and crash at times, but still very much usable and extremely useful)
+- [Tinke](https://github.com/pleonex/tinke) (old, no longer supported. more info on the linked page)
 ### Reverse-Engineering
 - [Ghidra](https://github.com/NationalSecurityAgency/ghidra) with the [NTRGhidra Extension](https://github.com/pedro-javierf/NTRGhidra)
-- [No$GBA](https://problemkaputt.de/gba.htm)(Interface is not the best, but it somewhat works)
-- [Nitro Debugger](https://github.com/pleonex/NitroDebugger)(it's old and lacks clarity in how you're supposed to make it work)
+- [No$GBA](https://problemkaputt.de/gba.htm) (Interface is not the best, but it somewhat works. A GBA and NDS emulator with breakpoints and other essential debugging features.)
+- [Nitro Debugger](https://github.com/pleonex/NitroDebugger) (it's old and lacks clarity in how you're supposed to make it work)
 # Info on file types
 - BIN: **Bin**ary file. Default file type. Used to store any kind of data(from code to graphics to dialogue text).
 - [SDAT](https://ndspy.readthedocs.io/en/latest/appendices/sdat-structure.html): **S**ound **Dat**a file. Can be opened with [VGMTrans](https://github.com/vgmtrans/vgmtrans) ([MKDS Course Modifier](https://www.romhacking.net/utilities/1285/) shows SSEQ instructions and can play individual SWAV files within SWAR files. CrystalTile2 can also open it, but has less features).
-- [VX](https://wiki.multimedia.cx/index.php/Actimagine_Video_Codec): movie file. Has not been entirely decoded yet(there is also a bit of info in  [this discussion](https://gbatemp.net/threads/vx-2-avi-approach.116828/) and [this discussion](https://gbatemp.net/threads/player-of-vx-file.125374/))
+- [VX](https://wiki.multimedia.cx/index.php/Actimagine_Video_Codec): movie file. Has not been entirely decoded yet (there is also a bit of info in  [this discussion](https://gbatemp.net/threads/vx-2-avi-approach.116828/) and [this discussion](https://gbatemp.net/threads/player-of-vx-file.125374/))
 ### Mega Man ZX Advent only
 - NBFC: **N**itro **B**asic **F**ile **C**haracter
 - NBFP: **N**itro **B**asic **F**ile **P**alette
 - SRL: self-contained ROM. Contains ndsheader, arm9, arm7, bit-filled fnt, and banner.
 - [AHX](https://gbatemp.net/threads/the-various-audio-formats-of-the-ds.305167/#post-3834714): audiovisual effect file.
 ## Note
-The game contains files that are named after its areas(example: a01.bin for area A-1, l01.bin for area L-1, x02.bin for area X-2. t01 is the "Test" area, aka the [debug room](https://tcrf.net/Mega_Man_ZX#Debug_Room)).<br>
-Those files contain data that is directly related to the corresponding (sub) area(l01.bin contains graphics for stuff in L-1 and x02.bin contains the graphics for stuff in X-2). It appears that those files contain the meta data for a tileset(?), potentially color palettes for animated tiles, and tile data that has been compressed with an unknown algorithm, as well as some graphics(generally 8bpp).
+The game contains files that are named after its areas (example: a01.bin for area A-1, l01.bin for area L-1, x02.bin for area X-2. t01.bin is the "Test" area, aka the [debug room](https://tcrf.net/Mega_Man_ZX#Debug_Room)).<br>
+Those files contain data that is directly related to the corresponding (sub) area (l01.bin contains data for rooms in L-1 and x02.bin contains data for rooms in X-2). It appears that those files contain the meta data for a tileset (?), potentially color palettes for animated tiles, and tile data that has been compressed with an unknown algorithm, as well as some graphics (generally 8bpp).
 # Other
 https://gbatemp.net/threads/gbatemp-rom-hacking-documentation-project-new-2016-edition-out.73394/<br>
 https://gbatemp.net/threads/how-can-i-see-the-code-in-a-nds-file.629210/#post-10110225<br>
+https://haroohie.club/blog/2022-10-19-chokuretsu-compression<br>
 https://www.starcubelabs.com/reverse-engineering-ds/<br>
 https://wiki.vg-resource.com/Nintendo_DS
