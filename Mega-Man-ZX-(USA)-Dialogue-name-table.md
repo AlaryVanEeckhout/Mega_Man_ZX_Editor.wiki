@@ -12,7 +12,7 @@ Note: messagebox transition will happen only if you change name
 | 08 | Model F |
 | 09 | Model L |
 | 0A | Model P |
-| 0B | Model 0 |
+| 0B | Model O |
 | 0C | Serpent |
 | 0D | Prometheus |
 | 0E | Pandora |
