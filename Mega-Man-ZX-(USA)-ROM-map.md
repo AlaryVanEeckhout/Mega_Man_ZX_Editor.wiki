@@ -212,7 +212,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00F5BA90 | [Omega](https://megaman.fandom.com/wiki/Omega) projectiles? |
 | 00F5DD64 | Rocks |
 | 00F5E0B8 | [Omega](https://megaman.fandom.com/wiki/Omega)'s charge particles? |
-| 00F5E98C | Basic item set |
+| 00F5E58C | Basic item set |
 | 00F5FD60 | [Protectos](https://megaman.fandom.com/wiki/Protectos_the_Goreroid) missile |
 | 00F60F34 | [Protectos](https://megaman.fandom.com/wiki/Protectos_the_Goreroid) explosions/bombs |
 | 00F67D88 | [Hover Cannon](https://megaman.fandom.com/wiki/Hover_Cannon) + projectiles |
