@@ -313,7 +313,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 0112EA04 | Aile |
 | 01149B44 | Model X |
 | 0116BAA4 | table of some kind |
-| 0116C204 | Model Zx |
+| 0116BB24 | Model Zx |
 | 011A3624 | Model Hx |
 | 011C0A04 | Model Lx |
 | 011D3C04 | Model Hx |
