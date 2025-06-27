@@ -149,7 +149,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00E4DC00 | o01.bin | data for area O-1 |
 | 00E5F1D0 | background effects(?) and explosions/smoke |
 | 00E69400 | o02.bin | data for area O-2 |
-| 00F09004 | Start of obj_fnt.bin | Sprites&Background, mostly GBA 4bpp |
+| 00F09000 | Start of obj_fnt.bin | Sprites&Background, mostly GBA 4bpp |
 | 00F09818 | Common Sprites, generic explosion | GBA 8bpp |
 | 00F0C818 | Dash effect | GBA 8bpp |
 | 00F0DA18 | entering water effect? | GBA 8bpp |
