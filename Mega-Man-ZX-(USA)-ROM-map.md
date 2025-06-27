@@ -51,9 +51,10 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 006FBC00 | e08.bin | data for area E-8 |
 | | |
 | 00718248 | subscreen UI(JP) | GBA 4bpp |
+| 00721800 | elf_usa.bin | |
 | 00722A48 | subscreen UI | GBA 4bpp |
-| 00728688 | subscreen "M.E.G.A. SYSTEM" |
-| | |
+| 007251A8 | subscreen default | GBA 4bpp |
+| 00728688 | subscreen "M.E.G.A. SYSTEM" | GBA 4bpp |
 | 0072BC00 | f01.bin | data for area F-1 |
 | 00758A00 | f02.bin | data for area F-2 |
 | 00786000 | f03.bin | data for area F-3 |
