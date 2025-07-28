@@ -149,7 +149,8 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00E4DC00 | o01.bin | data for area O-1 |
 | 00E5F1D0 | background effects(?) and explosions/smoke |
 | 00E69400 | o02.bin | data for area O-2 |
-| 00F09000 | Start of obj_fnt.bin | Sprites&Background, mostly GBA 4bpp |
+| 00EAEC00 | obj_dat.bin | Object Attribute Memory, uses the gfx from obj_fnt |
+| 00F09000 | Start of obj_fnt.bin | Graphics for objects, mostly GBA 4bpp |
 | 00F09818 | Common Sprites, generic explosion | GBA 8bpp |
 | 00F0C818 | Dash effect | GBA 8bpp |
 | 00F0DA18 | entering water effect? | GBA 8bpp |
@@ -415,7 +416,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | | |
 | 01574404 | [Pandora](https://megaman.fandom.com/wiki/Pandora)(Boss) |
 | | |
-| 015B6004 | Model Fx(ladder+shootup) |
+| 015B6004 | Model Fx (minigame?) |
 | | |
 | 015C3404 | [Pandora](https://megaman.fandom.com/wiki/Pandora) projectiles |
 | 015C73C4 | End of obj_fnt.bin |
@@ -443,7 +444,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 02348000 | z01.bin | data for transerver "area"? |
 | 0235B000 | z02.bin | data for bossrush "area"? |
 | 0236C804 | cyber-elf graphics |
-| 02382400| Start of VX files, be.vx | Boss Explosion sfx |
+| 02382400 | Start of VX files, be.vx | Boss Explosion sfx |
 | 0238B800 | mission.vx | Start Mission/Mission Complete/Victory Lvl sfx |
 | 0238DC00 | mov00.vx | Vent discovers Model X |
 | 02518600 | mov01.vx | Aile discovers Model X |
