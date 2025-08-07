@@ -29,7 +29,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 002D8A00 | b04.bin | data for area B-4 |
 | 002FF000 | bbom.bin |
 | 00301450 | boss explosions |
-| 0032A000 | boot.bin |
+| 0032A000 | boot.bin | contains lz10 compressed splash screens in 4bpp |
 | 0032C600 | c01.bin | data for area C-1 |
 | 0035E800 | c02.bin | data for area C-2 |
 | 00395600 | c03.bin | data for area C-3 |
@@ -424,7 +424,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 0216269C | Pause menu  graphics |
 | | |
 | 0217C4BC | Vent pause menu mugshots |
-| 02195200 | t01.bin |
+| 02195200 | t01.bin | [Debug Room](https://tcrf.net/Mega_Man_ZX#Debug_Room) |
 | 02195C00 | Start of dialogue files |
 | 02230681 | End of dialogue files |
 | 02230800 | title.bin | GBA 8bpp |
