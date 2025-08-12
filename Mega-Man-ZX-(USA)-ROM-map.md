@@ -441,8 +441,8 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 02300400 | x02.bin | data for [area X-2](https://megaman.fandom.com/wiki/Grand_Nuage) |
 | 0231C990 | [Grand Nuage](https://megaman.fandom.com/wiki/Grand_Nuage) cockpit holographic computers |
 | 02321000 | x03.bin | data for [area X-3](https://megaman.fandom.com/wiki/Grand_Nuage) |
-| 02348000 | z01.bin | data for transerver "area"? |
-| 0235B000 | z02.bin | data for bossrush "area"? |
+| 02348000 | z01.bin | data for transerver "area" |
+| 0235B000 | z02.bin | data for bossrush "area" |
 | 0236C804 | cyber-elf graphics |
 | 02382400 | Start of VX files, be.vx | Boss Explosion sfx |
 | 0238B800 | mission.vx | Start Mission/Mission Complete/Victory Lvl sfx |
