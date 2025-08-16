@@ -424,6 +424,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 0216269C | Pause menu  graphics |
 | | |
 | 0217C4BC | Vent pause menu mugshots |
+| 02195000 | sys_panm.bin | palette animations for mavericks |
 | 02195200 | t01.bin | [Debug Room](https://tcrf.net/Mega_Man_ZX#Debug_Room) |
 | 02195C00 | Start of dialogue files |
 | 02230681 | End of dialogue files |
