@@ -38,6 +38,30 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00408000 | d03.bin | data for area D-3 |
 | 00420000 | d04.bin | data for [area D-4](https://megaman.fandom.com/wiki/Slither_Inc.%27s_head_office) |
 | 00447A00 | d05.bin | data for [area D-5](https://megaman.fandom.com/wiki/Slither_Inc.%27s_head_office) |
+| 0049F600 | dm01.bin | cutscene data for intro |
+| 004AF600 | dm02.bin | cutscene data (?) |
+| 004BC600 | dm03.bin | cutscene data (?) |
+| 004C9600 | dm04.bin | cutscene data (?) |
+| 004D6600 | dm05.bin | cutscene data (?) |
+| 004DC800 | dm06.bin | cutscene data (?) |
+| 004E3C00 | dm07.bin | cutscene data (?) |
+| 004EBA00 | dm08.bin | cutscene data (?) |
+| 004F7400 | dm09.bin | cutscene data (?) |
+| 00502600 | dm10.bin | cutscene data (?) |
+| 00510400 | dm11.bin | cutscene data (?) |
+| 0051AE00 | dm12.bin | cutscene data (?) |
+| 00522E00 | dm13.bin | cutscene data (?) |
+| 0052B000 | dm14.bin | cutscene data (?) |
+| 00530E00 | dm15.bin | cutscene data (?) |
+| 00538E00 | dm16.bin | cutscene data (?) |
+| 0053FE00 | dm17.bin | cutscene data (?) |
+| 00553800 | dm18.bin | cutscene data (?) |
+| 0055A800 | dm19.bin | cutscene data (?) |
+| 00568400 | dm20.bin | cutscene data (?) |
+| 00574000 | dm21.bin | cutscene data (?) |
+| 0057C800 | dm22.bin | cutscene data (?) |
+| 00584A00 | dm23.bin | cutscene data for credits |
+| 005A2E00 | dm23_usa.bin | cutscene data for credits |
 | 00584A84 | credits gfx | GBA 4bpp |
 | 005C9E00 | e01.bin | data for area E-1 |
 | 005EB000 | e02.bin | data for area E-2 |
