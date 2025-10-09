@@ -15,7 +15,7 @@
 # Info on file types
 - BIN: **Bin**ary file. Default file type. Used to store any kind of data(from code to graphics to dialogue text).
 - [SDAT](https://ndspy.readthedocs.io/en/latest/appendices/sdat-structure.html): **S**ound **Dat**a file. Can be opened with [VGMTrans](https://github.com/vgmtrans/vgmtrans) ([MKDS Course Modifier](https://www.romhacking.net/utilities/1285/) shows SSEQ instructions and can play individual SWAV files within SWAR files. CrystalTile2 can also open it, but has less features. More info [here](https://gota7.github.io/NitroStudio2/)).
-- [VX](https://wiki.multimedia.cx/index.php/Actimagine_Video_Codec): movie file. Has not been entirely decoded yet ([the actimagine package](https://github.com/CharlesVanEeckhout/actimagine) can now decode and re-encode the video (not audio) properly enough to be read by the game without any problems)
+- [VX](https://wiki.multimedia.cx/index.php/Actimagine_Video_Codec): movie file. Has not been entirely decoded yet ([the actimagine package](https://github.com/CharlesVanEeckhout/actimagine) can now decode and re-encode the video (not audio) properly enough to be read by the game without any problems. [here](https://codecs.multimedia.cx/2020/08/) is an interesting read on the format)
 ### Mega Man ZX Advent only
 - NBFC: **N**itro **B**asic **F**ile **C**haracter
 - NBFP: **N**itro **B**asic **F**ile **P**alette
