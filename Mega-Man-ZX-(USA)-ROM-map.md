@@ -310,7 +310,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 010770D0 | Model Fx bulletedit |
 | 0107AE04 | save data text |
 | | |
-| 0107E418 | Model Zx(tripleslash) |
+| 0107E418 | Model Zx([Energy Converter](https://megaman.fandom.com/wiki/Minigame#Energy_Converter)) |
 | | |
 | 01088F20 | Model Hx enemy radar gfx |
 | 01089514 | Biometel Model W |
