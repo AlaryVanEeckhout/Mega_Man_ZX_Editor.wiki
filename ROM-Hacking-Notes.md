@@ -25,16 +25,36 @@
 ## File Structures (WIP)
 Bin files have a header with data such as the amount of pointers (referred to here and in the editor as "Entry Count") and the pointers (4 bytes each: 3 bytes for relative address, 4th byte being an lz10 compression indicator with a value of 0x80 if compressed and 0x00 otherwise), followed by the End-Of-File pointer allowing us to determine file size.
 ### Level files
-At 00: Entry Count (mostly 7, but 3 for Debug Room)<br>
-At 04: pointer to level data (comprssed)<br>
-At 08: pointer to gfx table<br>
-At 0C: pointer to palette<br>
-At 10: pointer to ??? (background/sky related?)<br>
-At 14: pointer to animated palettes<br>
-At 18: pointer to level data for radar scope (the same for Model PX and LX)<br>
-At 1C: pointer to End-Of-File<br>
+At 0x00: Entry Count (mostly 7, but 3 for Debug Room)<br>
+At 0x04: pointer to level data (comprssed)<br>
+At 0x08: pointer to gfx table<br>
+At 0x0C: pointer to palette table<br>
+At 0x10: pointer to ??? (background/sky related?)<br>
+At 0x14: pointer to animated palettes<br>
+At 0x18: pointer to level data for radar scope (the same for Model PX and LX, comprssed)<br>
+At 0x1C: pointer to End-Of-File<br>
 #### Level data
+At 0x00: pointer to meta-tile definition<br>
+At 0x04: pointer to meta-tile collisions<br>
+At 0x08: pointer to screen definitions (how meta-tiles are placed in each unique screen of the stage; Each screen is 16x12 meta-tiles, each meta-tile is stored in one word)<br>
 #### Graphics Table
+Chunks of 16 bytes<br>
+At 0x00: relative pointer to start of graphic<br>
+At 0x04: data size, oam_tile_indexing,  oam_tile_offset<br>
+At 0x08: ???<br>
+At 0x0C: relative pointer to end of data<br>
+At 0x10: 00 00 08 00<br>
+#### Palette Table
+At 0x00: Entry Count<br>
+From 0x04 To 0x04 + EntryCount*4: pointer to palette header
+##### Palette Header
+Palettes are stored in BGR15 format<br>
+At 0x00: Palette count
+
+At 0x04: ID of palette (?)
+At 0x08: pointer to palette
+
+
 ## Note
 ### Level data
 The game contains files that are named after its areas (example: a01.bin for area A-1, l01.bin for area L-1, x02.bin for area X-2. t01.bin is the "Test" area, aka the [debug room](https://tcrf.net/Mega_Man_ZX#Debug_Room)).<br>
