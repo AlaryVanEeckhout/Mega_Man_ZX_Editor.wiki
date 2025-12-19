@@ -21,6 +21,20 @@
 - NBFP: **N**itro **B**asic **F**ile **P**alette
 - SRL: self-contained ROM. Contains ndsheader, arm9, arm7, bit-filled fnt, and banner.
 - [AHX](https://gbatemp.net/threads/the-various-audio-formats-of-the-ds.305167/#post-3834714): audiovisual effect file.
+
+## File Structures (WIP)
+Bin files have a header with data such as the amount of pointers (referred to here and in the editor as "Entry Count") and the pointers (4 bytes each: 3 bytes for relative address, 4th byte being an lz10 compression indicator with a value of 0x80 if compressed and 0x00 otherwise), followed by the End-Of-File pointer allowing us to determine file size.
+### Level files
+At 00: Entry Count (mostly 7, but 3 for Debug Room)<br>
+At 04: pointer to level data (comprssed)<br>
+At 08: pointer to gfx table<br>
+At 0C: pointer to palette<br>
+At 10: pointer to ??? (background/sky related?)<br>
+At 14: pointer to animated palettes<br>
+At 18: pointer to level data for radar scope (the same for Model PX and LX)<br>
+At 1C: pointer to End-Of-File<br>
+#### Level data
+#### Graphics Table
 ## Note
 ### Level data
 The game contains files that are named after its areas (example: a01.bin for area A-1, l01.bin for area L-1, x02.bin for area X-2. t01.bin is the "Test" area, aka the [debug room](https://tcrf.net/Mega_Man_ZX#Debug_Room)).<br>
