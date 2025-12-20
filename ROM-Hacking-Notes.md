@@ -25,7 +25,9 @@
 ## File Structures (WIP)
 Bin files have a header with data such as the amount of pointers (referred to here and in the editor as "Entry Count") and the pointers (4 bytes each: 3 bytes for relative address, 4th byte being an lz10 compression indicator with a value of 0x80 if compressed and 0x00 otherwise), followed by the End-Of-File pointer allowing us to determine file size.
 ### Dialogue file
-This kind of file is named with "m_" or "talk_" at the start,<br> then a letter depending on what kind of dialogue it is (ex = extra, gd = guardian, hn = hunter, m = mission, q= quest, sys = system, tw = town),<br> a two-digit number representing when the dialogue appears chronologically,<br> two letters indicating the language (en or jp),<br> and a number based on the version of the story (1 = Vent/Grey, 2 = Aile/Ashe)<br>
+_This kind of file is named with "m_" or "talk_" at the start,<br> then a letter depending on what kind of dialogue it is (ex = extra, gd = guardian, hn = hunter, m = mission, q= quest, sys = system, tw = town),<br>
+_a two-digit number representing when the dialogue appears chronologically,<br>
+_two letters indicating the language (en or jp),<br> and a number based on the version of the story (1 = Vent/Grey, 2 = Aile/Ashe)<br>
 At 0x00: File size<br>
 At 0x02: Header size<br>
 From 0x04 to 0x04 + 2*Header size: pointers to dialogue text<br>
@@ -60,7 +62,7 @@ At 0x10: 00 00 08 00<br>
 At 0x00: Entry Count<br>
 From 0x04 To 0x04 + 4*EntryCount: pointer to palette header
 ##### Palette Header
-The data at 0x04 and 0x08 is used to represent each palette (Palettes are stored in BGR15 format)<br>
+_The data at 0x04 and 0x08 is used to represent each palette (Palettes are stored in BGR15 format)<br>
 At 0x00: Palette count<br>
 At 0x04: ID of palette (?)<br>
 At 0x08: pointer to palette<br>
@@ -71,9 +73,9 @@ At 0x04: pointer to animation table<br>
 From 0x08 to 0x08 + 4*(Entry Count - 1): pointer to palette (by chunks of 2 BGR15 colors)<br>
 At 0x04 + 4*EntryCount: File size<br>
 #### Animation table
-Animations are just groups of two bytes (Frame ID, Frame Duration).<br>
-However, there are special values (duration 0xFE = Frame ID becomes looping point index for animation; duration 0xFF = end animation; duration 0 = delay of 0xFF frames).<br>
-At the first frame of an animation, the special values have no effect, and instead duration values will act as expected.<br>
+_Animations are just groups of two bytes (Frame ID, Frame Duration).<br>_
+_However, there are special values (duration 0xFE = Frame ID becomes looping point index for animation; duration 0xFF = end animation; duration 0 = delay of 0xFF frames).<br>_
+_At the first frame of an animation, the special values have no effect, and instead duration values will act as expected.<br>_
 At 0x00: Header size<br>
 From 0x00 to 4*Header size: pointers to animations<br>
 #### Palette
@@ -84,7 +86,7 @@ At 0x02: Color slot 1<br>
 ## Note
 ### Level data
 The game contains files that are named after its areas (example: a01.bin for area A-1, l01.bin for area L-1, x02.bin for area X-2. t01.bin is the "Test" area, aka the [debug room](https://tcrf.net/Mega_Man_ZX#Debug_Room)).<br>
-Those files contain data that is directly related to the corresponding (sub) area (l01.bin contains data for rooms in L-1 and x02.bin contains data for rooms in X-2). Those files contain level data (tile set, collision set, screen tiles) that has been compressed with LZ77 type 10 (aka LZ10), 8bpp graphics (uncompressed if used for graphics animation), color palettes. As for the room layouts and sprite placement, it is unclear where that data resides.
+Those files contain data that is directly related to the corresponding (sub) area (l01.bin contains data for rooms in L-1 and x02.bin contains data for rooms in X-2). Those files contain level data (tile set, collision set, screen tiles) that has been compressed with LZ77 type 10 (aka LZ10), 8bpp graphics (uncompressed if used for graphics animation), color palettes. The room layouts are stored in ARM9 overlays. As sprite placement, it is unclear where that data resides.
 ### ZXA Sprites
 In this game, not all tiles are 8 per 8 pixels. In fact, it looks like all graphics (for sprites, at least) have a tile width that corresponds to the width of the graphic itself. For instance, Vent/Aile Model ZX have a tile width of 0x20 for their body while the hair and some helmet parts right after that instead have a width of 0x10 and the hand tile right before is 0x8 pixels wide. Having a tile width that isn't 8 is not very practical for loading graphics to VRAM. However, it is possible that the OAM is capable of setting the tile width that should be used for the graphics of each object. It may also be worth noting that sprites (as well as level screens on the foreground?) in this game appear to be rendered by the 3d engine, strangely enough.
 # Other
