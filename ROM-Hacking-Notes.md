@@ -24,6 +24,18 @@
 
 ## File Structures (WIP)
 Bin files have a header with data such as the amount of pointers (referred to here and in the editor as "Entry Count") and the pointers (4 bytes each: 3 bytes for relative address, 4th byte being an lz10 compression indicator with a value of 0x80 if compressed and 0x00 otherwise), followed by the End-Of-File pointer allowing us to determine file size.
+### Dialogue file
+This kind of file is named with "m_" or "talk_" at the start,<br> then a letter depending on what kind of dialogue it is (ex = extra, gd = guardian, hn = hunter, m = mission, q= quest, sys = system, tw = town),<br> a two-digit number representing when the dialogue appears chronologically,<br> two letters indicating the language (en or jp),<br> and a number based on the version of the story (1 = Vent/Grey, 2 = Aile/Ashe)<br>
+At 0x00: File size<br>
+At 0x02: Header size<br>
+From 0x04 to 0x04 + 2*Header size: pointers to dialogue text<br>
+### Font files
+At 0x00: Char width (must be an even number)<br>
+At 0x02: Char height<br>
+At 0x04: Indexing space (the amount of space each char takes up in file)<br>
+At 0x08: Char count (Info never directly used; =file size/indexing space)<br>
+At 0x0C: File size<br>
+At 0x10: Unused string (probably the path of the source bitmap file before it was converted to bin)<br>
 ### Level files
 At 0x00: Entry Count (mostly 7, but 3 for Debug Room)<br>
 At 0x04: pointer to level data (comprssed)<br>
@@ -46,14 +58,26 @@ At 0x0C: relative pointer to end of data<br>
 At 0x10: 00 00 08 00<br>
 #### Palette Table
 At 0x00: Entry Count<br>
-From 0x04 To 0x04 + EntryCount*4: pointer to palette header
+From 0x04 To 0x04 + 4*EntryCount: pointer to palette header
 ##### Palette Header
-Palettes are stored in BGR15 format<br>
-At 0x00: Palette count
-
-At 0x04: ID of palette (?)
-At 0x08: pointer to palette
-
+The data at 0x04 and 0x08 is used to represent each palette (Palettes are stored in BGR15 format)<br>
+At 0x00: Palette count<br>
+At 0x04: ID of palette (?)<br>
+At 0x08: pointer to palette<br>
+### OAM file
+### Palette Animation file
+At 0x00: Entry Count<br>
+At 0x04: pointer to animation table<br>
+From 0x08 to 0x08 + 4*(Entry Count - 1): pointer to palette (by chunks of 2 BGR15 colors)<br>
+At 0x04 + 4*EntryCount: File size<br>
+#### Animation table
+Animations are just groups of two bytes (Frame ID, Frame Duration). However, there are special values (duration 0xFE = Frame ID becomes looping point index for animation; duration 0xFF = end animation; duration 0 = delay of 0xFF frames). At the first frame of an animation, the special values have no effect, and instead duration values will act as expected.
+At 0x00: Header size
+From 0x00 to 4*Header size: pointers to animations
+#### Palette
+At 0x00: Frame Count
+At 0x01: Color slot 0 (index of color in 4bpp palette that will be replaced during animation)
+At 0x02: Color slot 1
 
 ## Note
 ### Level data
