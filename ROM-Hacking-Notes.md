@@ -67,6 +67,30 @@ At 0x00: Palette count<br>
 At 0x04: ID of palette (?)<br>
 At 0x08: pointer to palette<br>
 ### OAM file
+At 0x00: Entry Count<br>
+From 0x04 to 0x04 + 4*Entry Count: pointers to OAM sections<br>
+At 0x04 + 4*Entry Count: File size<br>
+#### OAM Section
+At 0x00: pointer to OAM Table<br>
+At 0x04: pointer to Animation Table<br>
+At 0x08: pointer to Palette Table<br>
+At 0x0C: pointer to ???<br>
+##### OAM Table
+At 0x00: 04 00 00 00 (constant 4-byte value)<br>
+At 0x04: pointer to OAM (2 bytes)<br>
+At 0x06: Object count<br>
+At 0x07: Graphic Section ID<br>
+###### OAM
+_Shapes are Square (1x1, 2x2, 4x4, 8x8), Wide (2x1, 4x1, 4x2, 8x4) and Tall (1x2, 1x4, 2x4, 4x8).<br>
+The exact dimensions are selected using sizeIndex.<br>_
+At 0x00-0x01: Tile ID (0x000 to 0x3FF)<br>
+At 0x01: Tile attributes (0x04 = horizontal flip, 0x08 = vertical flip, & 0x30 = sizeIndex, & 0xC0 = shape)<br>
+At 0x02: X position<br>
+At 0x03: Y position<br>
+##### Animation Table
+
+##### Palette Table
+
 ### Palette Animation file
 At 0x00: Entry Count<br>
 At 0x04: pointer to animation table<br>
@@ -86,7 +110,7 @@ At 0x02: Color slot 1<br>
 ## Note
 ### Level data
 The game contains files that are named after its areas (example: a01.bin for area A-1, l01.bin for area L-1, x02.bin for area X-2. t01.bin is the "Test" area, aka the [debug room](https://tcrf.net/Mega_Man_ZX#Debug_Room)).<br>
-Those files contain data that is directly related to the corresponding (sub) area (l01.bin contains data for rooms in L-1 and x02.bin contains data for rooms in X-2). Those files contain level data (tile set, collision set, screen tiles) that has been compressed with LZ77 type 10 (aka LZ10), 8bpp graphics (uncompressed if used for graphics animation), color palettes. The room layouts are stored in ARM9 overlays. As sprite placement, it is unclear where that data resides.
+Those files contain data that is directly related to the corresponding (sub) area (l01.bin contains data for rooms in L-1 and x02.bin contains data for rooms in X-2). Those files contain level data (tile set, collision set, screen tiles) that has been compressed with LZ77 type 10 (aka LZ10), 8bpp graphics (uncompressed if used for graphics animation), color palettes. The room layouts are stored in ARM9 overlays. As for sprite placement, it is unclear where that data resides.
 ### ZXA Sprites
 In this game, not all tiles are 8 per 8 pixels. In fact, it looks like all graphics (for sprites, at least) have a tile width that corresponds to the width of the graphic itself. For instance, Vent/Aile Model ZX have a tile width of 0x20 for their body while the hair and some helmet parts right after that instead have a width of 0x10 and the hand tile right before is 0x8 pixels wide. Having a tile width that isn't 8 is not very practical for loading graphics to VRAM. However, it is possible that the OAM is capable of setting the tile width that should be used for the graphics of each object. It may also be worth noting that sprites (as well as level screens on the foreground?) in this game appear to be rendered by the 3d engine, strangely enough.
 # Other
