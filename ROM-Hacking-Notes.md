@@ -25,9 +25,9 @@
 ## File Structures (WIP)
 Bin files have a header with data such as the amount of pointers (referred to here and in the editor as "Entry Count") and the pointers (4 bytes each: 3 bytes for relative address, 4th byte being an lz10 compression indicator with a value of 0x80 if compressed and 0x00 otherwise), followed by the End-Of-File pointer allowing us to determine file size.
 ### Dialogue file
-_This kind of file is named with "m_" or "talk_" at the start,<br> then a letter depending on what kind of dialogue it is (ex = extra, gd = guardian, hn = hunter, m = mission, q= quest, sys = system, tw = town),<br>
-_a two-digit number representing when the dialogue appears chronologically,<br>
-_two letters indicating the language (en or jp),<br> and a number based on the version of the story (1 = Vent/Grey, 2 = Aile/Ashe)<br>
+_This kind of file is named with "m\_" or "talk\_" at the start,<br> then a letter depending on what kind of dialogue it is (ex = extra, gd = guardian, hn = hunter, m = mission, q= quest, sys = system, tw = town),<br>
+a two-digit number representing when the dialogue appears chronologically,<br>
+two letters indicating the language (en or jp),<br> and a number based on the version of the story (1 = Vent/Grey, 2 = Aile/Ashe)<br>_
 At 0x00: File size<br>
 At 0x02: Header size<br>
 From 0x04 to 0x04 + 2*Header size: pointers to dialogue text<br>
@@ -52,7 +52,7 @@ At 0x00: pointer to meta-tile definition<br>
 At 0x04: pointer to meta-tile collisions<br>
 At 0x08: pointer to screen definitions (how meta-tiles are placed in each unique screen of the stage; Each screen is 16x12 meta-tiles, each meta-tile is stored in one word)<br>
 #### Graphics Table
-Chunks of 16 bytes<br>
+_Chunks of 16 bytes<br>_
 At 0x00: relative pointer to start of graphic<br>
 At 0x04: data size, oam_tile_indexing,  oam_tile_offset<br>
 At 0x08: ???<br>
@@ -62,7 +62,7 @@ At 0x10: 00 00 08 00<br>
 At 0x00: Entry Count<br>
 From 0x04 To 0x04 + 4*EntryCount: pointer to palette header
 ##### Palette Header
-_The data at 0x04 and 0x08 is used to represent each palette (Palettes are stored in BGR15 format)<br>
+_The data at 0x04 and 0x08 is used to represent each palette (Palettes are stored in BGR15 format)<br>_
 At 0x00: Palette count<br>
 At 0x04: ID of palette (?)<br>
 At 0x08: pointer to palette<br>
@@ -73,9 +73,9 @@ At 0x04: pointer to animation table<br>
 From 0x08 to 0x08 + 4*(Entry Count - 1): pointer to palette (by chunks of 2 BGR15 colors)<br>
 At 0x04 + 4*EntryCount: File size<br>
 #### Animation table
-_Animations are just groups of two bytes (Frame ID, Frame Duration).<br>_
-_However, there are special values (duration 0xFE = Frame ID becomes looping point index for animation; duration 0xFF = end animation; duration 0 = delay of 0xFF frames).<br>_
-_At the first frame of an animation, the special values have no effect, and instead duration values will act as expected.<br>_
+_Animations are just groups of two bytes (Frame ID, Frame Duration).<br>
+However, there are special values (duration 0xFE = Frame ID becomes looping point index for animation; duration 0xFF = end animation; duration 0 = delay of 0xFF frames).<br>
+At the first frame of an animation, the special values have no effect, and instead duration values will act as expected.<br>_
 At 0x00: Header size<br>
 From 0x00 to 4*Header size: pointers to animations<br>
 #### Palette
