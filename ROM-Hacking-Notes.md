@@ -71,13 +71,15 @@ At 0x04: pointer to animation table<br>
 From 0x08 to 0x08 + 4*(Entry Count - 1): pointer to palette (by chunks of 2 BGR15 colors)<br>
 At 0x04 + 4*EntryCount: File size<br>
 #### Animation table
-Animations are just groups of two bytes (Frame ID, Frame Duration). However, there are special values (duration 0xFE = Frame ID becomes looping point index for animation; duration 0xFF = end animation; duration 0 = delay of 0xFF frames). At the first frame of an animation, the special values have no effect, and instead duration values will act as expected.
-At 0x00: Header size
-From 0x00 to 4*Header size: pointers to animations
+Animations are just groups of two bytes (Frame ID, Frame Duration).<br>
+However, there are special values (duration 0xFE = Frame ID becomes looping point index for animation; duration 0xFF = end animation; duration 0 = delay of 0xFF frames).<br>
+At the first frame of an animation, the special values have no effect, and instead duration values will act as expected.<br>
+At 0x00: Header size<br>
+From 0x00 to 4*Header size: pointers to animations<br>
 #### Palette
-At 0x00: Frame Count
-At 0x01: Color slot 0 (index of color in 4bpp palette that will be replaced during animation)
-At 0x02: Color slot 1
+At 0x00: Frame Count<br>
+At 0x01: Color slot 0 (index of color in 4bpp palette that will be replaced during animation)<br>
+At 0x02: Color slot 1<br>
 
 ## Note
 ### Level data
