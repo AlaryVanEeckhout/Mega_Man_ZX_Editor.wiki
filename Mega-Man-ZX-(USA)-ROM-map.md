@@ -19,76 +19,76 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00176800 | fnt.bin |
 | 00177A00 | fat.bin |
 | 00178A00 | banner.bin | offset 0x20, GBA 4bpp, 32x32 pixels, image pattern=ObjH-1234 |
-| 00179400 | a01.bin | data for area A-1 |
-| 001BAA00 | a02.bin | data for area A-2 |
-| 001F9A00 | a03.bin | data for area A-3 |
-| 00218800 | a04.bin | data for area A-4 |
-| 0022BC00 | b01.bin | data for area B-1 |
-| 00268800 | b02.bin | data for area B-2 |
-| 0029FA00 | b03.bin | data for area B-3 |
-| 002D8A00 | b04.bin | data for area B-4 |
+| 00179400 | a01.bin | tileset and screenset for area A-1 |
+| 001BAA00 | a02.bin | tileset and screenset for area A-2 |
+| 001F9A00 | a03.bin | tileset and screenset for area A-3 |
+| 00218800 | a04.bin | tileset and screenset for area A-4 |
+| 0022BC00 | b01.bin | tileset and screenset for area B-1 |
+| 00268800 | b02.bin | tileset and screenset for area B-2 |
+| 0029FA00 | b03.bin | tileset and screenset for area B-3 |
+| 002D8A00 | b04.bin | tileset and screenset for area B-4 |
 | 002FF000 | bbom.bin |
 | 00301450 | └─ boss explosions |
 | 0032A000 | boot.bin | contains lz10 compressed splash screens in 4bpp |
-| 0032C600 | c01.bin | data for area C-1 |
-| 0035E800 | c02.bin | data for area C-2 |
-| 00395600 | c03.bin | data for area C-3 |
-| 003BEE00 | d01.bin | data for area D-1 |
-| 003D9000 | d02.bin | data for area D-2 |
-| 00408000 | d03.bin | data for area D-3 |
+| 0032C600 | c01.bin | tileset and screenset for area C-1 |
+| 0035E800 | c02.bin | tileset and screenset for area C-2 |
+| 00395600 | c03.bin | tileset and screenset for area C-3 |
+| 003BEE00 | d01.bin | tileset and screenset for area D-1 |
+| 003D9000 | d02.bin | tileset and screenset for area D-2 |
+| 00408000 | d03.bin | tileset and screenset for area D-3 |
 | 00420000 | d04.bin | data for [area D-4](https://megaman.fandom.com/wiki/Slither_Inc.%27s_head_office) |
 | 00447A00 | d05.bin | data for [area D-5](https://megaman.fandom.com/wiki/Slither_Inc.%27s_head_office) |
-| 0049F600 | dm01.bin | cutscene data for intro |
-| 004AF600 | dm02.bin | cutscene data (?) |
-| 004BC600 | dm03.bin | cutscene data (?) |
-| 004C9600 | dm04.bin | cutscene data (?) |
-| 004D6600 | dm05.bin | cutscene data (?) |
-| 004DC800 | dm06.bin | cutscene data (?) |
-| 004E3C00 | dm07.bin | cutscene data (?) |
-| 004EBA00 | dm08.bin | cutscene data (?) |
-| 004F7400 | dm09.bin | cutscene data (?) |
-| 00502600 | dm10.bin | cutscene data (?) |
-| 00510400 | dm11.bin | cutscene data (?) |
-| 0051AE00 | dm12.bin | cutscene data (?) |
-| 00522E00 | dm13.bin | cutscene data (?) |
-| 0052B000 | dm14.bin | cutscene data (?) |
-| 00530E00 | dm15.bin | cutscene data (?) |
-| 00538E00 | dm16.bin | cutscene data (?) |
-| 0053FE00 | dm17.bin | cutscene data (?) |
-| 00553800 | dm18.bin | cutscene data (?) |
-| 0055A800 | dm19.bin | cutscene data (?) |
-| 00568400 | dm20.bin | cutscene data (?) |
-| 00574000 | dm21.bin | cutscene data (?) |
-| 0057C800 | dm22.bin | cutscene data (?) |
-| 00584A00 | dm23.bin | cutscene data for credits |
-| 005A2E00 | dm23_usa.bin | cutscene data for credits |
+| 0049F600 | dm01.bin | cutscene images for intro |
+| 004AF600 | dm02.bin | cutscene images for ??? |
+| 004BC600 | dm03.bin | cutscene images for ??? |
+| 004C9600 | dm04.bin | cutscene images for ??? |
+| 004D6600 | dm05.bin | cutscene images for ??? |
+| 004DC800 | dm06.bin | cutscene images for ??? |
+| 004E3C00 | dm07.bin | cutscene images for ??? |
+| 004EBA00 | dm08.bin | cutscene images for ??? |
+| 004F7400 | dm09.bin | cutscene images for ??? |
+| 00502600 | dm10.bin | cutscene images for ??? |
+| 00510400 | dm11.bin | cutscene images for ??? |
+| 0051AE00 | dm12.bin | cutscene images for ??? |
+| 00522E00 | dm13.bin | cutscene images for ??? |
+| 0052B000 | dm14.bin | cutscene images for ??? |
+| 00530E00 | dm15.bin | cutscene images for ??? |
+| 00538E00 | dm16.bin | cutscene images for ??? |
+| 0053FE00 | dm17.bin | cutscene images for ??? |
+| 00553800 | dm18.bin | cutscene images for ??? |
+| 0055A800 | dm19.bin | cutscene images for ??? |
+| 00568400 | dm20.bin | cutscene images for ??? |
+| 00574000 | dm21.bin | cutscene images for ??? |
+| 0057C800 | dm22.bin | cutscene images for ??? |
+| 00584A00 | dm23.bin | cutscene images for credits |
+| 005A2E00 | dm23_usa.bin | cutscene images for credits |
 | 00584A84 | └─ credits gfx | GBA 4bpp |
-| 005C9E00 | e01.bin | data for area E-1 |
-| 005EB000 | e02.bin | data for area E-2 |
-| 00600A00 | e03.bin | data for area E-3 |
+| 005C9E00 | e01.bin | tileset and screenset for area E-1 |
+| 005EB000 | e02.bin | tileset and screenset for area E-2 |
+| 00600A00 | e03.bin | tileset and screenset for area E-3 |
 | 00618398 | └─ Area E tileset | GBA 8bpp |
 | | |
-| 00638A00 | e04.bin | data for area E-4 |
-| 00661600 | e05.bin | data for area E-5 |
-| 006A6800 | e06.bin | data for area E-6 |
-| 006BB000 | e07.bin | data for area E-7 |
-| 006FBC00 | e08.bin | data for area E-8 |
+| 00638A00 | e04.bin | tileset and screenset for area E-4 |
+| 00661600 | e05.bin | tileset and screenset for area E-5 |
+| 006A6800 | e06.bin | tileset and screenset for area E-6 |
+| 006BB000 | e07.bin | tileset and screenset for area E-7 |
+| 006FBC00 | e08.bin | tileset and screenset for area E-8 |
 | | |
 | 00718248 | └─ subscreen UI(JP) | GBA 4bpp |
 | 00721800 | elf_usa.bin | |
 | 00722A48 | ├─ subscreen UI | GBA 4bpp |
 | 007251A8 | ├─ subscreen default | GBA 4bpp |
 | 00728688 | └─ subscreen "M.E.G.A. SYSTEM" | GBA 4bpp |
-| 0072BC00 | f01.bin | data for area F-1 |
-| 00758A00 | f02.bin | data for area F-2 |
-| 00786000 | f03.bin | data for area F-3 |
-| 007BDC00 | f04.bin | data for area F-4 |
-| 007E0C00 | f05.bin | data for area F-5 |
+| 0072BC00 | f01.bin | tileset and screenset for area F-1 |
+| 00758A00 | f02.bin | tileset and screenset for area F-2 |
+| 00786000 | f03.bin | tileset and screenset for area F-3 |
+| 007BDC00 | f04.bin | tileset and screenset for area F-4 |
+| 007E0C00 | f05.bin | tileset and screenset for area F-5 |
 | | |
 | 007F9E00 | face.bin | Mugshots, GBA 8bpp, 6x7 images |
 | 007FA9E0 | └─ Dialogue mugshots | GBA 8bpp |
 | 00863E00 ~ 864D48 | Start of font_pal.bin | English Font, NDS 1bpp, 8x16 pixels per tile |
-| 00864E00 | g01.bin | data for area G-1, contains GBA 8bpp Graphics |
+| 00864E00 | g01.bin | tileset and screenset for area G-1, contains GBA 8bpp Graphics |
 | 0086E720 | ├─ Area G tileset |
 | 00889458 | ├─ Area G tileset2 |
 | 0088BBD8 | ├─ Flames bg animation frame0 |
@@ -96,15 +96,15 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00893C58 | ├─ Flames bg animation frame2 |
 | 00897C98 | ├─ Flames bg animation frame3 |
 | 0089BCD8 | └─ Flames bg animation frame4 |
-| 008A3000 | g02.bin | data for area G-2 |
-| 008C2400 | g03.bin | data for area G-3, contains GBA 8bpp Graphics |
+| 008A3000 | g02.bin | tileset and screenset for area G-2 |
+| 008C2400 | g03.bin | tileset and screenset for area G-3, contains GBA 8bpp Graphics |
 | 008D4F20 | ├─ Flames bg animation frame0 |
 | 008D8F60 | ├─ Flames bg animation frame1 |
 | 008DCFA0 | ├─ Flames bg animation frame2 |
 | 008E0FE0 | ├─ Flames bg animation frame3 |
 | 008E5020 | └─ Flames bg animation frame4 |
-| 008EB400 | g04.bin | data for area G-4 |
-| 008F7E00 | g05.bin | data for area G-5 |
+| 008EB400 | g04.bin | tileset and screenset for area G-4 |
+| 008F7E00 | g05.bin | tileset and screenset for area G-5 |
 | 00936C00 | g_back_usa.bin | Save menu, GBA 8bpp |
 | 0094CA00 | g_over_usa.bin | Game over, GBA 8bpp |
 | 0094CA84 | ├─ "Retry Mission"(unselected) |
@@ -122,45 +122,45 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00952DC4 | ├─ "Retry Quest" (unselected) |
 | 00953644 | ├─ Game over background |
 | 0095E62C | └─ pre-boss "WARNING" text | GBA 4bpp |
-| 00960A00 | h01.bin | data for area H-1 |
-| 00981A00 | h02.bin | data for area H-2 |
+| 00960A00 | h01.bin | tileset and screenset for area H-1 |
+| 00981A00 | h02.bin | tileset and screenset for area H-2 |
 | 0098FFA0 | └─ Security door animals | GBA 8bpp |
-| 00992E00 | h03.bin | data for area H-3 |
-| 009AF800 | h04.bin | data for area H-4 |
-| 009C8000 | i01.bin | data for area I-1 |
-| 00A19400 | i02.bin | data for area I-2 |
-| 00A52000 | i03.bin | data for area I-3 |
-| 00A8D400 | i04.bin | data for area I-4 |
-| 00AB6600 | i05.bin | data for area I-5 |
-| 00AFB600 | j01.bin | data for area J-1 |
-| 00B14A00 | j02.bin | data for area J-2 |
-| 00B55400 | j03.bin | data for area J-3 |
+| 00992E00 | h03.bin | tileset and screenset for area H-3 |
+| 009AF800 | h04.bin | tileset and screenset for area H-4 |
+| 009C8000 | i01.bin | tileset and screenset for area I-1 |
+| 00A19400 | i02.bin | tileset and screenset for area I-2 |
+| 00A52000 | i03.bin | tileset and screenset for area I-3 |
+| 00A8D400 | i04.bin | tileset and screenset for area I-4 |
+| 00AB6600 | i05.bin | tileset and screenset for area I-5 |
+| 00AFB600 | j01.bin | tileset and screenset for area J-1 |
+| 00B14A00 | j02.bin | tileset and screenset for area J-2 |
+| 00B55400 | j03.bin | tileset and screenset for area J-3 |
 | | |
-| 00B8E000 | j04.bin | data for area J-4, contains GBA 8bpp Graphics |
+| 00B8E000 | j04.bin | tileset and screenset for area J-4, contains GBA 8bpp Graphics |
 | 00BA2230 | └─ Meteor with tentacles??? |
-| 00BB8A00 | j05.bin | data for area J-5 |
-| 00BD7000 | k01.bin | data for area K-1 |
-| 00C13600 | k02.bin | data for area K-2, contains GBA 8bpp Graphics |
+| 00BB8A00 | j05.bin | tileset and screenset for area J-5 |
+| 00BD7000 | k01.bin | tileset and screenset for area K-1 |
+| 00C13600 | k02.bin | tileset and screenset for area K-2, contains GBA 8bpp Graphics |
 | 00C18BB4 | └─ Lava? |
-| 00C1DC00 | k03.bin | data for area K-3, contains GBA 8bpp Graphics|
+| 00C1DC00 | k03.bin | tileset and screenset for area K-3, contains GBA 8bpp Graphics|
 | 00C39978 | ├─ Lava animations part2? |
 | 00C3EB78 | └─ Lava with walls? + containers |
 | | |
-| 00C43600 | k04.bin | data for area K-4 |
-| 00C85800 | k05.bin | data for area K-5 |
+| 00C43600 | k04.bin | tileset and screenset for area K-4 |
+| 00C85800 | k05.bin | tileset and screenset for area K-5 |
 | | |
-| 00C9F600 | l01.bin | data for area L-1, contains GBA 8bpp Graphics |
+| 00C9F600 | l01.bin | tileset and screenset for area L-1, contains GBA 8bpp Graphics |
 | 00CC00EC | └─ Slither Inc. Sphenalauncher spawner |
-| 00CEFC00 | l02.bin | data for area L-2 |
-| 00D1D800 | l03.bin | data for area L-3 |
-| 00D39600 | l04.bin | data for area L-4 |
+| 00CEFC00 | l02.bin | tileset and screenset for area L-2 |
+| 00D1D800 | l03.bin | tileset and screenset for area L-3 |
+| 00D39600 | l04.bin | tileset and screenset for area L-4 |
 | 00D6B400 | Start of lmlevel.bin |
 | 00D6B424 | └─ "Lv 1 2 3 4 VICTORY!" | GBA 8bpp, tile width 4 |
 | 00D6F000 | Start of lmlevel_usa.bin |
 | 00D6F024 | └─ "Lv 1 2 3 4 VICTORY!" | GBA 8bpp, tile width 4 |
-| 00D72C00 | m01.bin | data for area M-1 |
-| 00DA8800 | m02.bin | data for area M-2 |
-| 00DD4600 | m03.bin | data for area M-3 |
+| 00D72C00 | m01.bin | tileset and screenset for area M-1 |
+| 00DA8800 | m02.bin | tileset and screenset for area M-2 |
+| 00DD4600 | m03.bin | tileset and screenset for area M-3 |
 | 00E03600 | Start of miss.bin |
 | 00E03630 | └─ Area/Mission select menu | GBA 8bpp |
 | 00E08800 | Start of miss_usa.bin |
@@ -169,10 +169,10 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00E0DA18 | ├─ z_ring00_01_bmerge6 | possibly the ring with "X" on it in title screen |
 | 00E114B8 | ├─ z_ring00_01_bmerge7 | possibly the ring with "Z" on it in title screen |
 | 00E15334 | └─ z_ring00_01_yajirusi00 | arrows in the title screen cutscene(yajirusi means arrow) |
-| 00E16200 | n01.bin | data for area N-1 |
-| 00E4DC00 | o01.bin | data for area O-1 |
+| 00E16200 | n01.bin | tileset and screenset for area N-1 |
+| 00E4DC00 | o01.bin | tileset and screenset for area O-1 |
 | 00E5F1D0 | └─ background effects(?) and explosions/smoke |
-| 00E69400 | o02.bin | data for area O-2 |
+| 00E69400 | o02.bin | tileset and screenset for area O-2 |
 | 00EAEC00 | obj_dat.bin | Object Attribute Memory, uses the gfx from obj_fnt |
 | 00F09000 | Start of obj_fnt.bin | Graphics for objects, mostly GBA 4bpp |
 | 00F09818 | ├─ Common Sprites, generic explosion | GBA 8bpp |
