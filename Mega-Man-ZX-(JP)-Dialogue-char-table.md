@@ -1,23 +1,23 @@
 WIP
 Note: I have no idea if the japanese symbols I put here are accurate
-| Value | Description | Additional Notes |
+| Value | Description | Additio
 | - | - | - |
 | 0x00 |   |  |
-| 0x02 | 0 |  |
-| 0x01 | 1 |  |
-| 0x03 | 2 |  |
-| 0x04 | 3 |  |
-| 0x05 | 4 |  |
-| 0x06 | 5 |  |
-| 0x07 | 6 |  |
-| 0x08 | 7 |  |
-| 0x09 | 8 |  |
-| 0x0A | 9 |  |
-| 0x0B | A |  |
-| 0x0C | B |  |
-| 0x0D | C |  |
-| 0x0E | D |  |
-| 0x0F | E |  |
+| 0x02 | 0 |  | 
+| 0x01 | 1 |  | 
+| 0x03 | 2 |  | 
+| 0x04 | 3 |  | 
+| 0x05 | 4 |  | 
+| 0x06 | 5 |  | 
+| 0x07 | 6 |  | 
+| 0x08 | 7 |  | 
+| 0x09 | 8 |  | 
+| 0x0A | 9 |  | 
+| 0x0B | A |  | 
+| 0x0C | B |  | 
+| 0x0D | C |  | 
+| 0x0E | D |  | 
+| 0x0F | E |  | 
 | 0x10 | F |  |
 | 0x11 | G |  |
 | 0x12 | H |  |
@@ -64,8 +64,8 @@ Note: I have no idea if the japanese symbols I put here are accurate
 | 0x3B | w |  |
 | 0x3C | x |  |
 | 0x3D | y |  |
-| 0x3E | z |  |
-| 0x3F | (symbol not found)  | Hiragana |
+| 0x3E | z |  | 
+| 0x3F | (symbol not found)  | 
 | 0x40 | ぁ | Hiragana |
 | 0x41 | あ | Hiragana |
 | 0x42 | ぃ | Hiragana |
@@ -147,3 +147,99 @@ Note: I have no idea if the japanese symbols I put here are accurate
 | 0x8E | わ | Hiragana |
 | 0x8F | を | Hiragana |
 | 0x90 | ん | Hiragana |
+| 0x91 | ァ | Katakana |
+| 0x92 | ア | Katakana |
+| 0x93 | ィ | Katakana |
+| 0x94 | イ | Katakana |
+| 0x95 | ゥ | Katakana |
+| 0x96 | ウ | Katakana |
+| 0x97 | ェ | Katakana |
+| 0x98 | エ | Katakana |
+| 0x99 | ォ | Katakana |
+| 0x9A | オ | Katakana |
+| 0x9B | カ | Katakana |
+| 0x9C | ガ | Katakana |
+| 0x9D | キ | Katakana |
+| 0x9E | ギ | Katakana |
+| 0x9F | ク | Katakana |
+| 0xA0 | グ | Katakana |
+| 0xA1 | ケ | Katakana |
+| 0xA2 | ゲ | Katakana |
+| 0xA3 | コ | Katakana |
+| 0xA4 | ゴ | Katakana |
+| 0xA5 | サ | Katakana |
+| 0xA6 | ザ | Katakana |
+| 0xA7 | シ | Katakana |
+| 0xA8 | ジ | Katakana |
+| 0xA9 | ス | Katakana |
+| 0xAA | ズ | Katakana |
+| 0xAB | セ | Katakana |
+| 0xAC | ゼ | Katakana |
+| 0xAD | ソ | Katakana |
+| 0xAE | ゾ | Katakana |
+| 0xAF | タ | Katakana |
+| 0xB0 | ダ | Katakana |
+| 0xB1 | チ | Katakana |
+| 0xB2 | ヂ | Katakana |
+| 0xB3 | ッ | Katakana |
+| 0xB4 | ツ | Katakana |
+| 0xB5 | ヅ | Katakana |
+| 0xB6 | テ | Katakana |
+| 0xB7 | デ | Katakana |
+| 0xB8 | ト | Katakana |
+| 0xB9 | ド | Katakana |
+| 0xBA | ナ | Katakana |
+| 0xBB | ニ | Katakana |
+| 0xBC | ヌ | Katakana |
+| 0xBD | ネ | Katakana |
+| 0xBE | ノ | Katakana |
+| 0xBF | ハ | Katakana |
+| 0xC0 | バ | Katakana |
+| 0xC1 | パ | Katakana |
+| 0xC2 | ヒ | Katakana |
+| 0xC3 | ビ | Katakana |
+| 0xC4 | ピ | Katakana |
+| 0xC5 | フ | Katakana |
+| 0xC6 | ブ | Katakana |
+| 0xC7 | プ | Katakana |
+| 0xC8 | ヘ | Katakana |
+| 0xC9 | ベ | Katakana |
+| 0xCA | ペ | Katakana |
+| 0xCB | ホ | Katakana |
+| 0xCC | ボ | Katakana |
+| 0xCD | ポ | Katakana |
+| 0xCE | マ | Katakana |
+| 0xCF | ミ | Katakana |
+| 0xD0 | ム | Katakana |
+| 0xD1 | メ | Katakana |
+| 0xD2 | モ | Katakana |
+| 0xD3 | ャ | Katakana |
+| 0xD4 | ヤ | Katakana |
+| 0xD5 | ュ | Katakana |
+| 0xD6 | ユ | Katakana |
+| 0xD7 | ョ | Katakana |
+| 0xD8 | ヨ | Katakana |
+| 0xD9 | ラ | Katakana |
+| 0xDA | リ | Katakana |
+| 0xDB | ル | Katakana |
+| 0xDC | レ | Katakana |
+| 0xDD | ロ | Katakana |
+| 0xDE | ヮ | Katakana |
+| 0xDF | ワ | Katakana |
+| 0xE0 | ヲ | Katakana |
+| 0xE1 | ン | Katakana |
+| 0xE2 | ヴ | Katakana |
+| 0xE3 | カ | Katakana |
+| 0xE4 | ヶ | Katakana |
+| 0xE5 | ! | |
+| 0xE6 | " | |
+| 0xE7 | # | |
+| 0xE8 | $ | |
+| 0xE9 | % | |
+| 0xEA | & | |
+| 0xEB | ' | |
+| 0xEC | ( | |
+| 0xED | ) | |
+| 0xEE | * | |
+| 0xEF | + | |
+| 0xF0 0x00 | 、 | |
