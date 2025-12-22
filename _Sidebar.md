@@ -31,6 +31,9 @@
          <tr>
           <td>(Possibly<br> same values,<br> but unconfirmed)</td>
          </tr>
+         <tr>
+          <td>Font Chars</td>
+         </tr>
        </table></td></tr>
 </table>
 <table>
@@ -61,6 +64,9 @@
        <table>
          <tr>
           <td>(Possibly<br> same values,<br> but unconfirmed)</td>
+         </tr>
+         <tr>
+          <td>Font Chars</td>
          </tr>
        </table></td></tr>
 </table>
