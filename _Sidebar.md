@@ -32,7 +32,7 @@
           <td>(Possibly<br> same values,<br> but unconfirmed)</td>
          </tr>
          <tr>
-          <td>Font Chars</td>
+          <td><a href="https://github.com/AlaryVanEeckhout/Mega_Man_ZX_Editor/wiki/Mega-Man-ZX-(JP)-Dialogue-char-table">Font Chars</a></td>
          </tr>
        </table></td></tr>
 </table>
