@@ -1,10 +1,10 @@
 WIP
 Note: I have no idea if the japanese symbols I put here are accurate
-| Value | Description | Additio
+| Value | Description | Additionnal Notes |
 | - | - | - |
 | 0x00 |   |  |
-| 0x02 | 0 |  | 
-| 0x01 | 1 |  | 
+| 0x01 | 0 |  | 
+| 0x02 | 1 |  | 
 | 0x03 | 2 |  | 
 | 0x04 | 3 |  | 
 | 0x05 | 4 |  | 
