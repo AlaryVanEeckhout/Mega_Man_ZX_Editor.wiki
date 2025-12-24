@@ -65,7 +65,7 @@ Note: I have no idea if the japanese symbols I put here are accurate
 | 0x3C | x |  |
 | 0x3D | y |  |
 | 0x3E | z |  | 
-| 0x3F | (symbol not found)  | 
+| 0x3F | ー | Hiragana |
 | 0x40 | ぁ | Hiragana |
 | 0x41 | あ | Hiragana |
 | 0x42 | ぃ | Hiragana |
