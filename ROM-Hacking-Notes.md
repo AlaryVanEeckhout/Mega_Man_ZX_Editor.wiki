@@ -88,8 +88,18 @@ At 0x01: Tile attributes (0x04 = horizontal flip, 0x08 = vertical flip, & 0x30 =
 At 0x02: X position<br>
 At 0x03: Y position<br>
 ##### Animation Table
+At 0x00: 04 00 00 00 (constant 4-byte value)<br>
+At 0x04: pointer to Animation (2 bytes)<br>
+###### Animation
+_Animations are just groups of two bytes (Frame ID, Frame Duration).<br>
+However, there are special values (duration 0xFE = Frame ID becomes looping point index for animation; duration 0xFF = end animation; duration 0 = delay of 0xFF frames).<br>
+At the first frame of an animation, the special values have no effect, and instead duration values will act as expected.<br>_
+At 0x00: OAM frame index
+At 0x01: Frame duration
 
 ##### Palette Table
+At 0x00: Palette Count
+At 0x01: 256-color BGR15 color palette (0x200 bytes)
 
 ### Palette Animation file
 At 0x00: Entry Count<br>
@@ -97,9 +107,7 @@ At 0x04: pointer to animation table<br>
 From 0x08 to 0x08 + 4*(Entry Count - 1): pointer to palette (by chunks of 2 BGR15 colors)<br>
 At 0x04 + 4*EntryCount: File size<br>
 #### Animation table
-_Animations are just groups of two bytes (Frame ID, Frame Duration).<br>
-However, there are special values (duration 0xFE = Frame ID becomes looping point index for animation; duration 0xFF = end animation; duration 0 = delay of 0xFF frames).<br>
-At the first frame of an animation, the special values have no effect, and instead duration values will act as expected.<br>_
+_Animations are structured the same as in OAM files<br>_
 At 0x00: Header size<br>
 From 0x00 to 4*Header size: pointers to animations<br>
 #### Palette
