@@ -94,13 +94,11 @@ At 0x04: pointer to Animation (2 bytes)<br>
 _Animations are just groups of two bytes (Frame ID, Frame Duration).<br>
 However, there are special values (duration 0xFE = Frame ID becomes looping point index for animation; duration 0xFF = end animation; duration 0 = delay of 0xFF frames).<br>
 At the first frame of an animation, the special values have no effect, and instead duration values will act as expected.<br>_
-At 0x00: OAM frame index
-At 0x01: Frame duration
-
+At 0x00: OAM frame index<br>
+At 0x01: Frame duration<br>
 ##### Palette Table
-At 0x00: Palette Count
-At 0x01: 256-color BGR15 color palette (0x200 bytes)
-
+At 0x00: Palette Count<br>
+At 0x01: 256-color BGR15 color palette (0x200 bytes)<br>
 ### Palette Animation file
 At 0x00: Entry Count<br>
 At 0x04: pointer to animation table<br>
