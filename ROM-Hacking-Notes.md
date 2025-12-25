@@ -98,7 +98,7 @@ At 0x00: OAM frame index<br>
 At 0x01: Frame duration<br>
 ##### Palette Table
 At 0x00: Palette Count<br>
-At 0x01: 256-color BGR15 color palette (0x200 bytes)<br>
+At 0x01: 256-color BGR15 color palette (0x200 bytes, since there are 2 bytes per color)<br>
 ### Palette Animation file
 At 0x00: Entry Count<br>
 At 0x04: pointer to animation table<br>
