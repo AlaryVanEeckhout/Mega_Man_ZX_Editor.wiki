@@ -98,7 +98,7 @@ At 0x00: OAM frame index<br>
 At 0x01: Frame duration<br>
 ##### Palette Table
 At 0x00: Palette Count<br>
-At 0x01: Amount of colors by which palette should be shifted to the right
+At 0x01: Amount of colors by which palette should be shifted to the right<br>
 At 0x02: 256-color BGR15 color palette (0x200 bytes, since there are 2 bytes per color)<br>
 ### Palette Animation file
 At 0x00: Entry Count<br>
