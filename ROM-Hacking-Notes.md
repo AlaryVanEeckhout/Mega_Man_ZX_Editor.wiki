@@ -101,7 +101,7 @@ At 0x00: Palette Count<br>
 At 0x01: Amount of colors by which palette should be shifted to the right<br>
 At 0x02: Last color index for palettes<br>
 At 0x03: ??? (usually 0x00?)<br>
-At 0x04: 256-color BGR15 color palette (0x200 bytes, since there are 2 bytes per color)<br>
+At 0x04: BGR15 color palette (2 bytes per color)<br>
 ### Palette Animation file
 At 0x00: Entry Count<br>
 At 0x04: pointer to animation table<br>
