@@ -38,28 +38,28 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00408000 | d03.bin | tileset and screenset for area D-3 |
 | 00420000 | d04.bin | data for [area D-4](https://megaman.fandom.com/wiki/Slither_Inc.%27s_head_office) |
 | 00447A00 | d05.bin | data for [area D-5](https://megaman.fandom.com/wiki/Slither_Inc.%27s_head_office) |
-| 0049F600 | dm01.bin | cutscene images for intro |
-| 004AF600 | dm02.bin | cutscene images for ??? |
-| 004BC600 | dm03.bin | cutscene images for ??? |
-| 004C9600 | dm04.bin | cutscene images for ??? |
-| 004D6600 | dm05.bin | cutscene images for ??? |
-| 004DC800 | dm06.bin | cutscene images for ??? |
-| 004E3C00 | dm07.bin | cutscene images for ??? |
-| 004EBA00 | dm08.bin | cutscene images for ??? |
-| 004F7400 | dm09.bin | cutscene images for ??? |
-| 00502600 | dm10.bin | cutscene images for ??? |
-| 00510400 | dm11.bin | cutscene images for ??? |
-| 0051AE00 | dm12.bin | cutscene images for ??? |
-| 00522E00 | dm13.bin | cutscene images for ??? |
-| 0052B000 | dm14.bin | cutscene images for ??? |
-| 00530E00 | dm15.bin | cutscene images for ??? |
-| 00538E00 | dm16.bin | cutscene images for ??? |
-| 0053FE00 | dm17.bin | cutscene images for ??? |
-| 00553800 | dm18.bin | cutscene images for ??? |
-| 0055A800 | dm19.bin | cutscene images for ??? |
-| 00568400 | dm20.bin | cutscene images for ??? |
-| 00574000 | dm21.bin | cutscene images for ??? |
-| 0057C800 | dm22.bin | cutscene images for ??? |
+| 0049F600 | dm01.bin | cutscene images for intro landscape |
+| 004AF600 | dm02.bin | cutscene images for intro Vent/Aile |
+| 004BC600 | dm03.bin | cutscene images for Vent Model X |
+| 004C9600 | dm04.bin | cutscene images for Aile Model X |
+| 004D6600 | dm05.bin | cutscene images for Grand Nuage |
+| 004DC800 | dm06.bin | cutscene images for Prairie |
+| 004E3C00 | dm07.bin | cutscene images for Serpent |
+| 004EBA00 | dm08.bin | cutscene images for Vent Model ZX |
+| 004F7400 | dm09.bin | cutscene images for Aile Model ZX |
+| 00502600 | dm10.bin | cutscene images for Model W discovery |
+| 00510400 | dm11.bin | cutscene images for Model W discovery Serpent |
+| 0051AE00 | dm12.bin | cutscene images for Prometheus and Pandora |
+| 00522E00 | dm13.bin | cutscene images for Elf Wars |
+| 0052B000 | dm14.bin | cutscene images for Giro |
+| 00530E00 | dm15.bin | cutscene images for Ragnarok |
+| 00538E00 | dm16.bin | cutscene images for Biometal Creation |
+| 0053FE00 | dm17.bin | cutscene images for Serpent 2 |
+| 00553800 | dm18.bin | cutscene images for City |
+| 0055A800 | dm19.bin | cutscene images for Serpent Model W |
+| 00568400 | dm20.bin | cutscene images for cyber-elf Giro with Vent/Aile |
+| 00574000 | dm21.bin | cutscene images for Vent celebration |
+| 0057C800 | dm22.bin | cutscene images for Aile celebration |
 | 00584A00 | dm23.bin | cutscene images for credits |
 | 005A2E00 | dm23_usa.bin | cutscene images for credits |
 | 00584A84 | └─ credits gfx | GBA 4bpp |
