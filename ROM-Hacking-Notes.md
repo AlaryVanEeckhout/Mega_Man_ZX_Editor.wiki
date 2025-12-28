@@ -30,7 +30,7 @@ a two-digit number representing when the dialogue appears chronologically,<br>
 two letters indicating the language (en or jp),<br> and a number based on the version of the story (1 = Vent/Grey, 2 = Aile/Ashe)<br>_
 At 0x00: File size<br>
 At 0x02: Header size<br>
-From 0x04 to 0x04 + 2*Header size: pointers to dialogue text<br>
+From 0x04 to 0x04 + 2\*Header size: pointers to dialogue text<br>
 ### Font files
 At 0x00: Char width (must be an even number)<br>
 At 0x02: Char height<br>
@@ -60,7 +60,7 @@ At 0x0C: relative pointer to end of data<br>
 At 0x10: 00 00 08 00<br>
 #### Palette Table
 At 0x00: Entry Count<br>
-From 0x04 To 0x04 + 4*EntryCount: pointer to palette header
+From 0x04 To 0x04 + 4\*EntryCount: pointer to palette header
 ##### Palette Header
 _The data at 0x04 and 0x08 is used to represent each palette (Palettes are stored in BGR15 format)<br>_
 At 0x00: Palette count<br>
@@ -68,8 +68,8 @@ At 0x04: ID of palette (?)<br>
 At 0x08: pointer to palette<br>
 ### OAM file
 At 0x00: Entry Count<br>
-From 0x04 to 0x04 + 4*Entry Count: pointers to OAM sections<br>
-At 0x04 + 4*Entry Count: File size<br>
+From 0x04 to 0x04 + 4\*Entry Count: pointers to OAM sections<br>
+At 0x04 + 4\*Entry Count: File size<br>
 #### OAM Section
 At 0x00: pointer to OAM Table<br>
 At 0x04: pointer to Animation Table<br>
@@ -105,12 +105,12 @@ At 0x04: BGR15 color palette (2 bytes per color)<br>
 ### Palette Animation file
 At 0x00: Entry Count<br>
 At 0x04: pointer to animation table<br>
-From 0x08 to 0x08 + 4*(Entry Count - 1): pointer to palette (by chunks of 2 BGR15 colors)<br>
-At 0x04 + 4*EntryCount: File size<br>
+From 0x08 to 0x08 + 4\*(Entry Count - 1): pointer to palette (by chunks of 2 BGR15 colors)<br>
+At 0x04 + 4\*EntryCount: File size<br>
 #### Animation table
 _Animations are structured the same as in OAM files<br>_
 At 0x00: Header size<br>
-From 0x00 to 4*Header size: pointers to animations<br>
+From 0x00 to 4\*Header size: pointers to animations<br>
 #### Palette
 At 0x00: Frame Count<br>
 At 0x01: Color slot 0 (index of color in 4bpp palette that will be replaced during animation)<br>
