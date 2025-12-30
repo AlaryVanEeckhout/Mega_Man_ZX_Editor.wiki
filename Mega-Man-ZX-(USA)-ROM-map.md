@@ -30,40 +30,45 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00114C00 | Overlay 61 | d04.bin layout |
 | 00116400 | Overlay 62 | d05.bin layout |
 | 00118E00 | Overlay 63 | e01.bin layout |
-| 0011D800 | 69 | e07 |
-| 0011E600 | 70 | e08? |
-| 0011EC00 | 71 | f01? |
-| 0011F200 | 72 | f02 |
-| 0011FE00 | 73 | f03 |
-| 00120E00 | 74 | f04 |
-| 00121400 | 75 | f05 |
-| 00122000 | 76 | g01 |
-| 00122C00 | 77 | g02 |
-| 00123800 | 78 | g03 |
-| 00124000 | 79 | g04 |
-| 00124600 | 80 | g05? |
-| 00125800 | 81 | h01 |
-| 00128600 | 82 | h02? |
-| 00128E00 | 83 | h03? |
-| 0012AC00 | 84 | h04? |
-| 0012B600 | 85 | i01? |
-| 0012C800 | 86 | i02 |
-| 0012D400 | 87 | i03 |
-| 0012EE00 | 88 | i04 |
-| 00132400 | 89 | i05 |
-| 00132E00 | 90 | j01 |
-| 00133400 | 91 | j02 |
-| 00134200 | 92 | j03 |
-| 00135000 | 93 | j04? |
-| 00135800 | 94 | j05 |
-| 00136800 | 95 | k01 |
-| 00138600 | 96 | k02 |
-| 00138C00 | 97 | k03 |
-| 00139400 | 98 | k04 |
-| 0013B000 | 99 | k05 |
-| 0013BC00 | 100 | l01 |
-| 0013CC00 | 101 | l02 |
-| 0013D7F0 | Overlay 102 | l03 |
+| 00119400 | Overlay 64 | e02.bin layout |
+| 0011A200 | Overlay 65 | e03.bin layout |
+| 0011AC00 | Overlay 66 | e04.bin layout |
+| 0011C200 | Overlay 67 | e05.bin layout |
+| 0011D200 | Overlay 68 | e06.bin layout |
+| 0011D800 | Overlay 69 | e07.bin layout |
+| 0011E600 | Overlay 70 | e08.bin layout? |
+| 0011EC00 | Overlay 71 | f01.bin layout? |
+| 0011F200 | Overlay 72 | f02.bin layout |
+| 0011FE00 | Overlay 73 | f03.bin layout |
+| 00120E00 | Overlay 74 | f04.bin layout |
+| 00121400 | Overlay 75 | f05.bin layout |
+| 00122000 | Overlay 76 | g01.bin layout |
+| 00122C00 | Overlay 77 | g02.bin layout |
+| 00123800 | Overlay 78 | g03.bin layout |
+| 00124000 | Overlay 79 | g04.bin layout |
+| 00124600 | Overlay 80 | g05.bin layout? |
+| 00125800 | Overlay 81 | h01.bin layout |
+| 00128600 | Overlay 82 | h02.bin layout? |
+| 00128E00 | Overlay 83 | h03.bin layout? |
+| 0012AC00 | Overlay 84 | h04.bin layout? |
+| 0012B600 | Overlay 85 | i01.bin layout? |
+| 0012C800 | Overlay 86 | i02.bin layout |
+| 0012D400 | Overlay 87 | i03.bin layout |
+| 0012EE00 | Overlay 88 | i04.bin layout |
+| 00132400 | Overlay 89 | i05.bin layout |
+| 00132E00 | Overlay 90 | j01.bin layout |
+| 00133400 | Overlay 91 | j02.bin layout |
+| 00134200 | Overlay 92 | j03.bin layout |
+| 00135000 | Overlay 93 | j04.bin layout? |
+| 00135800 | Overlay 94 | j05.bin layout |
+| 00136800 | Overlay 95 | k01.bin layout |
+| 00138600 | Overlay 96 | k02.bin layout |
+| 00138C00 | Overlay 97 | k03.bin layout |
+| 00139400 | Overlay 98 | k04.bin layout |
+| 0013B000 | Overlay 99 | k05.bin layout |
+| 0013BC00 | Overlay 100 | l01.bin layout |
+| 0013CC00 | Overlay 101 | l02.bin layout |
+| 0013D7F0 | Overlay 102 | l03.bin layout |
 | 0013E400 | Overlay 103 | l04.bin layout |
 | 0013F200 | Overlay 104 | m01.bin layout |
 | 0013FE00 | Overlay 105 | m02.bin layout |
