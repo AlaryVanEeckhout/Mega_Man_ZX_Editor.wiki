@@ -14,18 +14,18 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 000466A8 | 00=If you go somewhere in area-H, you disappear???; A0=normal |
 | 00093400 | Start of arm9 overlay table |
 | 00094400 | Start of arm9 overlays |
-| 00107C00 | Overlay 43 | t01.bin layout? |
+| 00107C00 | Overlay 43 | t01.bin layout |
 | 00107E00 | Overlay 44 | a01.bin layout |
 | 00108A00 | Overlay 45 | a02.bin layout |
 | 00109C00 | Overlay 46 | a03.bin layout |
 | 0010A400 | Overlay 47 | a04.bin layout |
 | 0010A800 | Overlay 48 | b01.bin layout |
 | 0010B200 | Overlay 49 | b02.bin layout |
-| 0010CA00 | Overlay 50 | b03.bin layout? |
+| 0010CA00 | Overlay 50 | b03.bin layout |
 | 0010D600 | Overlay 51 | b04.bin layout |
-| 0010EE00 | Overlay 52 | c01.bin layout? |
+| 0010EE00 | Overlay 52 | c01.bin layout |
 | 0010FE00 | Overlay 53 | c02.bin layout |
-| 00111800 | Overlay 54 | c03.bin layout? |
+| 00111800 | Overlay 54 | c03.bin layout |
 | 00112400 | Overlay 58 | d01.bin layout |
 | 00113200 | Overlay 59 | d02.bin layout |
 | 00114600 | Overlay 60 | d03.bin layout |
@@ -38,8 +38,8 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 0011C200 | Overlay 67 | e05.bin layout |
 | 0011D200 | Overlay 68 | e06.bin layout |
 | 0011D800 | Overlay 69 | e07.bin layout |
-| 0011E600 | Overlay 70 | e08.bin layout? |
-| 0011EC00 | Overlay 71 | f01.bin layout? |
+| 0011E600 | Overlay 70 | e08.bin layout |
+| 0011EC00 | Overlay 71 | f01.bin layout |
 | 0011F200 | Overlay 72 | f02.bin layout |
 | 0011FE00 | Overlay 73 | f03.bin layout |
 | 00120E00 | Overlay 74 | f04.bin layout |
@@ -48,12 +48,12 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00122C00 | Overlay 77 | g02.bin layout |
 | 00123800 | Overlay 78 | g03.bin layout |
 | 00124000 | Overlay 79 | g04.bin layout |
-| 00124600 | Overlay 80 | g05.bin layout? |
+| 00124600 | Overlay 80 | g05.bin layout |
 | 00125800 | Overlay 81 | h01.bin layout |
-| 00128600 | Overlay 82 | h02.bin layout? |
-| 00128E00 | Overlay 83 | h03.bin layout? |
-| 0012AC00 | Overlay 84 | h04.bin layout? |
-| 0012B600 | Overlay 85 | i01.bin layout? |
+| 00128600 | Overlay 82 | h02.bin layout |
+| 00128E00 | Overlay 83 | h03.bin layout |
+| 0012AC00 | Overlay 84 | h04.bin layout |
+| 0012B600 | Overlay 85 | i01.bin layout |
 | 0012C800 | Overlay 86 | i02.bin layout |
 | 0012D400 | Overlay 87 | i03.bin layout |
 | 0012EE00 | Overlay 88 | i04.bin layout |
@@ -61,7 +61,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 00132E00 | Overlay 90 | j01.bin layout |
 | 00133400 | Overlay 91 | j02.bin layout |
 | 00134200 | Overlay 92 | j03.bin layout |
-| 00135000 | Overlay 93 | j04.bin layout? |
+| 00135000 | Overlay 93 | j04.bin layout |
 | 00135800 | Overlay 94 | j05.bin layout |
 | 00136800 | Overlay 95 | k01.bin layout |
 | 00138600 | Overlay 96 | k02.bin layout |
@@ -76,11 +76,11 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 0013FE00 | Overlay 105 | m02.bin layout |
 | 00140600 | Overlay 106 | m03.bin layout |
 | 00141400 | Overlay 107 | n01.bin layout |
-| 00143C00 | Overlay 110 | o01.bin layout |
+| 00143C00 | Overlay 110 | o01.bin layout, contains refs to dm23 |
 | 00145400 | Overlay 111 | o02.bin layout |
 | 00146200 | Overlay 112 | x01.bin layout |
 | 00148C00 | Overlay 113 | x02.bin layout |
-| 0014AE00 | Overlay 114 | x03.bin layout? |
+| 0014AE00 | Overlay 114 | x03.bin layout |
 | 0014BE00 | Overlay 115 | z01.bin layout |
 | 0014CA00 | Overlay 116 | z02.bin layout |
 | 0014DE4B | End of arm9 overlays |
