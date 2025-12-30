@@ -14,6 +14,68 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 000466A8 | 00=If you go somewhere in area-H, you disappear???; A0=normal |
 | 00093400 | Start of arm9 overlay table |
 | 00094400 | Start of arm9 overlays |
+| 00107C00 | Overlay 43 | t01.bin layout? |
+| 00107E00 | Overlay 44 | a01.bin layout |
+| 00108A00 | Overlay 45 | a02.bin layout |
+| 00109C00 | Overlay 46 | a03.bin layout |
+| 0010A400 | Overlay 47 | a04.bin layout |
+| 0010A800 | Overlay 48 | b01.bin layout |
+| 0010B200 | Overlay 49 | b02.bin layout |
+| 0010CA00 | Overlay 50 | b03.bin layout? |
+| 0010D600 | Overlay 51 | b04.bin layout |
+| 0010FE00 | Overlay 53 | c02.bin layout |
+| 00112400 | Overlay 58 | d01.bin layout |
+| 00113200 | Overlay 59 | d02.bin layout |
+| 00114600 | Overlay 60 | d03.bin layout |
+| 00114C00 | Overlay 61 | d04.bin layout |
+| 00116400 | Overlay 62 | d05.bin layout |
+| 00118E00 | Overlay 63 | e01.bin layout |
+| 0011D800 | 69 | e07 |
+| 0011E600 | 70 | e08? |
+| 0011EC00 | 71 | f01? |
+| 0011F200 | 72 | f02 |
+| 0011FE00 | 73 | f03 |
+| 00120E00 | 74 | f04 |
+| 00121400 | 75 | f05 |
+| 00122000 | 76 | g01 |
+| 00122C00 | 77 | g02 |
+| 00123800 | 78 | g03 |
+| 00124000 | 79 | g04 |
+| 00124600 | 80 | g05? |
+| 00125800 | 81 | h01 |
+| 00128600 | 82 | h02? |
+| 00128E00 | 83 | h03? |
+| 0012AC00 | 84 | h04? |
+| 0012B600 | 85 | i01? |
+| 0012C800 | 86 | i02 |
+| 0012D400 | 87 | i03 |
+| 0012EE00 | 88 | i04 |
+| 00132400 | 89 | i05 |
+| 00132E00 | 90 | j01 |
+| 00133400 | 91 | j02 |
+| 00134200 | 92 | j03 |
+| 00135000 | 93 | j04? |
+| 00135800 | 94 | j05 |
+| 00136800 | 95 | k01 |
+| 00138600 | 96 | k02 |
+| 00138C00 | 97 | k03 |
+| 00139400 | 98 | k04 |
+| 0013B000 | 99 | k05 |
+| 0013BC00 | 100 | l01 |
+| 0013CC00 | 101 | l02 |
+| 0013D7F0 | Overlay 102 | l03 |
+| 0013E400 | Overlay 103 | l04.bin layout |
+| 0013F200 | Overlay 104 | m01.bin layout |
+| 0013FE00 | Overlay 105 | m02.bin layout |
+| 00140600 | Overlay 106 | m03.bin layout |
+| 00141400 | Overlay 107 | n01.bin layout |
+| 00143C00 | Overlay 110 | dm23_usa.bin layout? |
+| 00145400 | Overlay 111 | o02.bin layout |
+| 00146200 | Overlay 112 | x01.bin layout |
+| 00148C00 | Overlay 113 | x02.bin layout |
+| 0014AE00 | Overlay 114 | x03.bin layout? |
+| 0014BE00 | Overlay 115 | z01.bin layout |
+| 0014CA00 | Overlay 116 | z02.bin layout |
 | 0014DE4B | End of arm9 overlays |
 | 0014E000 | arm7.bin |
 | 00176800 | fnt.bin |
