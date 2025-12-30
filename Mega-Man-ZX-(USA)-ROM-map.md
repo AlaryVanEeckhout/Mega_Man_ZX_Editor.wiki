@@ -23,7 +23,9 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 0010B200 | Overlay 49 | b02.bin layout |
 | 0010CA00 | Overlay 50 | b03.bin layout? |
 | 0010D600 | Overlay 51 | b04.bin layout |
+| 0010EE00 | Overlay 52 | c01.bin layout? |
 | 0010FE00 | Overlay 53 | c02.bin layout |
+| 00111800 | Overlay 54 | c03.bin layout? |
 | 00112400 | Overlay 58 | d01.bin layout |
 | 00113200 | Overlay 59 | d02.bin layout |
 | 00114600 | Overlay 60 | d03.bin layout |
@@ -74,7 +76,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 0013FE00 | Overlay 105 | m02.bin layout |
 | 00140600 | Overlay 106 | m03.bin layout |
 | 00141400 | Overlay 107 | n01.bin layout |
-| 00143C00 | Overlay 110 | dm23_usa.bin layout? |
+| 00143C00 | Overlay 110 | o01.bin layout |
 | 00145400 | Overlay 111 | o02.bin layout |
 | 00146200 | Overlay 112 | x01.bin layout |
 | 00148C00 | Overlay 113 | x02.bin layout |
