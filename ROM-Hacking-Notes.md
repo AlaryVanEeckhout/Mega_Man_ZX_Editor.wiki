@@ -66,6 +66,24 @@ _The data at 0x04 and 0x08 is used to represent each palette (Palettes are store
 At 0x00: Palette count<br>
 At 0x04: ID of palette (?)<br>
 At 0x08: pointer to palette<br>
+### Level overlays
+_Overlays are compressed with BLZ (Backwards LZ10). The level related overlays, from 43 to 116 contain data for entity placement (?), screen layout on each layer, camera scroll modes (?), and additionnal screen-related parameters. The structure of the levels is seemingly the same as in [Rockman Zero 3](https://github.com/mmzret/rmz3/blob/main/src/stage/resistance_base/landscape.c)_
+#### Screen layout
+At 0x00: Real width (?)<br>
+At 0x01: skip (?)<br>
+At 0x02: width<br>
+At 0x03: height<br>
+From 0x04 to 0x04 + width*height: screen ID<br>
+#### Pointer table
+At 0x00: ???<br>
+At 0x04: pointer to first table<br>
+At 0x08: pointer to tileset/screenset name<br>
+At 0x0C: 00 00 00 00<br>
+At 0x10: pointer to main layer screen layout<br>
+At 0x14: pointer to background screen layout<br>
+At 0x18: pointer to far background screen layout<br>
+At 0x1C: pointer to foreground screen layout<br>
+At 0x20: pointer to radar screen layout<br>
 ### OAM file
 At 0x00: Entry Count<br>
 From 0x04 to 0x04 + 4\*Entry Count: pointers to OAM sections<br>
