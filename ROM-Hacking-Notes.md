@@ -80,10 +80,15 @@ At 0x04: pointer to first table<br>
 At 0x08: pointer to tileset/screenset name<br>
 At 0x0C: 00 00 00 00<br>
 At 0x10: pointer to main layer screen layout<br>
-At 0x14: pointer to background screen layout<br>
-At 0x18: pointer to far background screen layout<br>
-At 0x1C: pointer to foreground screen layout<br>
+At 0x14: pointer to background (?) screen layout<br>
+At 0x18: pointer to far background (?) screen layout<br>
+At 0x1C: pointer to foreground (?) screen layout<br>
 At 0x20: pointer to radar screen layout<br>
+At 0xCC: pointer to tileset offset (?) map<br>
+At 0xF0: pointer to unknown table (has pointer to outside of overlay)<br>
+At 0xF4: pointer to screen behavior (?) map<br>
+At 0xF8: pointer to camera scroll map<br>
+
 ### OAM file
 At 0x00: Entry Count<br>
 From 0x04 to 0x04 + 4\*Entry Count: pointers to OAM sections<br>
