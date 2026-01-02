@@ -87,7 +87,7 @@ At 0x20: pointer to radar screen layout<br>
 At 0xCC: pointer to tileset offset (?) map<br>
 At 0xF0: pointer to unknown table (has pointer to outside of overlay)<br>
 At 0xF4: pointer to screen behavior (?) map<br>
-At 0xF8: pointer to camera scroll map<br>
+At 0xF8: pointer to camera scroll screen layout<br>
 
 ### OAM file
 At 0x00: Entry Count<br>
