@@ -83,6 +83,8 @@ At 0x02: width<br>
 At 0x03: height<br>
 From 0x04 to 0x04 + width*height: screen ID<br>
 #### Pointer table
+_The most important structure in the overlay. Has pointers to essentially everything else in the file.<br>
+Unfortunately, the table is not at the start of the overlay, and there are apparently no pointers to it, making it impossible to find it procedurally (?)_<br>
 At 0x00: ???<br>
 At 0x04: pointer to first table<br>
 At 0x08: pointer to tileset/screenset name<br>
