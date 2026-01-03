@@ -24,6 +24,8 @@
 
 ## File Structures (WIP)
 Bin files have a header with data such as the amount of pointers (referred to here and in the editor as "Entry Count") and the pointers (4 bytes each: 3 bytes for relative address, 4th byte being an lz10 compression indicator with a value of 0x80 if compressed and 0x00 otherwise), followed by the End-Of-File pointer allowing us to determine file size.
+<br><br>
+
 ### Dialogue file
 _This kind of file is named with "m\_" or "talk\_" at the start,<br> then a letter depending on what kind of dialogue it is (ex = extra, gd = guardian, hn = hunter, m = mission, q= quest, sys = system, tw = town),<br>
 a two-digit number representing when the dialogue appears chronologically,<br>
@@ -31,6 +33,8 @@ two letters indicating the language (en or jp),<br> and a number based on the ve
 At 0x00: File size<br>
 At 0x02: Header size<br>
 From 0x04 to 0x04 + 2\*Header size: pointers to dialogue text<br>
+<br><br>
+
 ### Font files
 At 0x00: Char width (must be an even number)<br>
 At 0x02: Char height<br>
@@ -38,6 +42,8 @@ At 0x04: Indexing space (the amount of space each char takes up in file)<br>
 At 0x08: Char count (Info never directly used; =file size/indexing space)<br>
 At 0x0C: File size<br>
 At 0x10: Unused string (probably the path of the source bitmap file before it was converted to bin)<br>
+<br><br>
+
 ### Level files
 At 0x00: Entry Count (mostly 7, but 3 for Debug Room)<br>
 At 0x04: pointer to level data (comprssed)<br>
@@ -66,6 +72,8 @@ _The data at 0x04 and 0x08 is used to represent each palette (Palettes are store
 At 0x00: Palette count<br>
 At 0x04: ID of palette (?)<br>
 At 0x08: pointer to palette<br>
+<br><br>
+
 ### Level overlays
 _Overlays are compressed with BLZ (Backwards LZ10). The level related overlays, from 43 to 116 contain data for entity placement (?), screen layout on each layer, camera scroll modes (?), and additionnal screen-related parameters. The structure of the levels is seemingly the same as in [Rockman Zero 3](https://github.com/mmzret/rmz3/blob/main/src/stage/resistance_base/landscape.c)_
 #### Screen layout
@@ -88,6 +96,7 @@ At 0xCC: pointer to tileset offset (?) map<br>
 At 0xF0: pointer to unknown table (has pointer to outside of overlay)<br>
 At 0xF4: pointer to screen behavior (?) map<br>
 At 0xF8: pointer to camera scroll screen layout<br>
+<br><br>
 
 ### OAM file
 At 0x00: Entry Count<br>
@@ -125,6 +134,8 @@ At 0x01: Amount of colors by which palette should be shifted to the right<br>
 At 0x02: Last color index for palettes<br>
 At 0x03: ??? (usually 0x00?)<br>
 At 0x04: BGR15 color palette (2 bytes per color)<br>
+<br><br>
+
 ### Palette Animation file
 At 0x00: Entry Count<br>
 At 0x04: pointer to animation table<br>
