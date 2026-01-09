@@ -3,6 +3,7 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | Address | Description | Additional notes |
 | - | - | - |
 | 0x0202261C | Start x pos |
+| 0x020CB9D4 | Pointer table for level overlay structs | |
 | 0x020DE7C6 | Model X color palette | |
 | 0x020F5C4A | current model color palette | starts on first non-transparent color |
 | 0x020F73AC | definite model | model equipped; values are same as model |
@@ -94,5 +95,4 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x02184000 | ARM9 overlay section |
 | 0x0218BA1C | PX kunai angles | |
 | 0x02194000 | Level layout data | loaded from ARM9 overlays |
-| 0x020CB9D4 | Pointer table for level overlay structs | |
 | 0x22160484 | current (sub)area id | updates first; 46=transerver room; 47=boss rush |
