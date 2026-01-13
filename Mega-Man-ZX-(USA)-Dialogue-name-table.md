@@ -1,4 +1,4 @@
-Those names are apparently stored in the main ARM9 code file.
+Those names are apparently stored in the main ARM9 code file.<br>
 Note: messagebox transition will happen only if you change name
 | Value(Hex) | Description |
 | - | - |
