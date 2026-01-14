@@ -1,4 +1,5 @@
-Those names are apparently stored in the main ARM9 code file.<br>
+Those names are stored in the main ARM9 code file at 0x000BF5EC.<br>
+The Dialogue box graphics are at 0x000BEC8C, and the font for the names are at 0x000BFE0C.<br>
 Note: messagebox transition will happen only if you change name
 | Value(Hex) | Description |
 | - | - |
