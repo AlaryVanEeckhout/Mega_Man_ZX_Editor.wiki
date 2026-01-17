@@ -52,7 +52,7 @@ Note: messagebox transition will happen only if you change name
 | 2E | Dorado |
 | 2F | Bonite |
 | 30 | Sole |
-| 31 | None |
+| 31 | (Empty) |
 | 32 | Allen |
 | 33 | Charbo |
 | 34 | Jeff |
