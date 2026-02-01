@@ -114,6 +114,18 @@ At 0xF4: pointer to camera scroll screen layout<br>
 <details>
 <summary>
 
+### Model file</summary>
+At 0x00: Entry Count<br>
+From 0x04 to 0x04 + 4\*Entry Count: pointers to 3D models<br>
+
+#### 3D Models
+At 0x00: Name Count (?)<br>
+From 0x04 to 0x04 + 0x44\*Name Count: Name strings (0x44 bytes)<br>
+</details>
+
+<details>
+<summary>
+
 ### OAM file</summary>
 At 0x00: Entry Count<br>
 From 0x04 to 0x04 + 4\*Entry Count: pointers to OAM sections<br>
