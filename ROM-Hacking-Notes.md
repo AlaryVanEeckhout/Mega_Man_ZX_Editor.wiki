@@ -119,9 +119,10 @@ At 0x00: Entry Count<br>
 From 0x04 to 0x04 + 4\*Entry Count: pointers to 3D models<br>
 At 0x04 + 4\*Entry Count: File size<br>
 
-#### 3D Models
+#### Model Header
 At 0x00: Name Count (?)<br>
 From 0x04 to 0x04 + 0x4C\*Name Count: Name string (0x44 bytes), and 8 bytes of unknown data<br>
+At 0x04 + 0x4C\*Name Count: 3D data<br>
 </details>
 
 <details>
