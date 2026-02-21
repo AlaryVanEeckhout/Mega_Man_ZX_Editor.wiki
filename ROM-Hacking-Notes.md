@@ -86,15 +86,15 @@ At 0x08: pointer to palette<br>
 <summary>
 
 ### Level overlay</summary>
-_Overlays are compressed with BLZ (Backwards LZ10). The level related overlays, from 43 to 116 contain data for entity placement (?), screen layout on each layer, camera scroll modes (?), and additionnal screen-related parameters. The structure of the levels is seemingly the same as in [Rockman Zero 3](https://github.com/mmzret/rmz3/blob/main/src/stage/resistance_base/landscape.c)_
+_Overlays are compressed with BLZ (Backwards LZ10). The level related overlays (from 43 to 116 in ZX) contain data for entity placement, screen layout on each layer, camera scroll modes, and additional screen-related parameters. The structure of the levels is seemingly the same as in [Rockman Zero 3](https://github.com/mmzret/rmz3/blob/main/src/stage/resistance_base/landscape.c)_
 #### Screen layout
-At 0x00: Real width (?)<br>
+At 0x00: Real width (determines used layout space)<br> 
 At 0x01: skip (?)<br>
-At 0x02: width<br>
+At 0x02: width (determines how screens wrap)<br>
 At 0x03: height<br>
 From 0x04 to 0x04 + width*height: screen ID<br>
 #### Pointer table
-_The most important structure in the overlay. Has pointers to essentially everything else in the file.<br>
+_The most important structure in the overlay. Has pointers to essentially everything background-related in the file.<br>
 Unfortunately, the table is not at the start of the overlay, and there are no pointers to it in the file. Instead, the main ARM9 file contains a list of pointers to those tables. Note: in both ARM9 and overlays, pointers are in RAM instead of being relative to ROM._<br>
 At 0x00: ???<br>
 At 0x04: pointer to first table<br>
