@@ -92,7 +92,7 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x02160494 | Model when entering room | |
 | 0x0216055D | time between first and last room transitions? |
 | 0x02177E00 | ARM9 overlay section |
-| 0x02184000 | ARM9 overlay section |
+| 0x02184000 | Model-Specific code | loaded from ARM9 overlays 33 to 42 |
 | 0x0218BA1C | PX kunai angles | |
-| 0x02194000 | Level layout data | loaded from ARM9 overlays |
+| 0x02194000 | Level layout data | loaded from ARM9 overlays 43 to 116 |
 | 0x22160484 | current (sub)area id | updates first; 46=transerver room; 47=boss rush |
