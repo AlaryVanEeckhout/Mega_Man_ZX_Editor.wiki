@@ -255,7 +255,7 @@ This table shows all chars from the game's English font (chars 0x00 to 0x1F from
 | 0xF6 | Set 2 choices* | Interprets the next byte as an indicator of something. Maybe the effect of the choice. |
 | 0xF7 | Isolate chars2? | Same as f4... Seems to be some kind of "default behavior" or something. |
 | 0xF8 | Set name | Interprets the next byte as a name index to set the name associated with the current dialogue box |
-| 0xF9 | Counter? | Interprets the next word as a counter for how many textboxes have been read or something |
+| 0xF9 | Play Voice line | Interprets the next word as an ID for the VX file to load audio from alongside the text of the current page (see JP ROM) |
 | 0xFA | Player name | writes the player's name, accoring to m_sys_(lang).bin. Useful to reduce the amount of space used in a dialogue. Note that this character doesn't seem to be used in the intro of the game, but it appears to be otherwise always used in dialogues. |
 | 0xFB | 3 choices* | Sets this page's three lines as choices that can be selected. |
 | 0xFC | Newline | if this value isn't used at the end of each line, the next characters will overlap those from the previous line |
