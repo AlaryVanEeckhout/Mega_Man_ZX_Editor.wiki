@@ -121,13 +121,15 @@ At 0xF4: pointer to camera scroll screen layout<br>
 <summary>
 
 ### Model file</summary>
+Contains [packed geometry commands](https://problemkaputt.de/gbatek-ds-3d-i-o-map.htm)
+
 At 0x00: Entry Count<br>
 From 0x04 to 0x04 + 4\*Entry Count: pointers to 3D models<br>
 At 0x04 + 4\*Entry Count: File size<br>
 
 #### Model Header
 At 0x00: Name Count (?)<br>
-From 0x04 to 0x04 + 0x4C\*Name Count: Name string (0x44 bytes), and 8 bytes of unknown data<br>
+From 0x04 to 0x04 + 0x4C\*Name Count: Name string (0x40 bytes), ??? (0x4 bytes), ptr to geometry (0x4 bytes), geometry data size (0x4 bytes)<br>
 At 0x04 + 0x4C\*Name Count: 3D data<br>
 </details>
 
