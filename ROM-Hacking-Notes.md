@@ -111,7 +111,7 @@ At 0x14: pointer to background (?) screen layout<br>
 At 0x18: pointer to far background (?) screen layout<br>
 At 0x1C: pointer to foreground (?) screen layout<br>
 At 0x20: pointer to radar screen layout<br>
-At 0xC8: pointer to tileset offset (?) map<br>
+At 0xC8: pointer to tileset offset map<br>
 At 0xEC: pointer to unknown table (has pointer to outside of overlay)<br>
 At 0xF0: pointer to screen behavior (?) map<br>
 At 0xF4: pointer to camera scroll screen layout<br>

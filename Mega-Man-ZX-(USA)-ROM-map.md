@@ -550,7 +550,7 @@ Addresses are roughly 0x2CC00 after JP addresses
 | 02B94600 | s0.vx | Japanese voice(maybe something Serpent says?) |
 | 02B96800 | s1.vx | Japanese voice |
 | 0237CC00 | WARNING.vx | pre-boss warning sfx |
-| 02B99000 | zb0.vx | Japanese voice |
+| 02B99000 | zb0.vx | Japanese voice (Zero Boss 0?) |
 | 02B9B800 | zb1.vx |
 | 02B9FC00 | zb2.vx |
 | 02BA1C00 | zb3.vx |
