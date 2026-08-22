@@ -25,6 +25,9 @@
          <tr>
           <td><a href="https://github.com/AlaryVanEeckhout/Mega_Man_ZX_Editor/wiki/Mega-Man-ZX-(USA)-Dialogue-chars-table">Font Chars</a></td>
          </tr>
+         <tr>
+          <td><a href="https://github.com/AlaryVanEeckhout/Mega_Man_ZX_Editor/wiki/Mega-Man-ZX-(USA)-Palette-table-player">Player Palettes</a></td>
+         </tr>
        </table></td>
        <td>Value Tables
        <table>
