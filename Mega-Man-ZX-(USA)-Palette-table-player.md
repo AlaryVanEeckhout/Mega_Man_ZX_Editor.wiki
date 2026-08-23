@@ -1,3 +1,4 @@
+Those palettes can be found in the ARM9, once decompressed, at 0x000DE584
 | Index | Name | Additionnal Notes |
 | - | - | - |
 | 0 | ??? | Identical to Vent/Aile palette |
