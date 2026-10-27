@@ -205,6 +205,7 @@ Those files contain data that is directly related to the corresponding (sub) are
 In this game, not all tiles are 8 per 8 pixels. In fact, it looks like all graphics (for sprites, at least) have a tile width that corresponds to the width of the graphic itself. For instance, Vent/Aile Model ZX have a tile width of 0x20 for their body while the hair and some helmet parts right after that instead have a width of 0x10 and the hand tile right before is 0x8 pixels wide. Having a tile width that isn't 8 is not very practical for loading graphics to VRAM. However, the corresponding OAM entries are in a different format that allows to change the tile width that should be used for the graphics of each object, and sprites (as well as level screens on the foreground?) in this game appear to be rendered by the 3d engine, strangely enough.
 # Other
 https://gbatemp.net/threads/gbatemp-rom-hacking-documentation-project-new-2016-edition-out.73394/  
+https://www.romhacking.net/forum/index.php?topic=17944.0  
 https://gbatemp.net/threads/how-can-i-see-the-code-in-a-nds-file.629210/#post-10110225  
 https://haroohie.club/blog/2022-10-19-chokuretsu-compression  
 https://www.starcubelabs.com/reverse-engineering-ds/  
