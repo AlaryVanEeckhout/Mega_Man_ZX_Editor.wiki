@@ -110,9 +110,9 @@ At 0x10: pointer to main layer screen layout (0)
 At 0x14: pointer to screen layout 1  
 At 0x18: pointer to screen layout 2  
 At 0x1C: pointer to screen layout 3  
-At 0x20: pointer to radar screen layout 
-At 0x24: 00 00 00 00
-At 0x28: list of int32 for ??? 
+At 0x20: pointer to radar screen layout  
+At 0x24: 00 00 00 00  
+At 0x28: list of int32 for ???  
 At 0x38: list of int32 for the z-index of each layout  
 At 0x48: list of int32 for the tilesetOffset offset that each layout uses  
 At 0x88: list of int32 pairs for the x and y parallax scrolling speeds  
