@@ -1,8 +1,8 @@
-Here is the map of any useful RAM addresses I(or other people) found.(WIP)<br>
-A lot of the RAM addresses were found in this [model adjustment lua script](https://github.com/GameDJ/MMZX_Adjustments_Lua/blob/main/MMZX%20Adjustments%20by%20Meta_X.lua)(not made by me).
+Here is the map of any useful RAM addresses I (or other people) found. (WIP)<br>
+A lot of the RAM addresses were found in this [model adjustment lua script](https://github.com/GameDJ/MMZX_Adjustments_Lua/blob/main/MMZX%20Adjustments%20by%20Meta_X.lua) (not made by me).
 | Address | Description | Additional notes |
 | - | - | - |
-| 0x0202261C | Start x pos(?) |
+| 0x0202261C | Start x pos (write?) | does not change anything when overwritten? |
 | 0x020CB9D4 | Pointer table for level overlay structs | |
 | 0x020DE7C6 | Model X color palette | |
 | 0x020F5C4A | current model color palette | starts on first non-transparent color |
@@ -18,17 +18,16 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x0214FB5A | player gfx direction | 00 for left and 10 for right |
 | 0x0214FB5C | player gfx offset direction | 00 for left and 01 for right |
 | 0x0214FB64 | sub x position/wall indicator | 1 byte |
-| 0x0214FB65 | x pos | 3 bytes |
-| 0x0214FB68 | sub y position/floor & ceiling indicator | 1 byte |
-| 0x0214FB69 | y pos | 3 bytes |
-| 0x0214FB6D | x vel | |
-| 0x0214FB71 | y vel | |
+| 0x0214FB64 | x pos | 4 bytes |
+| 0x0214FB68 | y pos | 4 bytes, can serve as floor & ceiling indicator (?) |
+| 0x0214FB6C | x vel | 4 bytes |
+| 0x0214FB70 | y vel | 4 bytes |
 | 0x0214FB72 | y vel is going up 1 | |
 | 0x0214FB73 | y vel is going up 2 | |
 | 0x0214FB80 | animation | animation id |
 | 0x0214FB81 | animation frame | current frame of animation |
 | 0x0214FB82 | animation frame timer | how many frames until next animation frame |
-| 0x0214FBB2 | player hp(read?) | changing this value will update your health accordingly; max value is 1C |
+| 0x0214FBB2 | player hp (read?) | changing this value will update your health accordingly; max value is 1C |
 | 0x0214FC5E | room transition related |
 | 0x0214FC62 | room transition related |
 | 0x0214FC70 | amount of Energy-Crystals | 3 bytes; 9F 86 01 is 99999 EC(max value) |
@@ -37,8 +36,8 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x0214FC7B | subtank 3 hp |
 | 0x0214FC7C | subtank 4 hp |
 | 0x0214FCC8 | current in-game input(action) | excludes transform and overdrive; updates only if in a game state where you can see your character; +01=up; +02=down; +04=left; +08=right; +10=main weapon; +20=sub weapon; +40=jump; +80=dash |
-| 0x0214FCC9 | current in-game input(action) | only transform and overdrive; updates only if in a game state where you can see your character; +01=transform; +02=overdrive |
-| 0x0214FCD9 | current in-game input(action) | only transform, overdrive and attacks; updates only if in a game state where you can see your character; +01=transform; +02=overdrive; +04=main weapon; +08=sub weapon |
+| 0x0214FCC9 | current in-game input (action) | only transform and overdrive; updates only if in a game state where you can see your character; +01=transform; +02=overdrive |
+| 0x0214FCD9 | current in-game input (action) | only transform, overdrive and attacks; updates only if in a game state where you can see your character; +01=transform; +02=overdrive; +04=main weapon; +08=sub weapon |
 | 0x0214FBC6 | | current horizontal room screen ? |
 | 0x0214FBD2 | far from higher ceiling | 00 when player touches ceiling, 01 else |
 | 0x0214FC2D | overdrive | 0x40 normal; +1=overdrive active; +2=last attack was during overdrive; +8=is falling since last transform; +20=dead; |
@@ -64,7 +63,7 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x0214FD44 | jump state3 | same behavior as above but becomes 0B instead of 01 |
 | 0x0214FD46 | ceiling touched1 | same behavior as ceiling touched but becomes 02 instead of 01 |
 | 0x0214FE0A | PX num kunai in last | |
-| 0x021501E4 | boss hp(write) | does not change hp if overwritten |
+| 0x021501E4 | boss hp (write) | does not change hp if overwritten |
 | 0x02150270 | player hp when unpaused | does not change hp if overwritten |
 | 0x02150271 | current model WE | |
 | 0x02150275 | current model WE cap | |
@@ -72,7 +71,7 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x021507C4 | LX sled 2 vel | |
 | 0x02150894 | LX sled 1 vel | |
 | 0x0215109E | attack priority | |
-| 0x021510AA | boss hp(read) |
+| 0x021510AA | boss hp (read) |
 | 0x0215921D | final attack slot primary | was "active" but realized it only applies to 1 at a time |
 | 0x02159226 | final attack slot active | if val modulus 0x10 == 0xF then active (unless 8F?), otherwise 0xA |
 | 0x02159231 | final attack slot attack id | |
@@ -86,7 +85,7 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x021592D1 | final attack correct slot x | is 0xFF when correct slot x pos and 0x50 when it's player x pos instead |
 | 0x021592D2 | | is 0x08 when correct slot x pos and 0x5C when it's player x pos instead |
 | 0x0215F01D | pause menu page | 0 thru 4 starting at main |
-| 0x021602B7 | is model X available(changes on death only;00 = no 80 = yes) | |
+| 0x021602B7 | is model X available (changes on death only;00 = no 80 = yes) | |
 | 0x0216047E | room transition related |
 | 0x02160482 | room transition related |
 | 0x02160494 | Model when entering room | |
@@ -95,4 +94,4 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x02184000 | Model-Specific code | loaded from ARM9 overlays 33 to 42 |
 | 0x0218BA1C | PX kunai angles | |
 | 0x02194000 | Level layout data | loaded from ARM9 overlays 43 to 116 |
-| 0x22160484 | current (sub)area id | updates first; 46=transerver room; 47=boss rush |
+| 0x22160484 | current (sub) area id | updates first; 46=transerver room; 47=boss rush |
