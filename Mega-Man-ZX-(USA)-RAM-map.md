@@ -11,6 +11,7 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x02108228 | current (sub)area id | 46=transerver room; 47=boss rush |
 | 0x0214F62C | camera x | center of screen |
 | 0x0214F630 | camera y | center of screen |
+| 0x0214FB08 | player lives | changes on respawn |
 | 0x0214FB12 | player direction | 8F for left and 9F for right; like for the other two direction values, pressing directionnal button will reset direction while pressed. |
 | 0x0214FB19 | grounded state | 0=ground, 1=air, 2=wall |
 | 0x0214FB1A | jump state | 00=idle, 01=jumping/sliding/walking, 02=falling/walljumping/dashing (probably used in-game for wether or not you can jump again) |
