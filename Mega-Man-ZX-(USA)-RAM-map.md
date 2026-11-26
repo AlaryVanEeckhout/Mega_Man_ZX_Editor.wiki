@@ -11,15 +11,14 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x02108228 | current (sub)area id | 46=transerver room; 47=boss rush |
 | 0x0214F62C | camera x | center of screen |
 | 0x0214F630 | camera y | center of screen |
-| 0x0214FB08 | player lives | changes on respawn |
+| 0x0214FB08 | Start of player struct |
 | 0x0214FB12 | player direction | 8F for left and 9F for right; like for the other two direction values, pressing directionnal button will reset direction while pressed. |
 | 0x0214FB19 | grounded state | 0=ground, 1=air, 2=wall |
 | 0x0214FB1A | jump state | 00=idle, 01=jumping/sliding/walking, 02=falling/walljumping/dashing (probably used in-game for wether or not you can jump again) |
 | 0x0214FB1B | jump state1 | 00=jumping/sliding, 01=falling/walljumping, 02=walk, 03=landing, 0A=idle |
 | 0x0214FB5A | player gfx direction | 00 for left and 10 for right |
 | 0x0214FB5C | player gfx offset direction | 00 for left and 01 for right |
-| 0x0214FB64 | sub x position/wall indicator | 1 byte |
-| 0x0214FB64 | x pos | 4 bytes |
+| 0x0214FB64 | x pos | 4 bytes, can serve as  wall indicator |
 | 0x0214FB68 | y pos | 4 bytes, can serve as floor & ceiling indicator (?) |
 | 0x0214FB6C | x vel | 4 bytes |
 | 0x0214FB70 | y vel | 4 bytes |
@@ -31,6 +30,7 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x0214FBB2 | player hp (read?) | changing this value will update your health accordingly; max value is 1C |
 | 0x0214FC5E | room transition related |
 | 0x0214FC62 | room transition related |
+| 0x0214FC6C | player lives | changes on respawn |
 | 0x0214FC70 | amount of Energy-Crystals | 3 bytes; 9F 86 01 is 99999 EC(max value) |
 | 0x0214FC79 | subtank 1 hp | max value is 1E |
 | 0x0214FC7A | subtank 2 hp |
@@ -91,6 +91,7 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x02160482 | room transition related |
 | 0x02160494 | Model when entering room | |
 | 0x0216055D | time between first and last room transitions? |
+| 0x0216079C | Pointer to player struct |
 | 0x02177E00 | ARM9 overlay section |
 | 0x02184000 | Model-Specific code | loaded from ARM9 overlays 33 to 42 |
 | 0x0218BA1C | PX kunai angles | |
