@@ -5,9 +5,13 @@
 - [DeSmuME](https://desmume.org/)
 - [No$GBA](https://problemkaputt.de/gba.htm) (see [Reverse-Engineering](https://github.com/AlaryVanEeckhout/Mega_Man_ZX_Editor/wiki/ROM-Hacking-Notes/#reverse-engineering))
 - [Other emulators](https://emulation.gametechwiki.com/index.php/Nintendo_DS_emulators#Emulators) (May not have as many debug features)
+### Asset References
+- [The Spriters Resource](https://www.spriters-resource.com/ds_dsi/megamanzx/)
+- [VGMaps](https://www.vgmaps.com/Atlas/DS/index.htm#MegaManZX)
 ### Modifying
 - [Crystaltile2](https://www.romhacking.net/utilities/818/) (Translation incomplete, can be unstable and crash at times, but still very much usable and extremely useful)
 - [Tinke](https://github.com/pleonex/tinke) (old, no longer supported. more info on the linked page)
+- [GBA sprite color picker](https://gamedj.github.io/gba-mmz-sprite-recolor-guide/index.html) (for Action Replay codes on emulator)
 ### Reverse-Engineering
 - [Ghidra](https://github.com/NationalSecurityAgency/ghidra) with the [NTRGhidra Extension](https://github.com/pedro-javierf/NTRGhidra)
 - [No$GBA](https://problemkaputt.de/gba.htm) (Interface is not the best, but it somewhat works. A GBA and NDS emulator with breakpoints and other essential debugging features.)
@@ -204,9 +208,10 @@ Those files contain data that is directly related to the corresponding (sub) are
 ### ZXA Sprites
 In this game, not all tiles are 8 per 8 pixels. In fact, it looks like all graphics (for sprites, at least) have a tile width that corresponds to the width of the graphic itself. For instance, Vent/Aile Model ZX have a tile width of 0x20 for their body while the hair and some helmet parts right after that instead have a width of 0x10 and the hand tile right before is 0x8 pixels wide. Having a tile width that isn't 8 is not very practical for loading graphics to VRAM. However, the corresponding OAM entries are in a different format that allows to change the tile width that should be used for the graphics of each object, and sprites (as well as level screens on the foreground?) in this game appear to be rendered by the 3d engine, strangely enough.
 # Other
-https://gbatemp.net/threads/gbatemp-rom-hacking-documentation-project-new-2016-edition-out.73394/  
-https://www.romhacking.net/forum/index.php?topic=17944.0  
-https://gbatemp.net/threads/how-can-i-see-the-code-in-a-nds-file.629210/#post-10110225  
-https://haroohie.club/blog/2022-10-19-chokuretsu-compression  
-https://www.starcubelabs.com/reverse-engineering-ds/  
-https://wiki.vg-resource.com/Nintendo_DS
+[GBATemp ROM hacking documentation project](https://gbatemp.net/threads/gbatemp-rom-hacking-documentation-project-new-2016-edition-out.73394/)  
+[The Cutting Room Floor](https://tcrf.net/Mega_Man_ZX)  
+[Adding Overlay files for NDS](https://www.romhacking.net/forum/index.php?topic=17944.0)  
+[How can I see the code in a .nds file](https://gbatemp.net/threads/how-can-i-see-the-code-in-a-nds-file.629210/#post-10110225)  
+[Chokuretsu ROM Hacking Challenges Part 1 – Cracking a Compression Algorithm!](https://haroohie.club/blog/2022-10-19-chokuretsu-compression)  
+[Reverse Engineering a DS Game](https://www.starcubelabs.com/reverse-engineering-ds/)  
+[The VG Resource Wiki on Nintendo DS](https://wiki.vg-resource.com/Nintendo_DS)
