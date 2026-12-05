@@ -22,14 +22,14 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x0214FB68 | y pos | 4 bytes, can serve as floor & ceiling indicator (?) |
 | 0x0214FB6C | x vel | 4 bytes |
 | 0x0214FB70 | y vel | 4 bytes |
-| 0x0214FB72 | y vel is going up 1 | |
-| 0x0214FB73 | y vel is going up 2 | |
 | 0x0214FB80 | animation | animation id |
 | 0x0214FB81 | animation frame | current frame of animation |
 | 0x0214FB82 | animation frame timer | how many frames until next animation frame |
-| 0x0214FBB2 | player hp (read?) | changing this value will update your health accordingly; max value is 1C |
-| 0x0214FC5E | room transition related |
-| 0x0214FC62 | room transition related |
+| 0x0214FBB2 | player HP | changing this value will update your health accordingly; max value is 1C |
+| 0x0214FBC6 | | current horizontal room screen ? |
+| 0x0214FBD2 | far from higher ceiling | 00 when player touches ceiling, 01 else |
+| 0x0214FC5E | Spawn pos X | Start of persistent part of player struct |
+| 0x0214FC62 | Spawn pos Y |
 | 0x0214FC6C | player lives | changes on respawn |
 | 0x0214FC70 | amount of Energy-Crystals | 3 bytes; 9F 86 01 is 99999 EC(max value) |
 | 0x0214FC79 | subtank 1 hp | max value is 1E |
@@ -39,8 +39,6 @@ A lot of the RAM addresses were found in this [model adjustment lua script](http
 | 0x0214FCC8 | current in-game input(action) | excludes transform and overdrive; updates only if in a game state where you can see your character; +01=up; +02=down; +04=left; +08=right; +10=main weapon; +20=sub weapon; +40=jump; +80=dash |
 | 0x0214FCC9 | current in-game input (action) | only transform and overdrive; updates only if in a game state where you can see your character; +01=transform; +02=overdrive |
 | 0x0214FCD9 | current in-game input (action) | only transform, overdrive and attacks; updates only if in a game state where you can see your character; +01=transform; +02=overdrive; +04=main weapon; +08=sub weapon |
-| 0x0214FBC6 | | current horizontal room screen ? |
-| 0x0214FBD2 | far from higher ceiling | 00 when player touches ceiling, 01 else |
 | 0x0214FC2D | overdrive | 0x40 normal; +1=overdrive active; +2=last attack was during overdrive; +8=is falling since last transform; +20=dead; |
 | 0x0214FC2F | air/water dash/ceiling grab state/room transition fade in indicator | 00=normal; +04=hx no airdash; 04=px ceiling grab/fade in; 08=hx horizontal/px ledge grab; 10=hx vertical/lx dash; 20=hx hover |
 | 0x0214FC30 | dash/wallkick frames remaining |
